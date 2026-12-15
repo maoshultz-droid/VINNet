@@ -8,7 +8,14 @@ vehicles. Joint coverage on 198,037 later vehicles: v0.1 40.04%, model95
 and 97.32% respectively. R10 contains local build and replay commands.
 No published weights. No model predictions for 7,898 novel-family vehicles.
 Keep July–August 2026 locked. [R11](R11.md) partial: NZ 925 labeled prefixes reserved,
-no new full VIN source. Next R12 adaptive masks. R14 can proceed independently. No release.
+no new full VIN source. [R11 commit](https://github.com/maoshultz-droid/VINNet/commit/30148555b5c2a9b9d233e3006458a6deff61a4bd).
+
+[R12](R12.md) · [#12](https://github.com/maoshultz-droid/VINNet/issues/12)
+experiment complete. Adaptive covers 64.92% at 96.12% joint precision,
+including 2,528 correct novel-family pairs. Strict covers 59.92% at 96.87%.
+Opt-in only. Rebuild with python -m research.mask_fit, then mask_eval and
+mask_replay per R12. Next R13 year ambiguity and independent R14 vPIC
+rules. R11 target-market licensing remains open. No release.
 
 ## v0.1 history
 

@@ -24,7 +24,8 @@ def field(value=None, source=None, alternatives=(), support=None, share=None):
 
 
 class Decoder:
-    def __init__(self, root=ROOT):
+    def __init__(self, root=ROOT, masks=None):
+        self.masks = masks
         self.catalog = sqlite3.connect((root/"wmi.db").resolve().as_uri()+"?mode=ro",uri=True)
         self.rules = sqlite3.connect((root/"rules.db").resolve().as_uri()+"?mode=ro",uri=True)
 
@@ -65,6 +66,8 @@ class Decoder:
                     "SELECT field,payload FROM rules WHERE mask=?",(mask,)):
                 if fields[name]["value"] is None:
                     fields[name] = json.loads(payload)
+        if self.masks is not None:
+            fields.update(self.masks.decode(v[:8]))
         return result
 
 
@@ -72,8 +75,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--market", help="UA registration sample or US checksum")
     parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--masks", choices=["adaptive", "strict"], help="Optional UA R12 rules in ROOT/r12")
     args = parser.parse_args()
-    decoder = Decoder(args.root)
+    masks = None
+    if args.masks:
+        from .mask_runtime import Masks
+        masks = Masks(args.root / "r12", strict=args.masks == "strict")
+    decoder = Decoder(args.root, masks)
     try:
         for line in sys.stdin:
             print(json.dumps(decoder.decode(line,args.market),ensure_ascii=False),flush=True)
