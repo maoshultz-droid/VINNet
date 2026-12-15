@@ -16,3 +16,6 @@
   [commit](https://github.com/maoshultz-droid/VINNet/commit/6ba63c2d94c59b99a8446a9f60d48b34b15904bb)
 
 - [R07](R07.md) [#7](https://github.com/maoshultz-droid/VINNet/issues/7) PARTIAL 25 comparisons, mask make 99.24% seen, no unseen coverage. Next R08.
+  [commit](https://github.com/maoshultz-droid/VINNet/commit/859fb32dda6a1c51c7517b7776b5a1f1e873b073)
+
+- [R08](R08.md) [#8](https://github.com/maoshultz-droid/VINNet/issues/8) PASS local CLI/API and SQLite rules. Next R09.

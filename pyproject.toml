@@ -21,6 +21,7 @@ experiments = ["catboost==1.2.10", "scikit-learn==1.10.0", "numpy==2.5.5"]
 
 [project.scripts]
 vinnet-profile = "research.profile:main"
+vinnet-decode = "research.offline:main"
 
 [tool.setuptools.packages.find]
 include = ["research*"]
