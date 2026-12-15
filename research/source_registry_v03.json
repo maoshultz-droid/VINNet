@@ -177,7 +177,8 @@
         "research": "permitted",
         "training": "permitted",
         "redistribution": "permitted"
-      }
+      },
+      "sample_url": "https://assets.publishing.service.gov.uk/media/69ef3ecf9ca985145673b9ec/df_VEH0270.csv"
     },
     {
       "source_id": "uk_dvla_bulk",
