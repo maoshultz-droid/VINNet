@@ -13,3 +13,6 @@
   [commit](https://github.com/maoshultz-droid/VINNet/commit/16fc4c7bbfcf3a298932f722cc8c455a9c3cb399)
 
 - [R06](R06.md) [#6](https://github.com/maoshultz-droid/VINNet/issues/6) PASS UA only 38472 train, 37223 temporal, 5201 unseen. Next R07.
+  [commit](https://github.com/maoshultz-droid/VINNet/commit/6ba63c2d94c59b99a8446a9f60d48b34b15904bb)
+
+- [R07](R07.md) [#7](https://github.com/maoshultz-droid/VINNet/issues/7) PARTIAL 25 comparisons, mask make 99.24% seen, no unseen coverage. Next R08.
