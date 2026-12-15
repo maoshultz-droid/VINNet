@@ -10,3 +10,6 @@
   [commit](https://github.com/maoshultz-droid/VINNet/commit/084e819d9e3066744a148c0f8a0e7951b7de3c53)
 
 - [R05](R05.md) [#5](https://github.com/maoshultz-droid/VINNet/issues/5) PASS public WMI subset 4/4 manufacturer probes. Next R06.
+  [commit](https://github.com/maoshultz-droid/VINNet/commit/16fc4c7bbfcf3a298932f722cc8c455a9c3cb399)
+
+- [R06](R06.md) [#6](https://github.com/maoshultz-droid/VINNet/issues/6) PASS UA only 38472 train, 37223 temporal, 5201 unseen. Next R07.
