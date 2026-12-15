@@ -104,13 +104,25 @@ def build():
     return manifest
 
 
+REVIEW_KEYS = {
+    "v04": {"ru","wa","nl","kz","sales"},
+    "v05": {"cn","kr","jp","ca"},
+    "v06": {"auction","listings","ny","spain","au","ar","ae"},
+}
+
+
+def review_dir(version):
+    if version not in REVIEW_KEYS:
+        raise ValueError("Unknown snapshot")
+    return BASE if version=="v04" else BASE.parent / ("v"+version[2:])
+
+
 def upload(m):
-    version = {"0.4": "v04", "0.5": "v05"}[m["version"]]
-    base = BASE if version == "v04" else BASE.parent / "v5"
+    version = {"0.4": "v04", "0.5": "v05", "0.6": "v06"}[m["version"]]
+    base = review_dir(version)
     if m.get("split") != "review_only" or m.get("training") is not False or m.get("redistribution") is not False:
         raise ValueError("Review-only snapshots required")
-    allowed = {"v04": {"ru","wa","nl","kz","sales"}, "v05": {"cn","kr","jp","ca"}}
-    if not m["files"] or not set(m["files"]) <= allowed[version]:
+    if not m["files"] or not set(m["files"]) <= REVIEW_KEYS[version]:
         raise ValueError("Unexpected review files")
     repo = CONFIG["repo_id"]
     api = HfApi(token=os.environ["HF_TOKEN"])

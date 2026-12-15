@@ -1,0 +1,76 @@
+{
+  "baseline_union": 48057,
+  "listings": {
+    "make_labels": 58,
+    "pairs": 3031,
+    "observations": 1206005,
+    "accepted": 1206005,
+    "vin10": 188085,
+    "families": 14902,
+    "wmi": 361,
+    "absent_r10": 7642,
+    "absent_both": 3202,
+    "multi_label_vin10": 27972
+  },
+  "auction": {
+    "make_labels": 43,
+    "pairs": 1100,
+    "observations": 487531,
+    "accepted": 487531,
+    "vin10": 195163,
+    "families": 18877,
+    "wmi": 383,
+    "absent_r10": 8875,
+    "absent_both": 4824,
+    "multi_label_vin10": 2236
+  },
+  "spain": {
+    "make_labels": 1280,
+    "pairs": 39664,
+    "observations": 1404953,
+    "accepted": 1404953,
+    "vin10": 41604,
+    "families": 15167,
+    "wmi": 1007,
+    "absent_r10": 7406,
+    "absent_both": 7277,
+    "multi_label_vin10": 13204
+  },
+  "ny": {
+    "make_labels": 642,
+    "pairs": 2022,
+    "observations": 245745,
+    "accepted": 245745,
+    "vin10": 72005,
+    "families": 9370,
+    "wmi": 444,
+    "absent_r10": 7233,
+    "absent_both": 5657,
+    "multi_label_vin10": 913
+  },
+  "au": {
+    "make_labels": 76,
+    "pairs": 800,
+    "observations": 16733
+  },
+  "ae": {
+    "make_labels": 65,
+    "pairs": 520,
+    "observations": 10000
+  },
+  "ar": {
+    "make_labels": 573,
+    "pairs": 9980,
+    "observations": 3328644
+  },
+  "combined": {
+    "accepted": 3344234,
+    "vin10": 364751,
+    "families": 40898,
+    "wmi": 1476,
+    "absent_r10": 23206,
+    "absent_both": 18121,
+    "multi_label_vin10": 121423
+  },
+  "candidate_union": 66178
+}
