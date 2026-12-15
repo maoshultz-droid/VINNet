@@ -1,5 +1,7 @@
 # VINNet data research — v0.1
 
+[Current status](reports/STATUS.md) · [Reproduction and benchmark](reports/R09.md)
+
 ## Goal
 
 Build a reproducible inventory of openly accessible VIN datasets and **measure** whether they contain usable VIN-to-vehicle labels. Source descriptions do not substitute for actual row-level audits.
@@ -52,15 +54,6 @@ The report includes total rows, nonempty VINs, format-valid VINs, unique format-
 ```
 
 Example values above are placeholders, **not measurements**.
-
-## Next experiments
-
-1. Profile complete Drom and Cars.com downloads; compare VIN coverage.
-2. Segment by source and WMI, then measure label completeness and contradictory labels per VIN.
-3. Verify North American check digits separately (not globally valid for every market).
-4. Normalize into a privacy-conscious, provenance-aware schema and establish a dataset usage policy.
-5. Build an evaluation split by VIN family/pattern and model year to avoid leakage.
-6. Add wider-market candidates, especially sources with actual full VIN (not just vehicle specifications).
 
 ## Data handling
 

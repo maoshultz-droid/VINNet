@@ -19,3 +19,6 @@
   [commit](https://github.com/maoshultz-droid/VINNet/commit/859fb32dda6a1c51c7517b7776b5a1f1e873b073)
 
 - [R08](R08.md) [#8](https://github.com/maoshultz-droid/VINNet/issues/8) PASS local CLI/API and SQLite rules. Next R09.
+  [commit](https://github.com/maoshultz-droid/VINNet/commit/084f0cb4e6d98c5cedd45a0a6794aebd10456c1e)
+
+- [R09](R09.md) [#9](https://github.com/maoshultz-droid/VINNet/issues/9) PASS benchmark p95 0.10319 ms. No release. Next independent later holdout.
