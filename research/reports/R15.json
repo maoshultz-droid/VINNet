@@ -1,0 +1,20 @@
+{
+  "train": 4200463,
+  "normalized_rows": 33092,
+  "raw_pairs": 8107,
+  "canonical_pairs": 8100,
+  "makes": 423,
+  "compact_collisions": 76,
+  "observation_groups": 27242,
+  "observations": 4097223,
+  "known_pairs": 197989,
+  "raw_hits": 192107,
+  "canonical": 192107,
+  "golf": 3646,
+  "golf_candidates_1": 2547,
+  "unique_format": 237,
+  "golf_candidates_2": 512,
+  "golf_candidates_0": 587,
+  "bytes": 5693440,
+  "seconds": 1.0882924899997306
+}

@@ -1,6 +1,16 @@
-# VINNet data research — v0.1
+# VINNet data research — v0.2
 
 [Current status](reports/STATUS.md) · [Reproduction and benchmark](reports/R09.md)
+
+[Current roadmap](ROADMAP_v0.2.md) · [UA year estimates](reports/R13.md) · [US public rules](reports/R14.md) · [Catalog](reports/R15.md)
+
+After local builds documented in the linked reports, use
+`python -m research.offline --market UA --masks adaptive --production-year`
+for Ukrainian registration estimates or
+`python -m research.offline --market US --us-passenger` for a known
+US passenger car. Both commands read stdin locally. The catalog command
+`python -m research.catalog VW Golf --year 2003` lists possible generations
+given labels. It does not confirm equipment.
 
 ## Goal
 

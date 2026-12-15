@@ -17,7 +17,15 @@ Opt-in only. Rebuild with python -m research.mask_fit, then mask_eval and
 mask_replay per R12. [R13](R13.md) · [#13](https://github.com/maoshultz-droid/VINNet/issues/13)
 UA manufacture-year candidate coverage 70.73%, exact 67.66%, within one
 97.90% among answers. US model year agreed on 12 partial API probes.
-[R14](R14.md) · [#14](https://github.com/maoshultz-droid/VINNet/issues/14) US subset: 595,808 patterns, 19/19 known models matched on partial probes. Next R15 catalog. R11 target-market licensing remains open. No release.
+[R14](R14.md) · [#14](https://github.com/maoshultz-droid/VINNet/issues/14) US subset: 595,808 patterns, 19/19 known models matched on partial probes. [R13 commit](https://github.com/maoshultz-droid/VINNet/commit/fae488109a6ccb7fe86d3d2711c3ac0736d04c81)
+· [R14 commit](https://github.com/maoshultz-droid/VINNet/commit/c1e6602c45c8556db333e428c5594ca28d2b7aa9).
+
+[R15](R15.md) · [#15](https://github.com/maoshultz-droid/VINNet/issues/15)
+partial. 8,100 canonical pairs and six Golf generations. Run
+`python -m research.catalog_build` after R13. Lookup reach 97.15% given
+labels. Next expand authoritative generation references and check alias
+ambiguities before R16 comparisons. R11 rights gaps remain. Keep NZ and
+July–August 2026 reserved. No release.
 
 ## v0.1 history
 
