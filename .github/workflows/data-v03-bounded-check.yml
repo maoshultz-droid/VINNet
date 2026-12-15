@@ -1,0 +1,21 @@
+name: Data v0.3 bounded check
+on:
+  push:
+    branches: [research/data-discovery-v0]
+    paths: ['.github/workflows/data-v03-bounded-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate registry
+        run: python -m research.source_registry_v03 research/source_registry_v03.json
+      - name: Bounded UK official CSV audit
+        run: python -m research.data_probe_v03 --source uk_dft_vehicle_stats --max-bytes 1048576 --max-rows 100
