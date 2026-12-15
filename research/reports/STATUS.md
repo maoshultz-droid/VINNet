@@ -1,11 +1,14 @@
-# VINNet Research v0.1 — 2026-12-15 UTC
+# VINNet Research v0.2 — 2026-12-15 UTC
 
-## v0.2 planning and R10 preflight
+[Roadmap](../ROADMAP_v0.2.md) · [R10](R10.md) · [#10](https://github.com/maoshultz-droid/VINNet/issues/10)
 
-[Roadmap and issues #10–20](../ROADMAP_v0.2.md) · [R10 partial](R10.md).
-Eight of 16 first-member headers contain VIN. Next verify the three 2022 resources,
-freeze an independent window and measure joint make/model coverage.
-R11 international sources and R14 vPIC can proceed independently.
+R10 scaling complete, LCV class verification partial. 4,200,463 training
+vehicles. Joint coverage on 198,037 later vehicles: v0.1 40.04%, model95
+61.02%, model98 54.76%. Precision among evaluable answers 97.08%, 96.83%
+and 97.32% respectively. R10 contains local build and replay commands.
+No published weights. No model predictions for 7,898 novel-family vehicles.
+Keep July–August 2026 locked. Next R11 international eligibility and R12
+adaptive masks. R14 can proceed independently. No release.
 
 ## v0.1 history
 

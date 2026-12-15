@@ -16,6 +16,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+scale = ["duckdb==2.0.1", "pyarrow==23.0.1"]
 dev = ["pytest>=8,<10"]
 experiments = ["catboost==1.2.10", "scikit-learn==1.10.0", "numpy==2.5.5"]
 
