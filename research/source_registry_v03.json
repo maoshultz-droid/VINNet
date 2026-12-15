@@ -1,0 +1,381 @@
+{
+  "schema_version": "0.3",
+  "last_reviewed_utc": "2026-12-16",
+  "sources": [
+    {
+      "source_id": "ua_mvs",
+      "name": "Ukraine MVS vehicle register",
+      "publisher": "МВС України",
+      "jurisdiction": "UA",
+      "url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
+      "identifier_type": "full_vin",
+      "evidence_state": "measured_full",
+      "has_individual_full_vin": true,
+      "schema_fields": [
+        "VIN",
+        "BRAND",
+        "MODEL",
+        "MAKE_YEAR",
+        "BODY",
+        "FUEL",
+        "CAPACITY"
+      ],
+      "novelty_priority": 4,
+      "next_step": "Use existing eligible partition, re-evaluate privacy and provenance before distributing artifacts",
+      "rights_evidence_url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
+      "verification": {
+        "method": "project R10 full local streaming audit",
+        "detail": "R10 verified 5,238,714 unique screened VIN keys from 2021-2026 records; 4,200,463 train, owner and personal fields excluded"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "permitted",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "cars_com_listings",
+      "name": "Cars.com listings hosted on Hugging Face",
+      "publisher": "KTHESAT / upstream Cars.com",
+      "jurisdiction": "US",
+      "url": "https://huggingface.co/datasets/KTHESAT/usa-used-car-market-cars-com",
+      "identifier_type": "full_vin",
+      "evidence_state": "measured_full",
+      "has_individual_full_vin": true,
+      "schema_fields": [
+        "vin",
+        "make",
+        "model",
+        "year",
+        "trim",
+        "engine",
+        "drivetrain"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Verify original listing owner rights; no training until resolved",
+      "verification": {
+        "method": "project R02 full parquet audit",
+        "detail": "R02 1,600,411 distinct syntactically valid VIN; overlapping trim/engine labels observed"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "drom_listings",
+      "name": "Drom resale archive hosted on Hugging Face",
+      "publisher": "zavzyatiy / upstream Drom",
+      "jurisdiction": "RU/CIS",
+      "url": "https://huggingface.co/datasets/zavzyatiy/cars_from_drom.ru_archive_2007-2025",
+      "identifier_type": "mixed",
+      "evidence_state": "verified_sample",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "VIN",
+        "Комплектация",
+        "Название машины",
+        "Год",
+        "Номер кузова"
+      ],
+      "novelty_priority": 1,
+      "next_step": "Low priority unless new source with unmasked permitted data; rights unresolved",
+      "verification": {
+        "method": "project R11 nonrandom sampled CSV windows",
+        "detail": "R11 sampled 46,326 records in 5 byte windows: 427 masked VIN; zero full 17-char matches"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "nzta_fleet",
+      "name": "NZ vehicle fleet open data",
+      "publisher": "NZ Transport Agency Waka Kotahi",
+      "jurisdiction": "NZ",
+      "url": "https://nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets",
+      "identifier_type": "vin11",
+      "evidence_state": "verified_sample",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "VIN first 11",
+        "chassis first 7",
+        "make",
+        "model",
+        "vehicle facts"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Download authorized annual CSV with limited projection; keep original NZ cohort reserved for final independent evaluation",
+      "rights_evidence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "verification": {
+        "method": "official publisher CSV description plus project R11 sample",
+        "detail": "Official description says VIN restricted to first 11, chassis to first 7; R11 tested 1000 sampled rows with 925 labeled usable VIN11 prefixes"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "permitted",
+        "redistribution": "permitted"
+      }
+    },
+    {
+      "source_id": "us_vpic",
+      "name": "NHTSA vPIC offline decoding database",
+      "publisher": "NHTSA",
+      "jurisdiction": "US",
+      "url": "https://vpic.nhtsa.dot.gov/Downloads",
+      "identifier_type": "vin_pattern",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "VIN decoding rules",
+        "manufacturer",
+        "pattern",
+        "vehicle variables"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Acquire version 4.12 PostgreSQL zip; inspect schema/checksum/terms and delta against R14; do not publish restored DB without review",
+      "verification": {
+        "method": "official downloads webpage and R14",
+        "detail": "Official v4.12 update 2026-12-12; PostgreSQL custom zip 68.0 MB, plain zip 73.2 MB; database limited to decoding; R14 old subset 595,808 patterns"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "uk_dft_vehicle_stats",
+      "name": "DfT DVLA UK vehicle licensing data CSV",
+      "publisher": "UK DfT and DVLA",
+      "jurisdiction": "GB",
+      "url": "https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files",
+      "identifier_type": "aggregate_catalog",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "BodyType",
+        "Make",
+        "GenModel",
+        "Model",
+        "Fuel",
+        "EngineSizeSimple",
+        "EngineSizeDesc",
+        "YearManufacture"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Download df_VEH0270 for permitted catalog vocabulary and engine size bands; parse [c] confidentiality tokens correctly",
+      "rights_evidence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "verification": {
+        "method": "official published CSV schema as of 2026-09-23",
+        "detail": "DfT page details df_VEH0270 CSV 9.24MB and other model/age aggregate CSVs; rows represent grouped counts, not individual VIN"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "permitted",
+        "redistribution": "permitted"
+      }
+    },
+    {
+      "source_id": "uk_dvla_bulk",
+      "name": "DVLA bulk vehicle identifying data access process",
+      "publisher": "UK DVLA",
+      "jurisdiction": "GB",
+      "url": "https://www.gov.uk/government/publications/bulk-data-set-information-for-vehicle-buyers",
+      "identifier_type": "full_vin",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": true,
+      "schema_fields": [
+        "VRN",
+        "VIN",
+        "make",
+        "model"
+      ],
+      "novelty_priority": 2,
+      "next_step": "Investigate eligibility, cost and permitted reuse; exclude from no-paid acquisition until confirmed free",
+      "verification": {
+        "method": "official DVLA data product description, updated 2026-01-12",
+        "detail": "Official statement confirms VIN in a bulk data product; not a freely downloadable open file"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "uk_dvsa_mot",
+      "name": "DVSA MOT history bulk and delta API",
+      "publisher": "UK DVSA",
+      "jurisdiction": "GB",
+      "url": "https://documentation.history.mot.api.gov.uk/mot-history-api/download-vehicle-mot-history-data",
+      "identifier_type": "mixed",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": null,
+      "schema_fields": [
+        "vehicle",
+        "MOT tests",
+        "historical status"
+      ],
+      "novelty_priority": 3,
+      "next_step": "Inspect API schema, authentication, terms and inclusion of VIN; do not request bulk without authorization",
+      "verification": {
+        "method": "official documentation, no API access",
+        "detail": "Official authenticated /v1/trade/vehicles/bulk-download publishes weekly bulk and daily delta; VIN availability and rights not verified"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "nl_rdw_vehicle",
+      "name": "RDW registered vehicles public dataset",
+      "publisher": "RDW",
+      "jurisdiction": "NL",
+      "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+      "identifier_type": "model_catalog",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "kenteken",
+        "merk",
+        "handelsbenaming",
+        "plaats_chassisnummer"
+      ],
+      "novelty_priority": 3,
+      "next_step": "Check additional RDW tables for homologation/type-variant-version IDs; avoid registration identifiers in Git",
+      "verification": {
+        "method": "official metadata plus R11 schema sample",
+        "detail": "Public page identifies kenteken and vehicle characteristics; earlier R11 sampled 500 and found no full VIN field; plaats_chassisnummer is location of chassis number"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "cn_miit",
+      "name": "MIIT certified vehicle product announcement lookup",
+      "publisher": "China MIIT",
+      "jurisdiction": "CN",
+      "url": "https://wap.miit.gov.cn/jgsj/zbys/gzdt/art/2019/art_0dad606713eb4430b110161999462773.html",
+      "identifier_type": "type_approval",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "manufacturer",
+        "model type",
+        "public technical parameters",
+        "model parameter PDFs"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Verify live query, sample model PDF metadata, exact extractable fields and copyright/reuse terms",
+      "verification": {
+        "method": "official MIIT documentation",
+        "detail": "Official announcement says free lookup and PDF parameters from publication batch 173 onward; no full VIN bulk data confirmed"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "au_rav",
+      "name": "Australian Register of Approved Vehicles",
+      "publisher": "Australian Department of Infrastructure",
+      "jurisdiction": "AU",
+      "url": "https://www.rover.infrastructure.gov.au/RAVPublicSearch/",
+      "identifier_type": "full_vin",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": true,
+      "schema_fields": [
+        "VIN lookup",
+        "vehicle approval"
+      ],
+      "novelty_priority": 2,
+      "next_step": "Seek authorized type approval documents or publicly downloadable non-identifier catalog; do not enumerate VINs",
+      "verification": {
+        "method": "official RAV public search documentation",
+        "detail": "Official search accepts individual VIN; this is not an open bulk VIN feed and enumeration is disallowed"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "restricted",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "source_id": "jp_mlit_portal",
+      "name": "Japanese MLIT vehicle approvals portal lead",
+      "publisher": "Japan MLIT",
+      "jurisdiction": "JP",
+      "url": "https://www.mlit.go.jp/",
+      "identifier_type": "type_approval",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "novelty_priority": 4,
+      "next_step": "Find exact 型式指定 official data export and provenance; Japanese frame numbers are separate",
+      "verification": {
+        "method": "candidate lead not inspected in this pass",
+        "detail": "Only ministry homepage verified in discovery plan; no specific usable dataset or terms verified"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "kr_data_portal",
+      "name": "Korea public data portal lead",
+      "publisher": "Korean public data portal",
+      "jurisdiction": "KR",
+      "url": "https://www.data.go.kr/",
+      "identifier_type": "mixed",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "novelty_priority": 4,
+      "next_step": "Find specific 자동차 차량제원 or 인증 data entries with concrete API schema and terms",
+      "verification": {
+        "method": "candidate lead not inspected in this pass",
+        "detail": "Portal lead; no VIN-bearing licensed dataset proven"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "in_data_portal",
+      "name": "India public open data portal lead",
+      "publisher": "Government of India",
+      "jurisdiction": "IN",
+      "url": "https://www.data.gov.in/",
+      "identifier_type": "mixed",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "novelty_priority": 3,
+      "next_step": "Search वाहन chassis and homologation / CMVR model certification with access and privacy checks",
+      "verification": {
+        "method": "candidate lead not inspected in this pass",
+        "detail": "Portal lead; no full VIN public dataset proven"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    }
+  ]
+}
