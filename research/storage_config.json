@@ -11,5 +11,5 @@
     "nz_holdout",
     "ua_2026_07_08"
   ],
-  "status": "owner_reports_created; authentication and visibility not verified"
+  "status": "private synthetic roundtrip passed; general uploads disabled"
 }
