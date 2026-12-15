@@ -7,8 +7,8 @@ vehicles. Joint coverage on 198,037 later vehicles: v0.1 40.04%, model95
 61.02%, model98 54.76%. Precision among evaluable answers 97.08%, 96.83%
 and 97.32% respectively. R10 contains local build and replay commands.
 No published weights. No model predictions for 7,898 novel-family vehicles.
-Keep July–August 2026 locked. Next R11 international eligibility and R12
-adaptive masks. R14 can proceed independently. No release.
+Keep July–August 2026 locked. [R11](R11.md) partial: NZ 925 labeled prefixes reserved,
+no new full VIN source. Next R12 adaptive masks. R14 can proceed independently. No release.
 
 ## v0.1 history
 
