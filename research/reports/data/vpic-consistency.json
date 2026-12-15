@@ -1,0 +1,14 @@
+{
+  "sha256": "53ddb895add3fa4224db580c34dc7163197b44ccadaefc7d22cd539d74ddb2ef",
+  "kw_vs_hp": {
+    "unmatched": 5657,
+    "review": 247,
+    "within_tolerance": 3569
+  },
+  "nonpositive": {
+    "Battery Energy (KWh) From": 2,
+    "Battery Voltage (Volts) From": 1,
+    "Number of Battery Packs per Vehicle": 1,
+    "Wheelbase (inches) From": 3
+  }
+}

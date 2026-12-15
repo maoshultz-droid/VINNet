@@ -1,0 +1,121 @@
+{
+  "all": {
+    "vehicles": 4200463,
+    "wmi": 1361,
+    "families": 42100
+  },
+  "vpic_three_character_match": {
+    "vehicles": 2760089,
+    "wmi": 474,
+    "families": 29476
+  },
+  "catalog_pair_overlap": {
+    "ua_uk": 172,
+    "ua_nl": 169,
+    "all_three": 34
+  },
+  "make_labels": {
+    "LADA": {
+      "vehicles": 4668,
+      "families": 68,
+      "models": 66,
+      "grouped_vehicles": 3332
+    },
+    "ВАЗ": {
+      "vehicles": 250112,
+      "families": 369,
+      "models": 222,
+      "grouped_vehicles": 210007
+    },
+    "ГАЗ": {
+      "vehicles": 27470,
+      "families": 460,
+      "models": 414,
+      "grouped_vehicles": 9009
+    },
+    "УАЗ": {
+      "vehicles": 5819,
+      "families": 205,
+      "models": 138,
+      "grouped_vehicles": 1142
+    },
+    "BYD": {
+      "vehicles": 4364,
+      "families": 49,
+      "models": 50,
+      "grouped_vehicles": 3461
+    },
+    "CHERY": {
+      "vehicles": 30526,
+      "families": 104,
+      "models": 44,
+      "grouped_vehicles": 27451
+    },
+    "GEELY": {
+      "vehicles": 19898,
+      "families": 116,
+      "models": 56,
+      "grouped_vehicles": 17440
+    },
+    "HAVAL": {
+      "vehicles": 2360,
+      "families": 16,
+      "models": 9,
+      "grouped_vehicles": 2085
+    },
+    "CHANGAN": {
+      "vehicles": 227,
+      "families": 24,
+      "models": 28,
+      "grouped_vehicles": 63
+    },
+    "ZEEKR": {
+      "vehicles": 1192,
+      "families": 10,
+      "models": 10,
+      "grouped_vehicles": 1062
+    },
+    "BAIC": {
+      "vehicles": 133,
+      "families": 10,
+      "models": 12,
+      "grouped_vehicles": 84
+    },
+    "GREAT WALL": {
+      "vehicles": 2777,
+      "families": 50,
+      "models": 28,
+      "grouped_vehicles": 1828
+    },
+    "JAC": {
+      "vehicles": 2366,
+      "families": 45,
+      "models": 34,
+      "grouped_vehicles": 1502
+    },
+    "FAW": {
+      "vehicles": 774,
+      "families": 33,
+      "models": 27,
+      "grouped_vehicles": 313
+    },
+    "JETOUR": {
+      "vehicles": 131,
+      "families": 4,
+      "models": 4,
+      "grouped_vehicles": 89
+    },
+    "DONGFENG": {
+      "vehicles": 183,
+      "families": 24,
+      "models": 24,
+      "grouped_vehicles": 40
+    },
+    "DONG FENG": {
+      "vehicles": 153,
+      "families": 16,
+      "models": 14,
+      "grouped_vehicles": 30
+    }
+  }
+}

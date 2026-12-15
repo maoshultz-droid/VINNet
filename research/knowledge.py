@@ -32,7 +32,7 @@ def build():
     db = duckdb.connect()
     create(db)
     stats = {}
-    for key in ("uk", "nl"):
+    for key in ("uk", "nl", "ua"):
         receipt = json.loads((REPORTS / f"{key}.json").read_text())
         m = receipt["manifest"]
         sid = m["source_id"]
@@ -43,6 +43,8 @@ def build():
         db.execute("INSERT INTO sources VALUES (?,?,?)", [sid, m["source_revision"], m["url"]])
         db.read_parquet([str(base / m["prefix"] / f["name"]) for f in m["files"]]).create_view(key)
         make, model = ("Make", "Model") if key == "uk" else ("merk", "handelsbenaming")
+        if key == "ua":
+            make, model = "make", "model"
         db.execute(f"""CREATE TEMP TABLE rows_{key} AS
             SELECT row_number() OVER () AS idx, *, {make} AS brand, {model} AS label
             FROM {key} WHERE {make} IS NOT NULL AND {model} IS NOT NULL
@@ -53,18 +55,22 @@ def build():
             model_{key}(brand,label) AS mid, make_{key}(brand,label) AS bid FROM rows_{key};
             INSERT OR IGNORE INTO entities SELECT DISTINCT mid,'models' FROM mapped_{key};
             INSERT OR IGNORE INTO entities SELECT DISTINCT bid,'makes' FROM mapped_{key}""")
+        manufacture = "try_cast(manufacture_year AS SMALLINT)" if key == "ua" else "NULL"
         for field in m["columns"]:
             name = "first_registration_count" if field.isdecimal() else {
-                "cilinderinhoud": "displacement_cc", "EngineSizeDesc": "engine_band",
+                "cc": "displacement_cc", "cilinderinhoud": "displacement_cc", "EngineSizeDesc": "engine_band",
                 "typegoedkeuringsnummer": "type_approval", "uitvoering": "version",
                 make: "make", model: "model"}.get(field, field)
             db.execute(f"""INSERT INTO observations SELECT mid, ?, idx, ?, ?, "{field}",
-                'catalog_compatible','source_transcription',?,NULL,NULL,NULL,NULL,?
+                'catalog_compatible','source_transcription',?,NULL,NULL,{manufacture},NULL,?
                 FROM mapped_{key} WHERE "{field}" IS NOT NULL""",
-                [sid, name, field, m["registration_market"], int(field) if field.isdecimal() else None])
+                [sid, name, m["field_sources"][field], m["registration_market"], int(field) if field.isdecimal() else None])
         stats[key] = db.execute(f"SELECT count(distinct mid) FROM mapped_{key}").fetchone()[0]
     stats["shared_candidate_pairs"] = db.execute("""SELECT count(*) FROM
         (SELECT mid FROM mapped_uk INTERSECT SELECT mid FROM mapped_nl)""").fetchone()[0]
+    stats["three_market_candidate_pairs"] = db.execute("""SELECT count(*) FROM
+        (SELECT mid FROM mapped_uk INTERSECT SELECT mid FROM mapped_nl
+         INTERSECT SELECT mid FROM mapped_ua)""").fetchall()[0][0]
     stats["observations"] = db.execute("SELECT count(*) FROM observations").fetchone()[0]
     db.execute("COPY observations TO 'data/processed/observations.parquet' (FORMAT PARQUET, COMPRESSION ZSTD)")
     db.execute("COPY entities TO 'data/processed/entities.parquet' (FORMAT PARQUET, COMPRESSION ZSTD)")

@@ -27,3 +27,26 @@ def test_consensus_and_suppression(tmp_path):
     rows = list(csv.DictReader(output.open()))
     assert len(rows) == 1 and rows[0]["vehicles"] == "20"
     assert set(rows[0]) == set("segment make model body fuel cc manufacture_year vehicles".split())
+
+
+def test_hp_conversion_is_only_a_consistency_check():
+    from research.vpic_consistency import compare
+    assert compare(75, {100}) == "within_tolerance"
+    assert compare(75, {150}) == "review"
+    assert compare(75, set()) == "unmatched"
+    assert compare(75, {100, 110}) == "ambiguous"
+    assert compare(75, {0}) == "nonpositive"
+
+
+def test_catalog_only_ua():
+    from research.catalog_storage import approved, SOURCES
+    assert not approved(SOURCES["ua_mvs"])
+    assert approved(SOURCES["ua_mvs_groups"])
+    assert not approved(dict(SOURCES["ua_mvs_groups"], has_individual_full_vin=True))
+
+
+def test_manual_pin_before_parsing():
+    import pytest
+    from research.uaz_documents import inspect
+    with pytest.raises(ValueError, match="revision"):
+        inspect("manual-profi-2025", b"wrong document")
