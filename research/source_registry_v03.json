@@ -27,7 +27,12 @@
         "method": "project R10 full local streaming audit",
         "detail": "R10 verified 5,238,714 unique screened VIN keys from 2021-2026 records; 4,200,463 train, owner and personal fields excluded",
         "inventory": "16/16 R10 ids, sizes and last_modified match CKAN, CC BY. No cloud VIN clearance.",
-        "refresh": "Six annual ZIP SHA pins replayed, 5238714 unique through June 2026. No individual cloud upload."
+        "refresh": "Six annual ZIP SHA pins replayed, 5238714 unique through June 2026. No individual cloud upload.",
+        "legal_sources": [
+          "https://zakon.rada.gov.ua/laws/show/2939-17/print",
+          "https://zakon.rada.gov.ua/laws/show/2297-17/print",
+          "https://huggingface.co/terms-of-service"
+        ]
       },
       "rights": {
         "research": "permitted",
@@ -151,7 +156,12 @@
         "method": "official downloads webpage and R14",
         "detail": "Official v4.12 update 2026-12-12; PostgreSQL custom zip 68.0 MB, plain zip 73.2 MB; database limited to decoding; R14 old subset 595,808 patterns",
         "r14_reproduced": 595808,
-        "extra_candidates": 41169
+        "extra_candidates": 41169,
+        "kw_hp_consistency": {
+          "unmatched": 5657,
+          "review": 247,
+          "within_tolerance": 3569
+        }
       },
       "rights": {
         "research": "permitted",
@@ -421,7 +431,83 @@
         "assembly plant"
       ],
       "verification": {
-        "method": "PDF pp. 4-5, fig 1.2; XTT structure and model year, engine references"
+        "method": "PDF pp. 4-5, fig 1.2; XTT structure and model year, engine references",
+        "additional_documents": [
+          {
+            "url": "https://www.uaz.ru/data/uploads/uaz/originals/manual-profi-2025.pdf",
+            "sha256": "e9fad977150689d4480ab8581b1ae9202980136117f4dd7055760b34b590ceaf",
+            "bytes": 1838181,
+            "edition": "2025-09-22",
+            "evidence": "catalog_compatible",
+            "confidence": "manual transcription",
+            "rights": "review before dataset reuse",
+            "model_indices": [
+              "236022",
+              "236324"
+            ],
+            "pages": {
+              "5": {
+                "vis_components": [
+                  "model_year",
+                  "assembly_plant",
+                  "serial"
+                ]
+              },
+              "9": {
+                "engine": "ЗМЗ-409051",
+                "displacement_cc": 2693,
+                "power_kw": 110,
+                "torque_nm": 235.4
+              },
+              "10": {
+                "transmission": "manual",
+                "speeds": 5
+              }
+            }
+          },
+          {
+            "url": "https://www.uaz.ru/data/uploads/uaz/originals/patriot-pickup-2026.pdf",
+            "sha256": "19b7ce8f3aad006d4c107fd2420c06d0c0ad77e84963feab756b4b08fee88a5f",
+            "bytes": 2276946,
+            "edition": "2026-07-22",
+            "evidence": "catalog_compatible",
+            "confidence": "manual transcription",
+            "rights": "review before dataset reuse",
+            "model_indices": [
+              "3163",
+              "23632"
+            ],
+            "pages": {
+              "5": {
+                "vis_components": [
+                  "model_year",
+                  "assembly_plant",
+                  "serial"
+                ]
+              },
+              "9": {
+                "engine": "ЗМЗ-409051",
+                "displacement_cc": 2693,
+                "power_kw": 110,
+                "torque_nm": 235.4
+              },
+              "10": {
+                "transmission": "manual",
+                "speeds": 5
+              }
+            }
+          },
+          {
+            "url": "https://www.uaz.ru/data/uploads/uaz/originals/manual-profi-vans-2025.pdf",
+            "sha256": "2fde79a73c2d07cec3aa275a78f48a17985346841be0a5d9a82626b98145e30d",
+            "bytes": 744911,
+            "edition": "2025-05-15",
+            "evidence": "catalog_compatible",
+            "confidence": "manual transcription",
+            "rights": "review before dataset reuse",
+            "model_indices": []
+          }
+        ]
       },
       "novelty_priority": 4,
       "next_step": "Check official terms and permitted technical fields",
@@ -455,24 +541,30 @@
     },
     {
       "source_id": "eaeu",
-      "name": "ЕАЭС",
+      "name": "TR TS 018/2011 Appendix 7",
       "publisher": "ЕАЭС",
       "jurisdiction": "EAEU",
-      "url": "https://tech.eaeunion.org/",
-      "identifier_type": "type_approval",
-      "evidence_state": "lead_only",
+      "url": "https://eec.eaeunion.org/upload/medialibrary/2a3/TR-TS-018_2011.pdf",
+      "identifier_type": "vin_pattern",
+      "evidence_state": "verified_documentation",
       "has_individual_full_vin": null,
-      "schema_fields": [],
+      "schema_fields": [
+        "WMI",
+        "descriptor",
+        "conditional year code",
+        "optional assembly plant"
+      ],
       "verification": {
-        "method": "Portal returned HTML, no verified OTTS export"
+        "method": "465-page EEC PDF, pp. 289–291. Extracted 40 codes from Table 1. No individual approvals."
       },
       "novelty_priority": 4,
-      "next_step": "Check official terms and permitted technical fields",
+      "next_step": "Verify applicable amendments and obtain licensed OTTS records.",
       "rights": {
         "research": "uncertain",
         "training": "uncertain",
         "redistribution": "uncertain"
-      }
+      },
+      "sha256": "2982eff5c3acf27cfbacb0b33bc4a2e987d7f5c6f15a7fa755e8b06f246ee65b"
     },
     {
       "source_id": "unece",

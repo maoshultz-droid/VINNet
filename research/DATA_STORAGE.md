@@ -29,7 +29,7 @@ Manifest: schema_version, snapshot_id, created_utc, source_id, source_revision, 
 
 ## Catalog execution
 
-The [verified checkpoint](reports/data/DATA_ACQUISITION_SUMMARY.md) has two explicit SHA-256 exceptions in storage_config.catalog_pins for aggregate UK and projected NL catalogs. allow_real_upload remains false for general datasets. No code path for training, quarantine or holdouts is enabled by these exceptions.
+The [verified checkpoint](reports/data/DATA_ACQUISITION_SUMMARY.md) has three explicit SHA-256 exceptions in storage_config.catalog_pins for aggregate UK, projected NL and [grouped UA](reports/data/UA_REFRESH.md) catalogs. allow_real_upload remains false for general datasets. No code path for training, quarantine or holdouts is enabled by these exceptions.
 
 Run `python -m research.catalog_storage uk --upload` or substitute `nl`. The builder accepts only pinned source bytes, checks the exact header, preserves token strings and removes identical tuples. It targets 96 MiB ZSTD shards with a 128 MiB ceiling. It materializes these small catalog inputs in RAM. Use a streaming projection for larger sources before extending the allowlist.
 

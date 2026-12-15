@@ -50,3 +50,11 @@ def test_manual_pin_before_parsing():
     from research.uaz_documents import inspect
     with pytest.raises(ValueError, match="revision"):
         inspect("manual-profi-2025", b"wrong document")
+
+
+def test_eaeu_year_requires_documented_role():
+    from research.eaeu_reference import year_candidates
+    assert not year_candidates("T")
+    assert not year_candidates("T", documented_role="registration_year")
+    assert year_candidates("T", documented_role="model_year") == [2026]
+    assert year_candidates("1", documented_role="manufacture_year") == [2001, 2031]

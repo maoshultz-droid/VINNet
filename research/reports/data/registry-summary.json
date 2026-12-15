@@ -1,18 +1,18 @@
 {
-  "source_count": 20,
+  "source_count": 21,
   "by_identifier_type": {
-    "aggregate_catalog": 2,
+    "aggregate_catalog": 3,
     "full_vin": 4,
     "mixed": 4,
     "model_catalog": 1,
-    "type_approval": 6,
+    "type_approval": 5,
     "vin11": 1,
-    "vin_pattern": 2
+    "vin_pattern": 3
   },
   "by_evidence_state": {
-    "lead_only": 8,
-    "measured_full": 3,
-    "verified_documentation": 6,
+    "lead_only": 7,
+    "measured_full": 4,
+    "verified_documentation": 7,
     "verified_sample": 3
   },
   "training_rights_permitted_count": 3,
@@ -30,6 +30,7 @@
     "ru_fsa",
     "ru_uaz",
     "ua_mvs",
+    "ua_mvs_groups",
     "unece",
     "in_data_portal",
     "nl_rdw_vehicle",
