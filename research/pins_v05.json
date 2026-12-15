@@ -1,0 +1,58 @@
+{
+  "ca2": [
+    "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/026e45b4-eb63-451f-b34f-d9308ea3a3d9/download/my2012-2026-battery-electric-vehicles.csv",
+    "d37f52ee8049e93b37f66ac233b037e6abe0218ef3635ef6cbddf8fb8c675f51"
+  ],
+  "ca4": [
+    "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/8812228b-a6aa-4303-b3d0-66489225120d/download/my2012-2026-plug-in-hybrid-electric-vehicles.csv",
+    "4093cb5edad631210d7957a84967566b6b1196decdfbbdc0c345dea9a78c5c8a"
+  ],
+  "ca6": [
+    "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/9df1b18d-d036-4783-a61c-99f1f75b3ac5/download/my2026-fuel-consumption-ratings.csv",
+    "88144b951172df0251b4049ea560ed30c765f418298ed459484f3b906f661991"
+  ],
+  "ca8": [
+    "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/d589f2bc-9a85-4f65-be2f-20f17debfcb1/download/my2025-fuel-consumption-ratings.csv",
+    "46088cd4853987ef7a684f0b0af86e93e83dfaa378607a4750958c996248639c"
+  ],
+  "ca10": [
+    "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/c98b9dc8-b23f-4cd8-8b19-e892da1e4688/download/my2015-2024-fuel-consumption-ratings.csv",
+    "adb157dccde5d954d34b8a068f9dd604ad28b0050d2bb3ba17d26678761d2cb7"
+  ],
+  "ca12": [
+    "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/42495676-28b7-40f3-b0e0-3d7fe005ca56/download/my1995-2014-fuel-consumption-ratings-5-cycle.csv",
+    "a99334ab5e08f32ad8cb5c378eb6a9620b7a202853259f89ffa655dcf11e0f5a"
+  ],
+  "jp337994": [
+    "https://www.mlit.go.jp/jidosha/content/001337994.xls",
+    "df9ad6656074b9659892fd9ae6b3d055236ec434bef7ca7752eee28c2eb4892c"
+  ],
+  "jp337993": [
+    "https://www.mlit.go.jp/jidosha/content/001337993.xls",
+    "a77f9fbd1de369790e55e40e4ea3db8252d8909712f67e0bdff58192236214a2"
+  ],
+  "jp339180": [
+    "https://www.mlit.go.jp/jidosha/content/001339180.xls",
+    "c57d236a1207da31d7cd0f4ef048c720ed5a341ec16d2d4715e516812cf1d055"
+  ],
+  "jp339183": [
+    "https://www.mlit.go.jp/jidosha/content/001339183.xls",
+    "ce57f93ae5678fe394975e76c438f003649fddde307eb03b07ac77144f821699"
+  ],
+  "jp337997": [
+    "https://www.mlit.go.jp/jidosha/content/001337997.xls",
+    "d78cd394336cb9392c4f7e8c34b67637c7ac3f1eeae2d795d0ce4de67cd3e9af"
+  ],
+  "jp337996": [
+    "https://www.mlit.go.jp/jidosha/content/001337996.xls",
+    "31371e2e35d43f98425d63fd1674709eee32668fa47e7a891b9d8ceb93d9f9e9"
+  ],
+  "kr": [
+    "https://www.kaggle.com/api/v1/datasets/download/automarketapicom/south-korea-used-cars-encar-delisted",
+    "09ffbd4c4e17c7fdfd17d7829b56b8848bf975a296eda5581e5b4784a1f1b332"
+  ],
+  "car_info": [
+    "https://raw.githubusercontent.com/tianchaoyang/cardata_sql/bd8fd3c6f70c1fc4fd778d5c5b9eb8e78930d5dd/car_info.sql",
+    "1997a3252a196a8871370157829a6c57814679155634a2efcbe2ad26d96f9742"
+  ]
+}

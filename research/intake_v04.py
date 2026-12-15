@@ -105,24 +105,31 @@ def build():
 
 
 def upload(m):
+    version = {"0.4": "v04", "0.5": "v05"}[m["version"]]
+    base = BASE if version == "v04" else BASE.parent / "v5"
+    if m.get("split") != "review_only" or m.get("training") is not False or m.get("redistribution") is not False:
+        raise ValueError("Review-only snapshots required")
+    allowed = {"v04": {"ru","wa","nl","kz","sales"}, "v05": {"cn","kr","jp","ca"}}
+    if not m["files"] or not set(m["files"]) <= allowed[version]:
+        raise ValueError("Unexpected review files")
     repo = CONFIG["repo_id"]
     api = HfApi(token=os.environ["HF_TOKEN"])
     info = api.dataset_info(repo)
     if repo != "Mao2/VINNet-Datasets" or info.private is not True:
         raise ValueError("Expected private destination")
     data = json.dumps(m, sort_keys=True, ensure_ascii=False, indent=2).encode()
-    prefix = "quarantine/v04/" + hashlib.sha256(data).hexdigest()[:20] + "/"
+    prefix = f"quarantine/{version}/" + hashlib.sha256(data).hexdigest()[:20] + "/"
     path = prefix + "manifest.json"
     revision = info.sha
     if path not in {s.rfilename for s in info.siblings}:
         ops = [CommitOperationAdd(path,data)]
         for key,entry in m["files"].items():
-            local = BASE / (key+".parquet")
+            local = base / (key+".parquet")
             if sha(local) != entry["sha256"]:
                 raise ValueError("Changed shard")
             ops.append(CommitOperationAdd(prefix+local.name, local))
         revision = api.create_commit(repo, repo_type="dataset", operations=ops,
-            commit_message="Isolated v0.4 technical projections pending review", parent_commit=info.sha).oid
+            commit_message=f"Isolated {version} technical projections pending review", parent_commit=info.sha).oid
     with tempfile.TemporaryDirectory() as tmp:
         def get(name):
             return Path(hf_hub_download(repo, prefix+name, repo_type="dataset", revision=revision,
