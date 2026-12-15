@@ -24,13 +24,16 @@ def field(value=None, source=None, alternatives=(), support=None, share=None):
 
 
 class Decoder:
-    def __init__(self, root=ROOT, masks=None, production=None):
+    def __init__(self, root=ROOT, masks=None, production=None, us_passenger=None):
+        self.us_passenger = us_passenger
         self.production = production
         self.masks = masks
         self.catalog = sqlite3.connect((root/"wmi.db").resolve().as_uri()+"?mode=ro",uri=True)
         self.rules = sqlite3.connect((root/"rules.db").resolve().as_uri()+"?mode=ro",uri=True)
 
     def close(self):
+        if self.us_passenger is not None:
+            self.us_passenger.close()
         self.catalog.close()
         self.rules.close()
 
@@ -60,6 +63,21 @@ class Decoder:
                     fields[name] = field(values[0],"vPIC 2026-12")
                 else:
                     fields[name] = field(None,"vPIC 2026-12",values)
+        if market == "US" and self.us_passenger is not None:
+            from .years import us_year
+            if self.us_passenger.checksum_exception(v):
+                result["checksum"] = "vpic_exception"
+            year = us_year(v)
+            facts = self.us_passenger.decode(v, year, market)
+            mapping = {"Make":"make", "Model":"model", "BodyClass":"body",
+                       "DriveType":"drive","FuelTypePrimary":"fuel","Trim":"trim",
+                       "EngineCylinders":"cylinders","DisplacementCC":"displacement_cc",
+                       "TransmissionStyle":"transmission","TransmissionSpeeds":"speeds",
+                       "EngineModel":"engine_model","EngineHP":"engine_hp"}
+            fields["model_year"] = field(year,"US passenger year code") if facts else field()
+            for key,name in mapping.items():
+                if key in facts:
+                    fields[name] = field(facts[key],"NHTSA vPIC 2026-12 public pattern")
         if market != "UA":
             return result
         for mask in (v[:8],v[:3]):
@@ -80,6 +98,7 @@ def main():
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--masks", choices=["adaptive", "strict"], help="Optional UA R12 rules in ROOT/r12")
     parser.add_argument("--production-year", action="store_true", help="Estimate UA registration MAKE_YEAR")
+    parser.add_argument("--us-passenger", action="store_true", help="US passenger car rules only, requires --market US")
     args = parser.parse_args()
     masks = None
     if args.masks:
@@ -89,7 +108,13 @@ def main():
     if args.production_year:
         from .years import ProductionYear
         production = ProductionYear(args.root)
-    decoder = Decoder(args.root, masks, production)
+    us = None
+    if args.us_passenger:
+        if args.market != "US":
+            parser.error("--us-passenger requires --market US")
+        from .us_rules import USRules
+        us = USRules(args.root / "us.db")
+    decoder = Decoder(args.root, masks, production, us)
     try:
         for line in sys.stdin:
             print(json.dumps(decoder.decode(line,args.market),ensure_ascii=False),flush=True)

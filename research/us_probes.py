@@ -25,9 +25,9 @@ URL = "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/"
 CACHE = Path("data/processed/probes.json")
 
 
-def fetch():
+def fetch(probes=PROBES, cache=CACHE):
     out = []
-    for i, p in enumerate(PROBES):
+    for i, p in enumerate(probes):
         r = requests.get(URL + p, params={"format": "json"}, timeout=20)
         if r.status_code == 429:
             break
@@ -44,7 +44,7 @@ def fetch():
                 flush=True,
             )
         time.sleep(1.1)
-    CACHE.write_text(json.dumps(out))
+    cache.write_text(json.dumps(out))
 
 
 if __name__ == "__main__":

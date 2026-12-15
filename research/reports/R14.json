@@ -1,0 +1,107 @@
+{
+  "Make": {
+    "known": 12,
+    "answered": 11,
+    "match": 11,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "ModelYear": {
+    "known": 12,
+    "answered": 12,
+    "match": 12,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "BodyClass": {
+    "known": 11,
+    "answered": 11,
+    "match": 11,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "EngineCylinders": {
+    "known": 10,
+    "answered": 10,
+    "match": 10,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "DisplacementCC": {
+    "known": 10,
+    "answered": 10,
+    "match": 10,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "DisplacementCI": {
+    "known": 10,
+    "answered": 10,
+    "match": 10,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "DisplacementL": {
+    "known": 10,
+    "answered": 10,
+    "match": 10,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "DriveType": {
+    "known": 6,
+    "answered": 6,
+    "match": 6,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "EngineModel": {
+    "known": 7,
+    "answered": 7,
+    "match": 7,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "FuelTypePrimary": {
+    "known": 11,
+    "answered": 11,
+    "match": 11,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "Model": {
+    "known": 11,
+    "answered": 11,
+    "match": 11,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "TransmissionStyle": {
+    "known": 4,
+    "answered": 4,
+    "match": 4,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "Trim": {
+    "known": 6,
+    "answered": 6,
+    "match": 6,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "TransmissionSpeeds": {
+    "known": 3,
+    "answered": 3,
+    "match": 3,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "EngineHP": {
+    "known": 7,
+    "answered": 7,
+    "match": 7,
+    "unverified": 0,
+    "disagree": 0
+  }
+}

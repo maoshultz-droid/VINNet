@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "unsupported_patterns": 371,
+    "rule": 595808,
+    "link": 41959,
+    "dictionary": 32765,
+    "engine": 1317,
+    "maker": 46932,
+    "attrs": 31037,
+    "exceptions": 18799,
+    "bytes": 43769856,
+    "seconds": 12.416577957999834,
+    "peak_KiB": 82792
+  },
+  "elements": {
+    "13": "literal",
+    "24": "fueltype",
+    "12": "literal",
+    "11": "literal",
+    "18": "literal",
+    "63": "literal",
+    "38": "literal",
+    "71": "literal",
+    "5": "bodystyle",
+    "15": "drivetype",
+    "37": "transmission",
+    "9": "literal",
+    "28": "model"
+  }
+}

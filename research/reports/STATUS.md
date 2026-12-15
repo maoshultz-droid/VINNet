@@ -17,7 +17,7 @@ Opt-in only. Rebuild with python -m research.mask_fit, then mask_eval and
 mask_replay per R12. [R13](R13.md) · [#13](https://github.com/maoshultz-droid/VINNet/issues/13)
 UA manufacture-year candidate coverage 70.73%, exact 67.66%, within one
 97.90% among answers. US model year agreed on 12 partial API probes.
-Next R14 public rules and R15 catalog. R11 target-market licensing remains open. No release.
+[R14](R14.md) · [#14](https://github.com/maoshultz-droid/VINNet/issues/14) US subset: 595,808 patterns, 19/19 known models matched on partial probes. Next R15 catalog. R11 target-market licensing remains open. No release.
 
 ## v0.1 history
 
