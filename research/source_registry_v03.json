@@ -53,16 +53,18 @@
         "drivetrain"
       ],
       "novelty_priority": 5,
-      "next_step": "Verify original listing owner rights; no training until resolved",
+      "next_step": "Require documented upstream permission before further collection, training or transfer",
       "verification": {
         "method": "project R02 full parquet audit",
-        "detail": "R02 1,600,411 distinct syntactically valid VIN; overlapping trim/engine labels observed"
+        "detail": "R02 1,600,411 distinct syntactically valid VIN; overlapping trim/engine labels observed",
+        "terms": "Cars.com prohibits automated scraping. Archive grant unverified."
       },
       "rights": {
         "research": "uncertain",
-        "training": "uncertain",
-        "redistribution": "uncertain"
-      }
+        "training": "restricted",
+        "redistribution": "restricted"
+      },
+      "rights_evidence_url": "https://www.cars.com/about/terms/"
     },
     {
       "source_id": "drom_listings",
@@ -81,16 +83,18 @@
         "Номер кузова"
       ],
       "novelty_priority": 1,
-      "next_step": "Low priority unless new source with unmasked permitted data; rights unresolved",
+      "next_step": "Require documented upstream permission before further collection, training or transfer",
       "verification": {
         "method": "project R11 nonrandom sampled CSV windows",
-        "detail": "R11 sampled 46,326 records in 5 byte windows: 427 masked VIN; zero full 17-char matches"
+        "detail": "R11 sampled 46,326 records in 5 byte windows: 427 masked VIN; zero full 17-char matches",
+        "terms": "Drom sections 5-6 require written consent for automated extraction and reuse"
       },
       "rights": {
         "research": "uncertain",
-        "training": "uncertain",
-        "redistribution": "uncertain"
-      }
+        "training": "restricted",
+        "redistribution": "restricted"
+      },
+      "rights_evidence_url": "https://www.drom.ru/about/reprint"
     },
     {
       "source_id": "nzta_fleet",
@@ -109,17 +113,21 @@
         "vehicle facts"
       ],
       "novelty_priority": 5,
-      "next_step": "Download authorized annual CSV with limited projection; keep original NZ cohort reserved for final independent evaluation",
+      "next_step": "Keep separate for independent evaluation",
       "rights_evidence_url": "https://creativecommons.org/licenses/by/4.0/",
       "verification": {
-        "method": "official publisher CSV description plus project R11 sample",
-        "detail": "Official description says VIN restricted to first 11, chassis to first 7; R11 tested 1000 sampled rows with 925 labeled usable VIN11 prefixes"
+        "method": "first complete lines, nonrandom",
+        "rows": 44227,
+        "sample_sha256": "883b01e92405544efb955fad87bc35c3439102b0e0d8605482cbde13942b83c7",
+        "vin11": 4843
       },
       "rights": {
         "research": "permitted",
         "training": "permitted",
         "redistribution": "permitted"
-      }
+      },
+      "csv_url": "https://hub.arcgis.com/api/v3/datasets/7b4df667d5014f1a93e6050b31d18407_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1",
+      "reserved_split": "nz_holdout"
     },
     {
       "source_id": "us_vpic",
@@ -137,10 +145,12 @@
         "vehicle variables"
       ],
       "novelty_priority": 5,
-      "next_step": "Acquire version 4.12 PostgreSQL zip; inspect schema/checksum/terms and delta against R14; do not publish restored DB without review",
+      "next_step": "Review derived rule rights and validate candidate decoding",
       "verification": {
         "method": "official downloads webpage and R14",
-        "detail": "Official v4.12 update 2026-12-12; PostgreSQL custom zip 68.0 MB, plain zip 73.2 MB; database limited to decoding; R14 old subset 595,808 patterns"
+        "detail": "Official v4.12 update 2026-12-12; PostgreSQL custom zip 68.0 MB, plain zip 73.2 MB; database limited to decoding; R14 old subset 595,808 patterns",
+        "r14_reproduced": 595808,
+        "extra_candidates": 41169
       },
       "rights": {
         "research": "permitted",
@@ -292,7 +302,7 @@
         "model parameter PDFs"
       ],
       "novelty_priority": 5,
-      "next_step": "Verify live query, sample model PDF metadata, exact extractable fields and copyright/reuse terms",
+      "next_step": "Review batch 413 and two EV annexes when permitted. All attachments HTTP 403.",
       "verification": {
         "method": "official MIIT documentation",
         "detail": "Official announcement says free lookup and PDF parameters from publication batch 173 onward; no full VIN bulk data confirmed"
@@ -301,7 +311,8 @@
         "research": "permitted",
         "training": "uncertain",
         "redistribution": "uncertain"
-      }
+      },
+      "announcement": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html"
     },
     {
       "source_id": "au_rav",
@@ -388,6 +399,137 @@
         "method": "candidate lead not inspected in this pass",
         "detail": "Portal lead; no full VIN public dataset proven"
       },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "ru_uaz",
+      "name": "UAZ Patriot / Pickup 2024",
+      "publisher": "UAZ",
+      "jurisdiction": "RU",
+      "url": "https://www.uaz.ru/data/uploads/uaz/originals/patriot-pickup-v4-2024_1309-2.pdf",
+      "identifier_type": "vin_pattern",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": null,
+      "schema_fields": [
+        "WMI",
+        "model year",
+        "assembly plant"
+      ],
+      "verification": {
+        "method": "PDF pp. 4-5, fig 1.2; XTT structure and model year, engine references"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "sha256": "ad3c14315243772c3f7194a655099407c55a2482d1309c7c8a5ea293ec1ae9df"
+    },
+    {
+      "source_id": "ru_fsa",
+      "name": "Росаккредитация",
+      "publisher": "Росаккредитация",
+      "jurisdiction": "RU",
+      "url": "https://pub.fsa.gov.ru/rss/certificate",
+      "identifier_type": "type_approval",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "verification": {
+        "method": "HTTP 503"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "eaeu",
+      "name": "ЕАЭС",
+      "publisher": "ЕАЭС",
+      "jurisdiction": "EAEU",
+      "url": "https://tech.eaeunion.org/",
+      "identifier_type": "type_approval",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "verification": {
+        "method": "Portal returned HTML, no verified OTTS export"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "unece",
+      "name": "UNECE",
+      "publisher": "UNECE",
+      "jurisdiction": "UN",
+      "url": "https://unece.org/transport/vehicle-regulations",
+      "identifier_type": "type_approval",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "verification": {
+        "method": "HTTP 403"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "br_senatran",
+      "name": "SENATRAN",
+      "publisher": "SENATRAN",
+      "jurisdiction": "BR",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2025",
+      "identifier_type": "aggregate_catalog",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "verification": {
+        "method": "Frota 2025 includes municipality/make/model link, no verified rows"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "ca_tc",
+      "name": "Transport Canada",
+      "publisher": "Transport Canada",
+      "jurisdiction": "CA",
+      "url": "https://tc.canada.ca/en/road-transportation",
+      "identifier_type": "type_approval",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "verification": {
+        "method": "HTTP 403"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
       "rights": {
         "research": "uncertain",
         "training": "uncertain",

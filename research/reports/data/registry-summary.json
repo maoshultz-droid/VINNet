@@ -1,0 +1,41 @@
+{
+  "source_count": 20,
+  "by_identifier_type": {
+    "aggregate_catalog": 2,
+    "full_vin": 4,
+    "mixed": 4,
+    "model_catalog": 1,
+    "type_approval": 6,
+    "vin11": 1,
+    "vin_pattern": 2
+  },
+  "by_evidence_state": {
+    "lead_only": 8,
+    "measured_full": 3,
+    "verified_documentation": 6,
+    "verified_sample": 3
+  },
+  "training_rights_permitted_count": 3,
+  "priority_order": [
+    "cars_com_listings",
+    "cn_miit",
+    "nzta_fleet",
+    "uk_dft_vehicle_stats",
+    "us_vpic",
+    "br_senatran",
+    "ca_tc",
+    "eaeu",
+    "jp_mlit_portal",
+    "kr_data_portal",
+    "ru_fsa",
+    "ru_uaz",
+    "ua_mvs",
+    "unece",
+    "in_data_portal",
+    "nl_rdw_vehicle",
+    "uk_dvsa_mot",
+    "au_rav",
+    "uk_dvla_bulk",
+    "drom_listings"
+  ]
+}
