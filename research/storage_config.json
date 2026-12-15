@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "repo_id": "Mao2/VINNet-Datasets",
+  "repo_type": "dataset",
+  "require_private": true,
+  "token_env": "HF_TOKEN",
+  "allow_real_upload": false,
+  "require_rights_review": true,
+  "synthetic_probe_prefix": "_checks/synthetic",
+  "reserved_splits": [
+    "nz_holdout",
+    "ua_2026_07_08"
+  ],
+  "status": "owner_reports_created; authentication and visibility not verified"
+}
