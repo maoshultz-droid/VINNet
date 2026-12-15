@@ -34,12 +34,25 @@ def audit(db):
         FROM kz WHERE region='Республика Казахстан' GROUP BY dimension""").fetchall())
     if len(stats["kz"]) != 4 or len(set(stats["kz"].values())) != 1:
         raise ValueError("National totals disagree")
+    stats["sales"] = one("""SELECT count(distinct vin10) AS vin10,
+        count(distinct left(vin10,8)) filter(where family is null) as absent_from_train,
+        count(distinct (make, model)) AS raw_pairs FROM sales
+        LEFT JOIN (SELECT DISTINCT family FROM usable) ON left(vin10,8)=family""")
+    stats["prefix_union"] = one("""WITH joint AS (
+        SELECT vin10 AS prefix FROM sales UNION SELECT vin_1_10 FROM wa)
+        SELECT count(*) AS vin10, count(distinct left(prefix,8)) AS families,
+        count(distinct left(prefix,8)) filter(where family is null) AS absent_from_train,
+        count(distinct left(prefix,3)) AS wmi FROM joint
+        LEFT JOIN (SELECT DISTINCT family FROM usable) ON left(prefix,8)=family""")
+    stats["sales"]["conflicting_pairs"] = one("""SELECT count(*) n FROM
+        (SELECT vin10 FROM sales WHERE make IS NOT NULL AND model IS NOT NULL
+        GROUP BY vin10 HAVING count(distinct (upper(make),upper(model)))>1)""")["n"]
     return stats
 
 
 if __name__ == "__main__":
     with duckdb.connect(config={"threads": 4, "memory_limit": "12GB"}) as db:
-        for name in ["ru","wa","nl","kz"]:
+        for name in ["ru","wa","nl","kz","sales"]:
             db.read_parquet(str(BASE / (name+".parquet"))).create_view(name)
         db.execute("""CREATE VIEW old_nl AS SELECT * FROM read_csv('data/raw/nl.csv',
             header=true,all_varchar=true)""")

@@ -661,6 +661,158 @@
       "sha256": "c08990fc892e8210f5877494b9b968f7ec7d574d542698ded3049449a485c77e",
       "novelty_priority": 4,
       "next_step": "Audit model aliases and displacement bands. No VIN joins from aggregates."
+    },
+    {
+      "source_id": "v04_ru",
+      "name": "Карта ДТП technical projection",
+      "publisher": "Карта ДТП",
+      "jurisdiction": "RU",
+      "url": "https://dtp-stat.ru/opendata/",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "brand",
+        "model",
+        "year",
+        "category",
+        "occurrences"
+      ],
+      "verification": {
+        "method": "86 regional ZIPs, one empty. Model field unreliable.",
+        "projected_sha256": "5eaeadf4d899328cd94d0b3c31abbe74bdb4fcc2d3b7db15279cd6a64c2aae2a",
+        "projected_rows": 51925
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v04_wa",
+      "name": "Electric Vehicle Population",
+      "publisher": "Washington DOL",
+      "jurisdiction": "US",
+      "url": "https://data.wa.gov/resource/f6w7-q2d2.csv?$select=vin_1_10,make,model,model_year,ev_type,electric_range&$limit=500000",
+      "identifier_type": "vin10",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "vin_1_10",
+        "make",
+        "model",
+        "model_year",
+        "ev_type",
+        "electric_range",
+        "occurrences"
+      ],
+      "verification": {
+        "method": "304258 rows, first ten characters only",
+        "projected_sha256": "aa946dc05e882393d626792bfbc36ad125ec740478129b67474f7efd5eabde01",
+        "projected_rows": 18769
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v04_nl",
+      "name": "RDW extended projected sample",
+      "publisher": "RDW",
+      "jurisdiction": "NL",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=merk,handelsbenaming,typegoedkeuringsnummer,variant,uitvoering,cilinderinhoud&$limit=100000",
+      "identifier_type": "type_approval",
+      "has_individual_full_vin": false,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "merk",
+        "handelsbenaming",
+        "typegoedkeuringsnummer",
+        "variant",
+        "uitvoering",
+        "cilinderinhoud",
+        "occurrences"
+      ],
+      "verification": {
+        "method": "100000 unordered rows, no plates",
+        "projected_sha256": "9b473848d1228a185574c4009f5682edd33d4cec891f8d2faefe029a0711813c",
+        "projected_rows": 50517
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v04_kz",
+      "name": "Fleet on 1 November 2026",
+      "publisher": "Bureau of National Statistics",
+      "jurisdiction": "KZ",
+      "url": "https://stat.gov.kz/api/iblock/element/355056/file/ru/",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "region",
+        "dimension",
+        "band",
+        "category",
+        "source_value"
+      ],
+      "verification": {
+        "method": "Four cross-checked national marginals",
+        "projected_sha256": "839777cc4485d25bdb29a96013cc1b75241fe386ce504f3e0743ab52f629b7c1",
+        "projected_rows": 2691
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v04_sales",
+      "name": "Vehicle Sales Data",
+      "publisher": "syedanwarafridi / Kaggle",
+      "jurisdiction": "US",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/syedanwarafridi/vehicle-sales-data",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "vin10",
+        "year",
+        "make",
+        "model",
+        "trim",
+        "body",
+        "transmission",
+        "occurrences"
+      ],
+      "verification": {
+        "method": "550296 distinct format-screened keys in memory. Only VIN10 groups retained. Market context inferred from archive.",
+        "projected_sha256": "f07debc45669db5bd832560fdb628ee7aba8d7737d6916c4853d29a7b58c399e",
+        "projected_rows": 208559
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
     }
   ]
 }

@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-TYPES = {"full_vin", "vin11", "vin_pattern", "chassis_prefix", "type_approval", "model_catalog", "aggregate_catalog", "mixed"}
+TYPES = {"full_vin", "vin10", "vin11", "vin_pattern", "chassis_prefix", "type_approval", "model_catalog", "aggregate_catalog", "mixed"}
 RIGHTS = {"permitted", "uncertain", "restricted"}
 STATES = {"verified_documentation", "verified_sample", "measured_full", "lead_only"}
 REQUIRED = {"source_id", "name", "publisher", "jurisdiction", "url", "identifier_type", "evidence_state", "rights", "has_individual_full_vin", "schema_fields", "verification", "novelty_priority", "next_step"}

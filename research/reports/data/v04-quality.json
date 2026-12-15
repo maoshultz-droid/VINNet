@@ -33,5 +33,17 @@
     "class": 6140703,
     "displacement": 6140703,
     "age": 6140703
+  },
+  "sales": {
+    "vin10": 127164,
+    "absent_from_train": 5426,
+    "raw_pairs": 1022,
+    "conflicting_pairs": 42
+  },
+  "prefix_union": {
+    "vin10": 145640,
+    "families": 11982,
+    "absent_from_train": 5957,
+    "wmi": 339
   }
 }

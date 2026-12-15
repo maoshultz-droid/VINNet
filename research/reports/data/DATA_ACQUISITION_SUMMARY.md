@@ -1,5 +1,7 @@
 # VINNet Data Acquisition v0.3 — PARTIAL
 
+Latest update [v0.4 private acquisition and quality results](V04.md). Earlier v0.3 checkpoint below.
+
 [Stages](DATA_STATUS.md) · [Rights matrix and endpoints](../../source_registry_v03.json) · [Draft PR #1](https://github.com/maoshultz-droid/VINNet/pull/1)
 
 ## Private storage — PASS

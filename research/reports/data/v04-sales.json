@@ -1,0 +1,60 @@
+{
+  "storage": {
+    "repo": "Mao2/VINNet-Datasets",
+    "revision": "b171d6fcd4127bba1cb98e6a729d69162c7fc1b7",
+    "prefix": "quarantine/v04/9506bb3d58196551cd87/",
+    "verified": true
+  },
+  "manifest": {
+    "version": "0.4",
+    "split": "review_only",
+    "training": false,
+    "redistribution": false,
+    "sources": {
+      "sales": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/syedanwarafridi/vehicle-sales-data",
+        "sha256": "8eb8e42023ee7255818b31ac1a716b438e7bd9298116b98c250937754418c8b1",
+        "bytes": 19753181,
+        "accepted": 558811,
+        "rejected": {
+          "screen": 26
+        },
+        "distinct_screened_vins": 550296,
+        "vin10": 127164,
+        "families": 10978,
+        "wmi": 293,
+        "makes": 96
+      }
+    },
+    "warnings": {
+      "sales": "Year as supplied. Upstream claims unverified. Prefix groups only."
+    },
+    "files": {
+      "sales": {
+        "rows": 208559,
+        "columns": [
+          "vin10",
+          "year",
+          "make",
+          "model",
+          "trim",
+          "body",
+          "transmission",
+          "occurrences"
+        ],
+        "bytes": 880679,
+        "sha256": "f07debc45669db5bd832560fdb628ee7aba8d7737d6916c4853d29a7b58c399e",
+        "nonempty": {
+          "vin10": 208559,
+          "year": 208559,
+          "make": 202790,
+          "model": 202731,
+          "trim": 202523,
+          "body": 200474,
+          "transmission": 169107,
+          "occurrences": 208559
+        }
+      }
+    }
+  }
+}
