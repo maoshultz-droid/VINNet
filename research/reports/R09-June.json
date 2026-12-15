@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "scanned": 755741,
+    "seen": 8720,
+    "unseen": 1280,
+    "excluded_previous_or_repeat": 325
+  },
+  "scores": {
+    "seen": {
+      "make": {
+        "known": 8720,
+        "answered": 8207,
+        "correct": 8197
+      },
+      "model": {
+        "known": 8720,
+        "answered": 4167,
+        "correct": 4083
+      },
+      "body": {
+        "known": 8720,
+        "answered": 4897,
+        "correct": 4844
+      },
+      "fuel": {
+        "known": 8720,
+        "answered": 2712,
+        "correct": 2663
+      }
+    },
+    "unseen": {
+      "make": {
+        "known": 1280,
+        "answered": 1070,
+        "correct": 1055
+      },
+      "model": {
+        "known": 1280,
+        "answered": 0,
+        "correct": 0
+      },
+      "body": {
+        "known": 1280,
+        "answered": 0,
+        "correct": 0
+      },
+      "fuel": {
+        "known": 1280,
+        "answered": 0,
+        "correct": 0
+      }
+    }
+  },
+  "seconds": 9.35313599899996,
+  "peak_KiB": 170324
+}

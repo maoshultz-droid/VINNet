@@ -22,3 +22,18 @@
   [commit](https://github.com/maoshultz-droid/VINNet/commit/084f0cb4e6d98c5cedd45a0a6794aebd10456c1e)
 
 - [R09](R09.md) [#9](https://github.com/maoshultz-droid/VINNet/issues/9) PASS benchmark p95 0.10319 ms. No release. Next independent later holdout.
+  [commit](https://github.com/maoshultz-droid/VINNet/commit/49225be7e17c18cb29f00df206216b409c1fd6fa)
+
+## Current checkpoint
+
+R01 [environment](environment_check.md). R02–R09 stages above are historical
+checkpoints. [R09 June follow-up](R09-June.json) supersedes the pending
+holdout step. Frozen rules answered make on 9,277/10,000 (9,252 correct)
+and model on 4,167/10,000 (4,083 correct). UA only. No release.
+Rebuild via [R09](R09.md), then run `python -m research.holdout`.
+Do not assume /tmp content survives. Exact archive digests required.
+
+Next priority: R03 licensed independent non-UA register, then repeat R06–09
+without tuning on June. Open gaps: no verified external generalization,
+no model coverage for unseen masks, constrained ML vocabularies and
+unconverged MLP. No year or trim support. Keep #1 draft for review.
