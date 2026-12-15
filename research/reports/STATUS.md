@@ -4,3 +4,6 @@
   [commit](https://github.com/maoshultz-droid/VINNet/commit/7e8516116d1e76fd746059b62aab3d02ad460fe1)
 
 - [R03](R03.md) [#3](https://github.com/maoshultz-droid/VINNet/issues/3) PARTIAL UA CC BY registration sample 19774 format matches. Next R04.
+  [commit](https://github.com/maoshultz-droid/VINNet/commit/2cbf0b99a3ced1de337c3c868b52e626bfeaaa21)
+
+- [R04](R04.md) [#4](https://github.com/maoshultz-droid/VINNet/issues/4) PASS Arrow 0.1, 81260 vehicles. Next R05.
