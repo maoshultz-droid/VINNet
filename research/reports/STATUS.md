@@ -1,5 +1,14 @@
 # VINNet Research v0.1 — 2026-12-15 UTC
 
+## v0.2 planning and R10 preflight
+
+[Roadmap and issues #10–20](../ROADMAP_v0.2.md) · [R10 partial](R10.md).
+Eight of 16 first-member headers contain VIN. Next verify the three 2022 resources,
+freeze an independent window and measure joint make/model coverage.
+R11 international sources and R14 vPIC can proceed independently.
+
+## v0.1 history
+
 - [R02](R02.md) [#2](https://github.com/maoshultz-droid/VINNet/issues/2) PASS Cars.com 1600411 distinct format matches, Drom 0/5000. Next R03.
   [commit](https://github.com/maoshultz-droid/VINNet/commit/7e8516116d1e76fd746059b62aab3d02ad460fe1)
 
@@ -24,7 +33,7 @@
 - [R09](R09.md) [#9](https://github.com/maoshultz-droid/VINNet/issues/9) PASS benchmark p95 0.10319 ms. No release. Next independent later holdout.
   [commit](https://github.com/maoshultz-droid/VINNet/commit/49225be7e17c18cb29f00df206216b409c1fd6fa)
 
-## Current checkpoint
+## v0.1 checkpoint
 
 R01 [environment](environment_check.md). R02–R09 stages above are historical
 checkpoints. [R09 June follow-up](R09-June.json) supersedes the pending
