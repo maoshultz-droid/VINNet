@@ -7,3 +7,6 @@
   [commit](https://github.com/maoshultz-droid/VINNet/commit/2cbf0b99a3ced1de337c3c868b52e626bfeaaa21)
 
 - [R04](R04.md) [#4](https://github.com/maoshultz-droid/VINNet/issues/4) PASS Arrow 0.1, 81260 vehicles. Next R05.
+  [commit](https://github.com/maoshultz-droid/VINNet/commit/084e819d9e3066744a148c0f8a0e7951b7de3c53)
+
+- [R05](R05.md) [#5](https://github.com/maoshultz-droid/VINNet/issues/5) PASS public WMI subset 4/4 manufacturer probes. Next R06.
