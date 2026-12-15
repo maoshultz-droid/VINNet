@@ -1,0 +1,638 @@
+{
+  "storage": {
+    "repo": "Mao2/VINNet-Datasets",
+    "revision": "2172d656c9091ca41db7f8ae2211ab79f5989557",
+    "prefix": "quarantine/v04/96836ad836487b896dc2/",
+    "verified": true
+  },
+  "manifest": {
+    "version": "0.4",
+    "split": "review_only",
+    "training": false,
+    "redistribution": false,
+    "warnings": {
+      "ru": "Model field unreliable. Exclude from joins and learning.",
+      "wa": "VIN10 only. Range zero may be unknown. Washington DOL, ODbL 1.0.",
+      "nl": "Unordered projection. No registration identifiers.",
+      "kz": "Separate marginal distributions. Do not sum across dimensions or geography."
+    },
+    "sources": {
+      "wa.csv": [
+        "https://data.wa.gov/resource/f6w7-q2d2.csv?$select=vin_1_10,make,model,model_year,ev_type,electric_range&$limit=500000",
+        "092bcbdc94220e2a722307010a8e2587f2bba0de5ce8fb45f5ad13947b603c54"
+      ],
+      "nl.csv": [
+        "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=merk,handelsbenaming,typegoedkeuringsnummer,variant,uitvoering,cilinderinhoud&$limit=100000",
+        "cdd30900e5b5b3ef196d3e9061b3ff04794f1e3376f6e517fa658fa523781f9d"
+      ],
+      "kz.xlsx": [
+        "https://stat.gov.kz/api/iblock/element/355056/file/ru/",
+        "318b8037aad23689f5af6960efcafd43aa4d0ddfee879e521f53167a80717815"
+      ]
+    },
+    "regional_inputs": [
+      {
+        "url": "https://dtp-stat.ru/media/opendata/altaiskii-krai.geojson.zip",
+        "sha256": "0765fdd877abdcee7ce513e55c5e9f5277b800c8c868aa8ca56b601575ea1a05",
+        "bytes": 4489926,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/amurskaia-oblast.geojson.zip",
+        "sha256": "9b87f5185fffa841d39a3d47db52e4213b29ad986e4993f6789b6a3d394faa4f",
+        "bytes": 1910566,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/arkhangelskaia-oblast.geojson.zip",
+        "sha256": "3e613960967ae0c7ab4fbf7571a2c5fc83f0223354164cc16f0e821642e703d1",
+        "bytes": 2004893,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/astrakhanskaia-oblast.geojson.zip",
+        "sha256": "d462a35cd08693d1e9de15d77060224190f3b89a14f53776482fbc9075c045bf",
+        "bytes": 1848626,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/belgorodskaia-oblast.geojson.zip",
+        "sha256": "9a60df92f63f7801a52aaf07147209a5111accca6a0457175f88eb7a1deb619f",
+        "bytes": 2066458,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/brianskaia-oblast.geojson.zip",
+        "sha256": "007b7cd264fea5def9cbd06d4107d6f4e0e1c5c59fce13cda807a714224e3b4f",
+        "bytes": 1580670,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/chechenskaia-respublika.geojson.zip",
+        "sha256": "af4de9d23d6073b5cf31e44c155c82ff8d8894d3db36f4b8a7d3714a64c2fd27",
+        "bytes": 394160,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/cheliabinskaia-oblast.geojson.zip",
+        "sha256": "57d6b67e0d2ab6919292667cc9a741d1cdf0d66dd3677c1fc24decbeb76962dc",
+        "bytes": 6818788,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/chukotskii-avtonomnyi-okrug.geojson.zip",
+        "sha256": "e057e0552c3350aaaa87a3d63fdd35fa1f734a91565e2cfad9225f41a781e86e",
+        "bytes": 34836,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/chuvashskaia-respublika-chuvashiia.geojson.zip",
+        "sha256": "ef337adcc634a9e70d4448282ee1dd581c7b773092b6ef9397055cfb8a0f3afa",
+        "bytes": 2006619,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/evreiskaia-avtonomnaia-oblast.geojson.zip",
+        "sha256": "f4b82ec6b6138c409abc91bd2b1304e718e3c05f9fbe3ed20fa3005f228d94b6",
+        "bytes": 338895,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/iamalo-nenetskii-avtonomnyi-okrug.geojson.zip",
+        "sha256": "d01f375b045e7f20a850a7dc82115c0103c5c6287db68e5dd77f83c41b9c9461",
+        "bytes": 711887,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/iaroslavskaia-oblast.geojson.zip",
+        "sha256": "e212639c68eeb2797e1baf0142074a4411ded6c7360a8339d428aecc641c293b",
+        "bytes": 2851645,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/irkutskaia-oblast.geojson.zip",
+        "sha256": "843764693c571b496f1985579752a16380ae0b7b1617cfbce3e9db101ddce363",
+        "bytes": 4723497,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/ivanovskaia-oblast.geojson.zip",
+        "sha256": "8055f426d4a04956a3ee38045662a92d60a904f525eb1f04d93fa41b2f4a27bf",
+        "bytes": 1966453,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/kabardino-balkarskaia-respublika.geojson.zip",
+        "sha256": "cb249a12c535906ed71e283d63fd033cf085835a96d810d6dc52324b4864a5fe",
+        "bytes": 1016680,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/kaliningradskaia-oblast.geojson.zip",
+        "sha256": "44aa707bd18a96db912516ed367633b528bacbfd7ab81eab759fef3e35e4930d",
+        "bytes": 1806072,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/kaluzhskaia-oblast.geojson.zip",
+        "sha256": "47847867173a9494d24b340d705ce504f9648faf1d24e3de105e875beec58851",
+        "bytes": 2406513,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/kamchatskii-krai.geojson.zip",
+        "sha256": "7cd3ad3a4a0bb67330cca03eed41c2915b186e6b8098d6303001816aa9e3dfd9",
+        "bytes": 215988,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/karachaevo-cherkesskaia-respublika.geojson.zip",
+        "sha256": "277983f89ccafbd6fefea4a26f4ab0ef5a77398951195fb671d7c0f14be26330",
+        "bytes": 769663,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/kemerovskaia-oblast-kuzbass.geojson.zip",
+        "sha256": "03914b6b911e1641f6f1a7cb9eebb01997368b2b6411193b2df89e739b4762f7",
+        "bytes": 4637630,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/khabarovskii-krai.geojson.zip",
+        "sha256": "e386449d7b5ec52ecea05745fa3c0c6be203d33d7119120f89ba4abd7c41fb36",
+        "bytes": 2617369,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/khanty-mansiiskii-avtonomnyi-okrug-iugra.geojson.zip",
+        "sha256": "d9eb29db640b9acddf7560e4687ada3fd16ca0042b63924e821aa8cdc71cceca",
+        "bytes": 2792425,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/kirovskaia-oblast.geojson.zip",
+        "sha256": "8d293990969a1685007ca9f85545ecdd3b419a2a3bbb71470915f91bb397fce7",
+        "bytes": 2763827,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/kostromskaia-oblast.geojson.zip",
+        "sha256": "112dacec2c327567188bdc00356b2753260dad4caab8283c898d53862c909b3a",
+        "bytes": 1331983,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/krasnodarskii-krai.geojson.zip",
+        "sha256": "c399cc13c7b8501ae871c072b7643b5603822b5f4c88e537fc3fc43f08439323",
+        "bytes": 11541105,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/krasnoiarskii-krai.geojson.zip",
+        "sha256": "0066dedcc4489a6a8b2689dcd34cd9f75ae4e92648557d2e594e529e2c1810d5",
+        "bytes": 5699519,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/kurganskaia-oblast.geojson.zip",
+        "sha256": "035bfe16aab8ee53b9c3bfadd956ffde9be3e032f9a6f6e79b822156e6299fc5",
+        "bytes": 1625718,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/kurskaia-oblast.geojson.zip",
+        "sha256": "0ed275c5da1fdc33339b9617583cd20299550967fedbbe4e13d30431b9d77ac1",
+        "bytes": 2383747,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/leningradskaia-oblast.geojson.zip",
+        "sha256": "a136c2eca1e4b054b85fe8a0756675fe823fda4c46e480802387c92403981dd1",
+        "bytes": 4406198,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/lipetskaia-oblast.geojson.zip",
+        "sha256": "4ed33c1931d90dc47a3b4c7af661e2f65ca80e7f8e369186d2780b94b6ca2378",
+        "bytes": 2350180,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/magadanskaia-oblast.geojson.zip",
+        "sha256": "108291b0b11e92764c18f737d80f3e1bd6043b2251bceb334e278cc9562263d5",
+        "bytes": 344177,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/moskovskaia-oblast.geojson.zip",
+        "sha256": "50f2e16d3eec23e25f16dc52679b8d1737069c98dddfbebba1166a95b8a84676",
+        "bytes": 4483531,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/moskva.geojson.zip",
+        "sha256": "430fb00b76bfc0bea4240c4ddb1c4cbc1f1089884591fa3afe2135bf093bbaef",
+        "bytes": 14365498,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/murmanskaia-oblast.geojson.zip",
+        "sha256": "8beda00408c9e7ab6e70be4b113857cad66375cdf3216a9364444b5c6a9b9e94",
+        "bytes": 1271087,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/nenetskii-avtonomnyi-okrug.geojson.zip",
+        "sha256": "bd25dfa6479804fa4289110783fb95dfa93ea332b7f09bbfa99fafbd3c52a64d",
+        "bytes": 45539,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/nizhegorodskaia-oblast.geojson.zip",
+        "sha256": "3691d846b5fafdea2dcaa9be20e8962b3aa8969b35139bedc91a156285b11597",
+        "bytes": 8443879,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/novgorodskaia-oblast.geojson.zip",
+        "sha256": "fbf3c48452a52026206e81d2b8962370f86b95fcd498f521ed3754e66843fbc8",
+        "bytes": 1618986,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/novosibirskaia-oblast.geojson.zip",
+        "sha256": "91300574b3207766fcda5df012061836006ef2469c703cdf6a256df3d7a2337c",
+        "bytes": 4278181,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/omskaia-oblast.geojson.zip",
+        "sha256": "00975cd9a27590c601f2b68b18085ce34d6236c625855b5fba6e5f548f0b6996",
+        "bytes": 4441402,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/orenburgskaia-oblast.geojson.zip",
+        "sha256": "f7ce238426d3550412bb031691bd5b25a6a8da34e098af037a2c015d560d17b3",
+        "bytes": 3004153,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/orlovskaia-oblast.geojson.zip",
+        "sha256": "ddec475e75043e1a6ba83776008a7ab04de4843cb4c6c9947a052104a759b1ee",
+        "bytes": 1395807,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/penzenskaia-oblast.geojson.zip",
+        "sha256": "b041cd87cad909078856c04f50d36b4ec7ff3d07ac05736325be9b6e589e8a75",
+        "bytes": 2990825,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/permskii-krai.geojson.zip",
+        "sha256": "94c3ab0fbee94e9fe66117996ff912f94e5559778253a15b4cf7bd12d40fa0ae",
+        "bytes": 4681006,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/primorskii-krai.geojson.zip",
+        "sha256": "fa4c6b2b0218eca03b3609d4d5687b75eba44660e8ea3f1ce81a540820a61e5c",
+        "bytes": 4255733,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/pskovskaia-oblast.geojson.zip",
+        "sha256": "99dbe755b18a39ca5ab8d020e5c4a06c24e9436005a6437f9ec458f07f5935ef",
+        "bytes": 1524745,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-adygeia-adygeia.geojson.zip",
+        "sha256": "547837c82c6e49737e95b98c941d962cee28127ee78b79f87d149c0de40df0ca",
+        "bytes": 805259,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-altai.geojson.zip",
+        "sha256": "22606baad7cbc64d2024c390d9b84782764979189e9edd85e16c7395a02bc934",
+        "bytes": 528122,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-bashkortostan.geojson.zip",
+        "sha256": "688f57b57877477357b7eb66c78af7f6c41bd7d3db7012922da6ee735b9e15bb",
+        "bytes": 6633583,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-buriatiia.geojson.zip",
+        "sha256": "3f9d77839bddd022f1ff96a96608d17d13c018a96efa0ee3052b9e9fdff5f5dc",
+        "bytes": 1844971,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-dagestan.geojson.zip",
+        "sha256": "2d50118f4be717631067be0715b6931dfba26c4e4212257fa57af5c4080c92c7",
+        "bytes": 2566178,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-ingushetiia.geojson.zip",
+        "sha256": "87bf99200beb3c21c3e9700a75f0e9c9fb6992e447e32683486379b179f106dc",
+        "bytes": 337744,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-kalmykiia.geojson.zip",
+        "sha256": "cc14ddcd45b7aef43b7c2e7bdfca18b3032d679b69d4c23f7bf17edbd71eac53",
+        "bytes": 800438,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-kareliia.geojson.zip",
+        "sha256": "82e3ba76126680c47bff1dc88b93ff521ac8d9908af01691e71f1067e3889cca",
+        "bytes": 1196176,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-khakasiia.geojson.zip",
+        "sha256": "48866959fddb76d2b43f2bc408d5134dfca85b357579de22f3beb16277eec487",
+        "bytes": 925761,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-komi.geojson.zip",
+        "sha256": "8e6c5de59514e3ff1f3222218db8d95c0f3fb1adb337a641b74600f23511f460",
+        "bytes": 1644867,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-krym.geojson.zip",
+        "sha256": "16aa0016baeecb435bb458a5bf5f93fc2a550e20f047701b58775ec6e7d88312",
+        "bytes": 2918067,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-marii-el.geojson.zip",
+        "sha256": "7373db0acf92bba7d06af3b9966bf999d49ff43bc0c1467ede9ffb30948a75b3",
+        "bytes": 1338434,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-mordoviia.geojson.zip",
+        "sha256": "67c27ae5c90de58a8663f0f2d10cde6a369e9f0beee792c489a3edd98925b2ed",
+        "bytes": 1413709,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-sakha-iakutiia.geojson.zip",
+        "sha256": "7c8efbbff5f1be36815969b9268a0ed40df18d223b1643b836588f99561ec710",
+        "bytes": 1390036,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-severnaia-osetiia-alaniia.geojson.zip",
+        "sha256": "f79713eb9c7106f6e2cd8321a37b474d0d1181451c2cfb0ee8498b5a72360010",
+        "bytes": 821742,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-tatarstan-tatarstan.geojson.zip",
+        "sha256": "1dc06c9374cd248a200b5450b173a968035116692504e3384fc9be33efb36f5b",
+        "bytes": 6894253,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/respublika-tyva.geojson.zip",
+        "sha256": "252e4750a396f165fe2c095b3f1a1cf50454b20f310b00a7e42bbe644c1f51df",
+        "bytes": 817544,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/riazanskaia-oblast.geojson.zip",
+        "sha256": "0d1f20117f64f18639275207bab7f5ec041c9cba4c3d47072540fa24e14526ff",
+        "bytes": 2885958,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/rostovskaia-oblast.geojson.zip",
+        "sha256": "01b6138df66188fdabe68a73dc7a3a2362b2f9bed690c7cdec9589d9435fc0f8",
+        "bytes": 5927391,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/sakhalinskaia-oblast.geojson.zip",
+        "sha256": "fe082375634d84663721f1422bcacc46236c74eb7a90d0cb1e8c696a4cca16af",
+        "bytes": 938250,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/samarskaia-oblast.geojson.zip",
+        "sha256": "58cff68265f6aad190078b2f73e3bd35b5f01e5b1cfb286758339ef73257dff8",
+        "bytes": 5736653,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/sankt-peterburg.geojson.zip",
+        "sha256": "a96ea27745bb6551656b7854bf1b92d6fce69d9c82cbef57e836a018da35a64c",
+        "bytes": 8647940,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/saratovskaia-oblast.geojson.zip",
+        "sha256": "4c148ecf9a695ac29be34e0294ea0912a2e3c9b58a19225cefc53012c6544395",
+        "bytes": 4977462,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/sevastopol.geojson.zip",
+        "sha256": "b0c98d2e09675636b6f22554ff809121555c00164341c09954c821be5011c1fc",
+        "bytes": 850812,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/sirius.geojson.zip",
+        "sha256": "2119a9834ee1446d48adb3386551bbef0ecec385b771e8987ae4dae7e85a1be8",
+        "bytes": 225,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/smolenskaia-oblast.geojson.zip",
+        "sha256": "ba4c84c2ba635fc8ea9fb52d8c40d54dd2ce71ced0ec76e394fb94ef0a2cdac4",
+        "bytes": 1614215,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/stavropolskii-krai.geojson.zip",
+        "sha256": "d442fa0e5adf8cfe85e15e3a15018277cd2f2bc5cd779660a056ccf0072bc9da",
+        "bytes": 4848668,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/sverdlovskaia-oblast.geojson.zip",
+        "sha256": "100dccfd881cb80fe80735c6b1379a22cd3987c50058ec0467d459cfe72e3a5a",
+        "bytes": 5047685,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/tambovskaia-oblast.geojson.zip",
+        "sha256": "89b9450ffc4a69a17204646e6c762c917596eb39fc65799d98063311e1aff84a",
+        "bytes": 2126294,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/tiumenskaia-oblast.geojson.zip",
+        "sha256": "01dab171592aaf79593e5c913c334e87123cbc99432e5af8859490dd5e9b31b4",
+        "bytes": 4339208,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/tomskaia-oblast.geojson.zip",
+        "sha256": "c924684b2d02feaf24f80f52b78084bcdbb03897b5ab4d06028607de94819ebe",
+        "bytes": 1055074,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/tulskaia-oblast.geojson.zip",
+        "sha256": "a65fbc73bc11176e97757f76e8c6b2f3553b310a4dd1ecd2e739ebfdd9487133",
+        "bytes": 3445469,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/tverskaia-oblast.geojson.zip",
+        "sha256": "e9fc1f4c29651256d7934872b2e0edfb58c6fb340b054366dcfa19b3ed8684b8",
+        "bytes": 2844748,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/udmurtskaia-respublika.geojson.zip",
+        "sha256": "5c81f538ad375ba630c533895bf0455cf0590b6b1651c205451204d650f34982",
+        "bytes": 2711761,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/ulianovskaia-oblast.geojson.zip",
+        "sha256": "48cb5ab8b276a1a848e249dc686224a3570d784c450d1fc705322cc2036e935e",
+        "bytes": 2020208,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/vladimirskaia-oblast.geojson.zip",
+        "sha256": "49887309a9448bd481cbdce6c9cb3b23715be93437fc74cceebefee145ca90cb",
+        "bytes": 3676236,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/volgogradskaia-oblast.geojson.zip",
+        "sha256": "35c6a32250c2f7a446aca5d77e71ed179297a0a1f4cd8e15fa1d833ad0e99471",
+        "bytes": 4187957,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/vologodskaia-oblast.geojson.zip",
+        "sha256": "4c20229e3cb4dfebb7f2a2c0c0c0c451094f9609da9a7cfb9b4557267f585eb1",
+        "bytes": 2403037,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/voronezhskaia-oblast.geojson.zip",
+        "sha256": "58f80935865578b6caca23ad36079f6423a7635caefdb61f14d7c21bdac5d919",
+        "bytes": 4927380,
+        "rejected": 0
+      },
+      {
+        "url": "https://dtp-stat.ru/media/opendata/zabaikalskii-krai.geojson.zip",
+        "sha256": "fc1cb73c67ce030d4244f583de40b2bd0926c3cc674554ca5776d7a88d8ecdbe",
+        "bytes": 1998402,
+        "rejected": 0
+      }
+    ],
+    "files": {
+      "ru": {
+        "rows": 51925,
+        "columns": [
+          "brand",
+          "model",
+          "year",
+          "category",
+          "occurrences"
+        ],
+        "bytes": 116078,
+        "sha256": "5eaeadf4d899328cd94d0b3c31abbe74bdb4fcc2d3b7db15279cd6a64c2aae2a",
+        "nonempty": {
+          "brand": 50557,
+          "model": 50557,
+          "year": 50952,
+          "category": 51835,
+          "occurrences": 51925
+        }
+      },
+      "wa": {
+        "rows": 18769,
+        "columns": [
+          "vin_1_10",
+          "make",
+          "model",
+          "model_year",
+          "ev_type",
+          "electric_range",
+          "occurrences"
+        ],
+        "bytes": 104877,
+        "sha256": "aa946dc05e882393d626792bfbc36ad125ec740478129b67474f7efd5eabde01",
+        "nonempty": {
+          "vin_1_10": 18769,
+          "make": 18769,
+          "model": 18769,
+          "model_year": 18769,
+          "ev_type": 18769,
+          "electric_range": 18756,
+          "occurrences": 18769
+        }
+      },
+      "nl": {
+        "rows": 50517,
+        "columns": [
+          "merk",
+          "handelsbenaming",
+          "typegoedkeuringsnummer",
+          "variant",
+          "uitvoering",
+          "cilinderinhoud",
+          "occurrences"
+        ],
+        "bytes": 554491,
+        "sha256": "9b473848d1228a185574c4009f5682edd33d4cec891f8d2faefe029a0711813c",
+        "nonempty": {
+          "merk": 50517,
+          "handelsbenaming": 50489,
+          "typegoedkeuringsnummer": 42547,
+          "variant": 42548,
+          "uitvoering": 42547,
+          "cilinderinhoud": 43509,
+          "occurrences": 50517
+        }
+      },
+      "kz": {
+        "rows": 2691,
+        "columns": [
+          "region",
+          "dimension",
+          "band",
+          "category",
+          "source_value"
+        ],
+        "bytes": 10651,
+        "sha256": "839777cc4485d25bdb29a96013cc1b75241fe386ce504f3e0743ab52f629b7c1",
+        "nonempty": {
+          "region": 2691,
+          "dimension": 2691,
+          "band": 2484,
+          "category": 2691,
+          "source_value": 2691
+        }
+      }
+    }
+  }
+}

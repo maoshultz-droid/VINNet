@@ -27,6 +27,19 @@ def labels(db, country):
     return {pair(a,b) for a,b in rows if a and b and b != "MODEL MISSING"}
 
 
+def register_training(db):
+    paths = [str(ROOT / (e["sha256"] + ".parquet")) for e in inputs() if e["year"] < 2025]
+    db.read_parquet(paths).create_view("events")
+    db.execute("""CREATE TEMP TABLE usable AS WITH labels AS (
+        SELECT token, family, segment,
+          CASE WHEN make NOT IN ('','-','0','NULL','UNKNOWN','N/A','НЕ ВИЗНАЧЕНО') THEN make END AS a,
+          CASE WHEN model NOT IN ('','-','0','NULL','UNKNOWN','N/A','НЕ ВИЗНАЧЕНО') THEN model END AS b
+        FROM events WHERE yr<2025)
+        SELECT min(family) AS family,min(a) AS make,min(b) AS model
+        FROM labels GROUP BY token HAVING min(a)=max(a) AND min(b)=max(b)
+        AND min(segment)=max(segment)""")
+
+
 def main():
     build()
     with sqlite3.connect(DB) as conn:
@@ -34,16 +47,7 @@ def main():
             "SELECT DISTINCT code FROM wmi WHERE length(code)=3")]})
     with duckdb.connect(config={"threads": 4, "memory_limit": "12GB"}) as db:
         db.register("codes", codes)
-        paths = [str(ROOT / (e["sha256"] + ".parquet")) for e in inputs() if e["year"] < 2025]
-        db.read_parquet(paths).create_view("events")
-        db.execute("""CREATE TEMP TABLE usable AS WITH labels AS (
-            SELECT token, family, segment,
-              CASE WHEN make NOT IN ('','-','0','NULL','UNKNOWN','N/A','НЕ ВИЗНАЧЕНО') THEN make END AS a,
-              CASE WHEN model NOT IN ('','-','0','NULL','UNKNOWN','N/A','НЕ ВИЗНАЧЕНО') THEN model END AS b
-            FROM events WHERE yr<2025)
-            SELECT min(family) AS family,min(a) AS make,min(b) AS model
-            FROM labels GROUP BY token HAVING min(a)=max(a) AND min(b)=max(b)
-            AND min(segment)=max(segment)""")
+        register_training(db)
         stats = {}
         for name, table in [("all", "usable"), ("vpic_three_character_match",
                             "(SELECT * FROM usable JOIN codes ON left(family,3)=code)")]:
