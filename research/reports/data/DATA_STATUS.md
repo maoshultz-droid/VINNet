@@ -1,6 +1,6 @@
 # Data Acquisition v0.3 — PARTIAL
 
-Latest update [v0.4 private acquisition and quality results](V04.md). Earlier v0.3 checkpoint below.
+Latest update [v0.5 Asia and Canada](V05.md). Previous [v0.4 private acquisition and quality results](V04.md). Earlier v0.3 checkpoint below.
 
 [Summary and reproduction](DATA_ACQUISITION_SUMMARY.md) · [Draft PR #1](https://github.com/maoshultz-droid/VINNet/pull/1)
 

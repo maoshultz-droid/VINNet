@@ -16,15 +16,18 @@ def restore():
     if HfApi(token=token).dataset_info(repo).private is not True:
         raise ValueError("Private source required")
     BASE.mkdir(parents=True, exist_ok=True)
-    for name in ["v04-receipt.json", "v04-sales.json"]:
+    for name in ["v04-receipt.json", "v04-sales.json","v05-receipt.json"]:
         receipt = json.loads((Path("research/reports/data") / name).read_text())
         src = receipt["storage"]
-        if src["repo"] != repo or not src["prefix"].startswith("quarantine/v04/"):
+        version = name[:3]
+        base = BASE if version=="v04" else BASE.parent / "v5"
+        base.mkdir(parents=True,exist_ok=True)
+        if src["repo"] != repo or not src["prefix"].startswith(f"quarantine/{version}/"):
             raise ValueError("Unexpected source")
         for key, item in receipt["manifest"]["files"].items():
-            if key not in {"wa","nl","kz","ru","sales"}:
+            if key not in ({"wa","nl","kz","ru","sales"} if version=="v04" else {"cn","kr","jp","ca"}):
                 raise ValueError("Unexpected file")
-            target = BASE / (key+".parquet")
+            target = base / (key+".parquet")
             if target.exists():
                 if sha(target) != item["sha256"]:
                     raise ValueError("Existing local version differs")

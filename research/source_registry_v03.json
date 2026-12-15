@@ -813,6 +813,167 @@
         "redistribution": "uncertain"
       },
       "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v05_cn",
+      "name": "China vehicle model catalog",
+      "publisher": "tianchaoyang",
+      "jurisdiction": "CN",
+      "url": "https://github.com/tianchaoyang/cardata_sql",
+      "identifier_type": "model_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "id",
+        "brand_id",
+        "group_id",
+        "series_id",
+        "full_name",
+        "variant",
+        "make",
+        "manufacturer",
+        "model",
+        "year_raw"
+      ],
+      "verification": {
+        "method": "2019 SQL dump parsed as data only, no SQL execution",
+        "projected_sha256": "6d0b14e4f25d5b40f3dcddccbe01b92e3a5eff999726d8b163593ad6edcc85be",
+        "projected_rows": 33877
+      },
+      "novelty_priority": 4,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Confirm terminology, market scope and reuse before enrichment."
+    },
+    {
+      "source_id": "v05_jp",
+      "name": "自動車燃費一覧 令和2年3月",
+      "publisher": "MLIT",
+      "jurisdiction": "JP",
+      "url": "https://www.mlit.go.jp/jidosha/jidosha_fr10_000044.html",
+      "identifier_type": "model_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "source",
+        "sheet",
+        "source_row",
+        "cycle",
+        "make",
+        "model",
+        "type_code",
+        "variant",
+        "engine",
+        "displacement_l",
+        "transmission",
+        "mass_kg",
+        "seats",
+        "km_l"
+      ],
+      "verification": {
+        "method": "Six selected gasoline workbooks, WLTC and JC08, 70 sheets",
+        "projected_sha256": "bba9e9b05416e48dc6008c531d40637cafcb80206fc08ad065c42c3cf2b1117b",
+        "projected_rows": 2675
+      },
+      "novelty_priority": 4,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Confirm terminology, market scope and reuse before enrichment."
+    },
+    {
+      "source_id": "v05_kr",
+      "name": "Encar delisted vehicles",
+      "publisher": "automarketapicom",
+      "jurisdiction": "KR",
+      "url": "https://www.kaggle.com/datasets/automarketapicom/south-korea-used-cars-encar-delisted",
+      "identifier_type": "model_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "manufacturer",
+        "model",
+        "model_group",
+        "badge",
+        "category",
+        "form_year",
+        "fuel_type",
+        "transmission",
+        "displacement_cc",
+        "count_all"
+      ],
+      "verification": {
+        "method": "Nine attributes grouped in memory, listing counts only",
+        "projected_sha256": "0837edf4ae1697f826d3994961348ff2a367da95e913d86fa05bd9adb7e626ba",
+        "projected_rows": 25836
+      },
+      "novelty_priority": 4,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Confirm terminology, market scope and reuse before enrichment."
+    },
+    {
+      "source_id": "v05_ca",
+      "name": "Fuel consumption ratings",
+      "publisher": "Natural Resources Canada",
+      "jurisdiction": "CA",
+      "url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+      "identifier_type": "model_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "source",
+        "source_row",
+        "Model year",
+        "Make",
+        "Model",
+        "Vehicle class",
+        "Motor (kW)",
+        "Transmission",
+        "Fuel type",
+        "City (kWh/100 km)",
+        "Highway (kWh/100 km)",
+        "Combined (kWh/100 km)",
+        "City (Le/100 km)",
+        "Highway (Le/100 km)",
+        "Combined (Le/100 km)",
+        "Range (km)",
+        "CO2 emissions (g/km)",
+        "CO2 rating",
+        "Smog rating",
+        "Recharge time (h)",
+        "Engine size (L)",
+        "Cylinders",
+        "Fuel type 1",
+        "Combined Le/100 km",
+        "Range 1 (km)",
+        "Fuel type 2",
+        "City (L/100 km)",
+        "Highway (L/100 km)",
+        "Combined (L/100 km)",
+        "Range 2 (km)",
+        "Combined (mpg)"
+      ],
+      "verification": {
+        "method": "Six English ratings CSVs, excluding original duplicate 1995–2014 series",
+        "projected_sha256": "e5e83bcc1b594b35664d9585de1ea6246fd10c437b00c8239ccf6b5a441c5284",
+        "projected_rows": 30886
+      },
+      "novelty_priority": 4,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Confirm terminology, market scope and reuse before enrichment."
     }
   ]
 }

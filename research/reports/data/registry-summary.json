@@ -1,10 +1,10 @@
 {
-  "source_count": 26,
+  "source_count": 30,
   "by_identifier_type": {
     "aggregate_catalog": 5,
     "full_vin": 5,
     "mixed": 4,
-    "model_catalog": 1,
+    "model_catalog": 5,
     "type_approval": 6,
     "vin10": 1,
     "vin11": 1,
@@ -12,9 +12,9 @@
   },
   "by_evidence_state": {
     "lead_only": 7,
-    "measured_full": 8,
+    "measured_full": 11,
     "verified_documentation": 7,
-    "verified_sample": 4
+    "verified_sample": 5
   },
   "training_rights_permitted_count": 3,
   "priority_order": [
@@ -35,6 +35,10 @@
     "ua_mvs",
     "ua_mvs_groups",
     "unece",
+    "v05_ca",
+    "v05_cn",
+    "v05_jp",
+    "v05_kr",
     "in_data_portal",
     "nl_rdw_vehicle",
     "uk_dvsa_mot",
