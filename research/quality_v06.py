@@ -73,8 +73,20 @@ def audit(m):
             if k in SOURCES:
                 result[k].update(stats(db,k))
         db.execute("CREATE TEMP VIEW combined AS "+" UNION ALL ".join(
-            f"SELECT vin10,make,model,occurrences FROM {k}" for k in SOURCES))
+            f"SELECT '{k}' AS origin,vin10,make,model,occurrences FROM {k}" for k in SOURCES))
         result["combined"]=stats(db,"combined")
+        support=db.execute("""WITH candidates AS (
+            SELECT left(vin10,8) AS family, count(distinct origin) AS sources,
+                sum(occurrences) AS observations, count(distinct vin10) AS prefixes,
+                count(distinct (make,model)) AS pairs
+            FROM combined WHERE left(vin10,8) NOT IN (SELECT train FROM training)
+            AND left(vin10,8) NOT IN (SELECT prior FROM previous) GROUP BY 1)
+            SELECT countif(sources>1),countif(observations=1),countif(observations>=5),
+                countif(prefixes>1),countif(pairs=1 AND observations>=5)
+            FROM candidates""").fetchall()[0]
+        result["new_family_support"]=dict(zip(
+            ["multiple_sources","single_observation","at_least_five","multiple_vin10","one_pair_at_least_five"],
+            support))
         result["candidate_union"]=sizes[-1]+result["combined"]["absent_both"]
     return result
 

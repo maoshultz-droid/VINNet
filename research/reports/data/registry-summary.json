@@ -1,8 +1,8 @@
 {
-  "source_count": 30,
+  "source_count": 37,
   "by_identifier_type": {
-    "aggregate_catalog": 5,
-    "full_vin": 5,
+    "aggregate_catalog": 8,
+    "full_vin": 9,
     "mixed": 4,
     "model_catalog": 5,
     "type_approval": 6,
@@ -12,9 +12,9 @@
   },
   "by_evidence_state": {
     "lead_only": 7,
-    "measured_full": 11,
+    "measured_full": 15,
     "verified_documentation": 7,
-    "verified_sample": 5
+    "verified_sample": 8
   },
   "training_rights_permitted_count": 3,
   "priority_order": [
@@ -25,6 +25,10 @@
     "us_vpic",
     "v04_sales",
     "v04_wa",
+    "v06_auction",
+    "v06_listings",
+    "v06_ny",
+    "v06_spain",
     "br_senatran",
     "ca_tc",
     "eaeu",
@@ -45,6 +49,9 @@
     "v04_kz",
     "v04_nl",
     "v04_ru",
+    "v06_ae",
+    "v06_ar",
+    "v06_au",
     "au_rav",
     "uk_dvla_bulk",
     "drom_listings"

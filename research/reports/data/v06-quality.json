@@ -72,5 +72,12 @@
     "absent_both": 18121,
     "multi_label_vin10": 121423
   },
+  "new_family_support": {
+    "multiple_sources": 2391,
+    "single_observation": 8158,
+    "at_least_five": 4988,
+    "multiple_vin10": 8395,
+    "one_pair_at_least_five": 1494
+  },
   "candidate_union": 66178
 }

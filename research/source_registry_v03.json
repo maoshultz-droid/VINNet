@@ -974,6 +974,231 @@
         "redistribution": "uncertain"
       },
       "next_step": "Private review only. Confirm terminology, market scope and reuse before enrichment."
+    },
+    {
+      "source_id": "v06_listings",
+      "name": "2017 used listings",
+      "publisher": "jpayne / Kaggle",
+      "jurisdiction": "US",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/jpayne/852k-used-car-listings",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "Vin",
+        "Make",
+        "Model",
+        "Year"
+      ],
+      "verification": {
+        "method": "tc20171021.csv",
+        "projected_sha256": "b583f767c1b08fc1a6fe05c0b9cdae87280d0bbcaeca699f9d080a696715d4bc",
+        "stored_identifier": "vin10",
+        "projected_rows": 223256
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_auction",
+      "name": "Copart and IAAI sale records",
+      "publisher": "dominiklavcel / Kaggle",
+      "jurisdiction": "US",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/dominiklavcel/copart-and-iaai-car-auctions-dataset",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "vin",
+        "make",
+        "model",
+        "year",
+        "engine_volume",
+        "cylinders",
+        "fuel_type",
+        "transmission",
+        "drive_type"
+      ],
+      "verification": {
+        "method": "full ZIP",
+        "projected_sha256": "8f59155d78446a81aa3b024ae05d447e1615dd4db1cde2f16bd16f66767fcb1c",
+        "stored_identifier": "vin10",
+        "projected_rows": 220757
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_ny",
+      "name": "Vehicle inspections",
+      "publisher": "New York State DMV",
+      "jurisdiction": "US",
+      "url": "https://data.ny.gov/resource/vezn-fmmk.csv?$select=vin,make_code,model_name,model_year&$limit=250000",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "vin",
+        "make_code",
+        "model_name",
+        "model_year"
+      ],
+      "verification": {
+        "method": "first 250000 rows",
+        "projected_sha256": "bc94533b06dc029e29b4c64da9b44786e79aed656e5f1d0f932a53f7c420e616",
+        "stored_identifier": "vin10",
+        "projected_rows": 73010
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_spain",
+      "name": "Spanish registration extract",
+      "publisher": "anrodon / DGT mirror",
+      "jurisdiction": "ES",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/anrodon/spain-car-registrations-microdata-2015-to-2024",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "BASTIDOR_ITV",
+        "MARCA_ITV",
+        "MODELO_ITV",
+        "COD_TIPO",
+        "COD_PROPULSION_ITV",
+        "CILINDRADA_ITV",
+        "POTENCIA_ITV",
+        "TARA",
+        "PESO_MAX",
+        "NUM_PLAZAS"
+      ],
+      "verification": {
+        "method": "96 MiB ZIP prefix, complete lines",
+        "projected_sha256": "0f044116a9d0971ee185609e84e4f137ce59457b24d4bb6f4bcc9c3fef0059cb",
+        "stored_identifier": "vin10",
+        "projected_rows": 200824
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_au",
+      "name": "Australian Vehicle Prices",
+      "publisher": "nelgiriyewithana / Kaggle",
+      "jurisdiction": "AU",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/nelgiriyewithana/australian-vehicle-prices",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "Brand",
+        "Model",
+        "Year",
+        "Transmission",
+        "Engine",
+        "DriveType",
+        "FuelType",
+        "CylindersinEngine",
+        "BodyType",
+        "Doors",
+        "Seats"
+      ],
+      "verification": {
+        "method": "CSV members",
+        "projected_sha256": "6361a7adc96d443ff6baf1058f2c7eaa4b02241f36926f54fcb013887ec98ba8",
+        "stored_identifier": null,
+        "projected_rows": 7645
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_ar",
+      "name": "DNRPA initial registrations",
+      "publisher": "francrubio / Kaggle",
+      "jurisdiction": "AR",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/francrubio/argentina-dnrpa-inscrip-iniciales-autos",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "automotor_marca_descripcion",
+        "automotor_modelo_descripcion",
+        "automotor_anio_modelo",
+        "automotor_tipo_descripcion",
+        "automotor_origen"
+      ],
+      "verification": {
+        "method": "CSV members",
+        "projected_sha256": "5130c1d85d76dcf04f6db92b971ebdfd64f2f071476c27c816ff2c55c0e874d7",
+        "stored_identifier": null,
+        "projected_rows": 26168
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_ae",
+      "name": "UAE used listings",
+      "publisher": "alikalwar / Kaggle",
+      "jurisdiction": "AE",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/alikalwar/uae-used-car-prices-and-features-10k-listings",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "Make",
+        "Model",
+        "Year",
+        "Body Type",
+        "Cylinders",
+        "Transmission",
+        "Fuel Type"
+      ],
+      "verification": {
+        "method": "CSV members",
+        "projected_sha256": "01e46fe92c579f2ec82ee19f787cc960767a8823aa31de5b20dcb6c7306d066c",
+        "stored_identifier": null,
+        "projected_rows": 5766
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
     }
   ]
 }
