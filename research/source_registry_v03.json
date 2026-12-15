@@ -25,7 +25,8 @@
       "rights_evidence_url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
       "verification": {
         "method": "project R10 full local streaming audit",
-        "detail": "R10 verified 5,238,714 unique screened VIN keys from 2021-2026 records; 4,200,463 train, owner and personal fields excluded"
+        "detail": "R10 verified 5,238,714 unique screened VIN keys from 2021-2026 records; 4,200,463 train, owner and personal fields excluded",
+        "inventory": "16/16 R10 ids, sizes and last_modified match CKAN, CC BY. No cloud VIN clearance."
       },
       "rights": {
         "research": "permitted",
@@ -145,7 +146,8 @@
         "research": "permitted",
         "training": "uncertain",
         "redistribution": "uncertain"
-      }
+      },
+      "sha256": "53ddb895add3fa4224db580c34dc7163197b44ccadaefc7d22cd539d74ddb2ef"
     },
     {
       "source_id": "uk_dft_vehicle_stats",
@@ -154,7 +156,7 @@
       "jurisdiction": "GB",
       "url": "https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files",
       "identifier_type": "aggregate_catalog",
-      "evidence_state": "verified_documentation",
+      "evidence_state": "measured_full",
       "has_individual_full_vin": false,
       "schema_fields": [
         "BodyType",
@@ -164,21 +166,31 @@
         "Fuel",
         "EngineSizeSimple",
         "EngineSizeDesc",
-        "YearManufacture"
+        "2025",
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015"
       ],
       "novelty_priority": 5,
-      "next_step": "Download df_VEH0270 for permitted catalog vocabulary and engine size bands; parse [c] confidentiality tokens correctly",
+      "next_step": "Evaluate model aliases and engine bands",
       "rights_evidence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
       "verification": {
-        "method": "official published CSV schema as of 2026-09-23",
-        "detail": "DfT page details df_VEH0270 CSV 9.24MB and other model/age aggregate CSVs; rows represent grouped counts, not individual VIN"
+        "method": "Full df_VEH0270 CSV, 91580 groups, first registrations by year"
       },
       "rights": {
         "research": "permitted",
         "training": "permitted",
         "redistribution": "permitted"
       },
-      "sample_url": "https://assets.publishing.service.gov.uk/media/69ef3ecf9ca985145673b9ec/df_VEH0270.csv"
+      "sample_url": "https://assets.publishing.service.gov.uk/media/69ef3ecf9ca985145673b9ec/df_VEH0270.csv",
+      "sha256": "f01052526011cdf21fc78001c5a34e58924950664e5789f767842b277f78014a"
     },
     {
       "source_id": "uk_dvla_bulk",
@@ -240,25 +252,29 @@
       "jurisdiction": "NL",
       "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
       "identifier_type": "model_catalog",
-      "evidence_state": "verified_documentation",
+      "evidence_state": "verified_sample",
       "has_individual_full_vin": false,
       "schema_fields": [
-        "kenteken",
         "merk",
         "handelsbenaming",
-        "plaats_chassisnummer"
+        "typegoedkeuringsnummer",
+        "variant",
+        "uitvoering",
+        "cilinderinhoud"
       ],
       "novelty_priority": 3,
-      "next_step": "Check additional RDW tables for homologation/type-variant-version IDs; avoid registration identifiers in Git",
+      "next_step": "Check approval key collisions on larger sample",
       "verification": {
-        "method": "official metadata plus R11 schema sample",
-        "detail": "Public page identifies kenteken and vehicle characteristics; earlier R11 sampled 500 and found no full VIN field; plaats_chassisnummer is location of chassis number"
+        "method": "1000 projected CSV rows, metadata licenseId PUBLIC_DOMAIN"
       },
       "rights": {
         "research": "permitted",
         "training": "uncertain",
-        "redistribution": "uncertain"
-      }
+        "redistribution": "permitted"
+      },
+      "sample_url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=merk,handelsbenaming,typegoedkeuringsnummer,variant,uitvoering,cilinderinhoud&$limit=1000",
+      "rights_evidence_url": "https://opendata.rdw.nl/api/views/m9d7-ebf2",
+      "sha256": "7475eb6124ac1a80c5bef226924fae846115f5466615f3acf34389b4ce57f132"
     },
     {
       "source_id": "cn_miit",

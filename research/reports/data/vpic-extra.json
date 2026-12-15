@@ -1,0 +1,16 @@
+{
+  "r14": 595808,
+  "sha256": "53ddb895add3fa4224db580c34dc7163197b44ccadaefc7d22cd539d74ddb2ef",
+  "bytes": 76760016,
+  "parquet_bytes": 441319,
+  "counts": {
+    "Battery Energy (KWh) From": 734,
+    "Battery Voltage (Volts) From": 2087,
+    "Engine Manufacturer": 21461,
+    "Engine Power (KW)": 9473,
+    "Number of Battery Modules per Pack": 124,
+    "Number of Battery Packs per Vehicle": 281,
+    "Number of Wheels": 3238,
+    "Wheelbase (inches) From": 3771
+  }
+}
