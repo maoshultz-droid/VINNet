@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vinnet-research"
+version = "0.1.0"
+description = "Open-data research for an offline VIN decoder"
+requires-python = ">=3.10"
+dependencies = [
+  "polars>=1.0,<3",
+  "pyarrow>=16,<24",
+  "huggingface_hub>=0.26,<2",
+  "kagglehub>=0.3,<1"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+vinnet-profile = "research.profile:main"
+
+[tool.setuptools.packages.find]
+include = ["research*"]
