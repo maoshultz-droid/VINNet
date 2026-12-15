@@ -23,6 +23,10 @@ ROOT = Path(__file__).parent
 CONFIG = json.loads((ROOT / "storage_config.json").read_text())
 SOURCES = {s["source_id"]: s for s in validate(json.loads((ROOT / "source_registry_v03.json").read_text()))}
 INPUTS = {
+    "ua": ("ua_mvs_groups", "utf8", "models",
+           "МВС України, Відомості про транспортні засоби та їх власників. CC BY. "
+           "VINNet derived technical groups from 2021–2024. At least 20 distinct vehicles per group. "
+           "Source https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0"),
     "uk": ("uk_dft_vehicle_stats", "cp1252", "models",
            "Contains public sector information licensed under the Open Government Licence v3.0. DfT/DVLA df_VEH0270."),
     "nl": ("nl_rdw_vehicle", "utf8", "homologations", "RDW m9d7-ebf2 PUBLIC_DOMAIN. Nonrandom projection."),
@@ -101,7 +105,11 @@ def build(key, directory):
     if not approved(s):
         raise ValueError("Unreviewed catalog")
     path = Path("data/raw") / (key + ".csv")
-    fetch(s["sample_url"], path, s["sha256"])
+    if key == "ua":
+        if not path.exists() or sha(path) != s["sha256"]:
+            raise ValueError("Rebuild reviewed aggregate with python -m research.ua_refresh")
+    else:
+        fetch(s["sample_url"], path, s["sha256"])
     with path.open(encoding=encoding, newline="") as f:
         reader = csv.reader(f, strict=True)
         fields = next(reader)
@@ -114,25 +122,38 @@ def build(key, directory):
     table = pa.table({field: pa.array([v or None for v in values], type=pa.string())
                       for field, values in zip(fields, zip(*rows))})
     make, model = ("Make", "Model") if key == "uk" else ("merk", "handelsbenaming")
+    if key == "ua":
+        make, model = "make", "model"
+        if any(int(row[-1]) < 20 for row in rows):
+            raise ValueError("Small cell")
     db = duckdb.connect()
     db.register("catalog", table)
     makes, pairs = db.execute(f'SELECT count(distinct {make}), count(distinct ({make},{model})) FROM catalog').fetchone()
     variant = "Fuel,EngineSizeDesc" if key == "uk" else "variant,uitvoering,cilinderinhoud"
+    if key == "ua":
+        variant = "body,fuel,cc"
     ambiguous = db.execute(f"""SELECT count(*) FROM (SELECT {make},{model} FROM catalog
         GROUP BY ALL HAVING count(distinct ({variant}))>1)""").fetchone()[0]
     db.close()
     files = shard(table, directory)
     snapshot = f'{sid}-v1-{s["sha256"][:16]}'
+    extra = {}
+    if key == "ua":
+        from .ua_refresh import inputs
+        extra["inputs"] = {e["id"]: e["sha256"] for e in inputs() if e["year"] < 2025}
+        extra["field_sources"] = dict(segment="KIND,TOTAL_WEIGHT", make="BRAND", model="MODEL",
+                                      body="BODY", fuel="FUEL", cc="CAPACITY", manufacture_year="MAKE_YEAR",
+                                      vehicles="count distinct screened vehicles with consensus make/model/segment")
     return dict(schema_version=1, snapshot_id=snapshot, source_id=sid, source_revision=s["sha256"],
-                url=s["sample_url"], license_url=s["rights_evidence_url"], attribution=license_text,
+                url=s.get("sample_url", s["url"]), license_url=s["rights_evidence_url"], attribution=license_text,
                 rights_review=s["rights"], split="catalog_only", identifier_type=s["identifier_type"],
                 destination=CONFIG["repo_id"], prefix=f"catalogs/{category}/{snapshot}",
                 created_utc=datetime.now(timezone.utc).isoformat(),
                 builder_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
                 registration_market=s["jurisdiction"], production_country=None, intended_market=None,
                 evidence="catalog_compatible", confidence="direct transcription only",
-                field_sources={f: f for f in fields}, columns=fields, type="string",
-                year_semantics="first registration counts" if key == "uk" else None,
+                field_sources=extra.pop("field_sources", {f: f for f in fields}), **extra, columns=fields, type="string",
+                year_semantics="first registration counts" if key == "uk" else ("year of manufacture" if key == "ua" else None),
                 input_bytes=path.stat().st_size, input_rows=len(raw), row_count=len(rows),
                 distinct_make_labels=makes, distinct_make_model_pairs=pairs, ambiguous_pairs=ambiguous,
                 nonempty={f: len(rows)-table[f].null_count for f in fields}, files=files)

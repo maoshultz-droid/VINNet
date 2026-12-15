@@ -21,12 +21,13 @@
         "CAPACITY"
       ],
       "novelty_priority": 4,
-      "next_step": "Use existing eligible partition, re-evaluate privacy and provenance before distributing artifacts",
+      "next_step": "Review identifiable VIN transfers separately. Only derived group totals approved.",
       "rights_evidence_url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
       "verification": {
         "method": "project R10 full local streaming audit",
         "detail": "R10 verified 5,238,714 unique screened VIN keys from 2021-2026 records; 4,200,463 train, owner and personal fields excluded",
-        "inventory": "16/16 R10 ids, sizes and last_modified match CKAN, CC BY. No cloud VIN clearance."
+        "inventory": "16/16 R10 ids, sizes and last_modified match CKAN, CC BY. No cloud VIN clearance.",
+        "refresh": "Six annual ZIP SHA pins replayed, 5238714 unique through June 2026. No individual cloud upload."
       },
       "rights": {
         "research": "permitted",
@@ -535,6 +536,39 @@
         "training": "uncertain",
         "redistribution": "uncertain"
       }
+    },
+    {
+      "source_id": "ua_mvs_groups",
+      "name": "VINNet technical groups from MVS 2021–2024",
+      "publisher": "МВС України, aggregated by VINNet",
+      "jurisdiction": "UA",
+      "url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
+      "identifier_type": "aggregate_catalog",
+      "evidence_state": "measured_full",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "segment",
+        "make",
+        "model",
+        "body",
+        "fuel",
+        "cc",
+        "manufacture_year",
+        "vehicles"
+      ],
+      "rights_evidence_url": "https://zakon.rada.gov.ua/laws/show/2939-17/print",
+      "rights": {
+        "research": "permitted",
+        "training": "uncertain",
+        "redistribution": "permitted"
+      },
+      "verification": {
+        "method": "Locally derived aggregate only, at least 20 distinct training vehicles per tuple",
+        "rows": 28120
+      },
+      "sha256": "c08990fc892e8210f5877494b9b968f7ec7d574d542698ded3049449a485c77e",
+      "novelty_priority": 4,
+      "next_step": "Audit model aliases and displacement bands. No VIN joins from aggregates."
     }
   ]
 }

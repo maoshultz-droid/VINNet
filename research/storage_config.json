@@ -14,6 +14,7 @@
   "status": "private synthetic roundtrip passed; general uploads disabled",
   "catalog_pins": {
     "uk_dft_vehicle_stats": "f01052526011cdf21fc78001c5a34e58924950664e5789f767842b277f78014a",
-    "nl_rdw_vehicle": "7475eb6124ac1a80c5bef226924fae846115f5466615f3acf34389b4ce57f132"
+    "nl_rdw_vehicle": "7475eb6124ac1a80c5bef226924fae846115f5466615f3acf34389b4ce57f132",
+    "ua_mvs_groups": "c08990fc892e8210f5877494b9b968f7ec7d574d542698ded3049449a485c77e"
   }
 }

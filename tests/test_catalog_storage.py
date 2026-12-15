@@ -11,7 +11,7 @@ from research.nz_audit import FIELDS, audit
 
 
 def test_pins_only():
-    assert {k for k,s in SOURCES.items() if approved(s)} == {"uk_dft_vehicle_stats", "nl_rdw_vehicle"}
+    assert {k for k,s in SOURCES.items() if approved(s)} == {"uk_dft_vehicle_stats", "nl_rdw_vehicle", "ua_mvs_groups"}
     s = deepcopy(SOURCES["uk_dft_vehicle_stats"])
     s["rights"]["redistribution"] = "uncertain"
     assert not approved(s)
