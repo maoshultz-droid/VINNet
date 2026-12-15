@@ -14,8 +14,10 @@ no new full VIN source. [R11 commit](https://github.com/maoshultz-droid/VINNet/c
 experiment complete. Adaptive covers 64.92% at 96.12% joint precision,
 including 2,528 correct novel-family pairs. Strict covers 59.92% at 96.87%.
 Opt-in only. Rebuild with python -m research.mask_fit, then mask_eval and
-mask_replay per R12. Next R13 year ambiguity and independent R14 vPIC
-rules. R11 target-market licensing remains open. No release.
+mask_replay per R12. [R13](R13.md) · [#13](https://github.com/maoshultz-droid/VINNet/issues/13)
+UA manufacture-year candidate coverage 70.73%, exact 67.66%, within one
+97.90% among answers. US model year agreed on 12 partial API probes.
+Next R14 public rules and R15 catalog. R11 target-market licensing remains open. No release.
 
 ## v0.1 history
 

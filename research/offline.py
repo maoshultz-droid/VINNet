@@ -24,7 +24,8 @@ def field(value=None, source=None, alternatives=(), support=None, share=None):
 
 
 class Decoder:
-    def __init__(self, root=ROOT, masks=None):
+    def __init__(self, root=ROOT, masks=None, production=None):
+        self.production = production
         self.masks = masks
         self.catalog = sqlite3.connect((root/"wmi.db").resolve().as_uri()+"?mode=ro",uri=True)
         self.rules = sqlite3.connect((root/"rules.db").resolve().as_uri()+"?mode=ro",uri=True)
@@ -66,6 +67,8 @@ class Decoder:
                     "SELECT field,payload FROM rules WHERE mask=?",(mask,)):
                 if fields[name]["value"] is None:
                     fields[name] = json.loads(payload)
+        if self.production is not None:
+            fields["manufacture_year"] = self.production.predict(v)
         if self.masks is not None:
             fields.update(self.masks.decode(v[:8]))
         return result
@@ -76,12 +79,17 @@ def main():
     parser.add_argument("--market", help="UA registration sample or US checksum")
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--masks", choices=["adaptive", "strict"], help="Optional UA R12 rules in ROOT/r12")
+    parser.add_argument("--production-year", action="store_true", help="Estimate UA registration MAKE_YEAR")
     args = parser.parse_args()
     masks = None
     if args.masks:
         from .mask_runtime import Masks
         masks = Masks(args.root / "r12", strict=args.masks == "strict")
-    decoder = Decoder(args.root, masks)
+    production = None
+    if args.production_year:
+        from .years import ProductionYear
+        production = ProductionYear(args.root)
+    decoder = Decoder(args.root, masks, production)
     try:
         for line in sys.stdin:
             print(json.dumps(decoder.decode(line,args.market),ensure_ascii=False),flush=True)
