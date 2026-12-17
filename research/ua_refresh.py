@@ -19,9 +19,9 @@ COLUMNS = 'D_REG VIN BRAND MODEL KIND TOTAL_WEIGHT BODY FUEL CAPACITY MAKE_YEAR'
 ROOT = Path("data/processed/ua_refresh")
 
 
-def project(entry):
+def project(entry, *, training_dir=None):
     key = entry["id"][:8]
-    target = ROOT / (entry["sha256"] + ".parquet")
+    target = (training_dir or ROOT) / (entry["sha256"] + ".parquet")
     if target.exists():
         return
     buffer = io.BytesIO()
@@ -40,6 +40,7 @@ def project(entry):
             convert_options=csv.ConvertOptions(include_columns=COLUMNS, column_types={k: pa.string() for k in COLUMNS}))
         with duckdb.connect(config={"threads": 2}) as db:
             db.register("incoming", reader)
+            extra = "" if training_dir is None else "month(day) AS reg_month, substr(v,10,1) AS p10,"
             db.execute(f"""COPY (WITH clean AS (
                 SELECT try_strptime(trim(D_REG),['%d.%m.%y','%d.%m.%Y','%Y-%m-%d'])::date AS day,
                 upper(trim(VIN)) AS v, trim(KIND) AS kind, try_cast(TOTAL_WEIGHT AS double) AS kg,
@@ -48,7 +49,7 @@ def project(entry):
                 try_cast(CAPACITY AS integer) AS cc, try_cast(MAKE_YEAR AS integer) AS manufacture_year
                 FROM incoming)
                 SELECT sha256(v) AS token, left(v,8) AS family, year(day) AS yr,
-                {KIND} AS segment, make,model,body,fuel,cc,manufacture_year
+                {extra} {KIND} AS segment, make,model,body,fuel,cc,manufacture_year
                 FROM clean WHERE day < '2026-07-01' AND ({KIND}) IN ('car','light_proxy')
                 AND {VALID}) TO '{target}.part' (FORMAT parquet, COMPRESSION zstd)""")
     target.with_suffix(".parquet.part").replace(target)
