@@ -1,0 +1,1008 @@
+{
+  "calibration": {
+    "regional": {
+      "answers": 116164,
+      "correct": 113624,
+      "evaluable": 116164,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.596918902808752,
+      "precision": 0.978134361764402,
+      "recall": 0.5838668900239459
+    },
+    "personalized": {
+      "answers": 104929,
+      "correct": 102998,
+      "evaluable": 104929,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.539186869880682,
+      "precision": 0.9815970799302386,
+      "recall": 0.529264257011603
+    }
+  },
+  "baseline": {
+    "overall": {
+      "answers": 133208,
+      "correct": 129300,
+      "evaluable": 133187,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6726419810439463,
+      "precision": 0.9708154699783011,
+      "recall": 0.6530665845072201
+    },
+    "groups": {
+      "make/AUDI": {
+        "total": 10647,
+        "answers": 8609,
+        "known": 8606,
+        "correct": 8386,
+        "coverage": 0.8085845778153471,
+        "precision": 0.9744364396932372
+      },
+      "make/BMW": {
+        "total": 8941,
+        "answers": 3164,
+        "known": 3164,
+        "correct": 2709,
+        "coverage": 0.3538754054356336,
+        "precision": 0.8561946902654868
+      },
+      "make/BYD": {
+        "total": 1235,
+        "answers": 33,
+        "known": 33,
+        "correct": 33,
+        "coverage": 0.026720647773279354,
+        "precision": 1.0
+      },
+      "make/CHERY": {
+        "total": 1142,
+        "answers": 453,
+        "known": 453,
+        "correct": 428,
+        "coverage": 0.3966725043782837,
+        "precision": 0.9448123620309051
+      },
+      "make/CHEVROLET": {
+        "total": 3942,
+        "answers": 3105,
+        "known": 3104,
+        "correct": 3091,
+        "coverage": 0.7876712328767124,
+        "precision": 0.9958118556701031
+      },
+      "make/CITROEN": {
+        "total": 2697,
+        "answers": 2028,
+        "known": 2028,
+        "correct": 1994,
+        "coverage": 0.7519466073414905,
+        "precision": 0.9832347140039448
+      },
+      "make/DACIA": {
+        "total": 1514,
+        "answers": 1436,
+        "known": 1436,
+        "correct": 1374,
+        "coverage": 0.9484808454425363,
+        "precision": 0.9568245125348189
+      },
+      "make/DAEWOO": {
+        "total": 3177,
+        "answers": 1730,
+        "known": 1729,
+        "correct": 1645,
+        "coverage": 0.5445388731507712,
+        "precision": 0.951417004048583
+      },
+      "make/FIAT": {
+        "total": 2178,
+        "answers": 1476,
+        "known": 1475,
+        "correct": 1416,
+        "coverage": 0.6776859504132231,
+        "precision": 0.96
+      },
+      "make/FORD": {
+        "total": 9637,
+        "answers": 7111,
+        "known": 7111,
+        "correct": 6911,
+        "coverage": 0.7378852339939815,
+        "precision": 0.9718745605400084
+      },
+      "make/HONDA": {
+        "total": 2581,
+        "answers": 2146,
+        "known": 2146,
+        "correct": 2080,
+        "coverage": 0.8314606741573034,
+        "precision": 0.9692451071761417
+      },
+      "make/HYUNDAI": {
+        "total": 9260,
+        "answers": 8433,
+        "known": 8433,
+        "correct": 8258,
+        "coverage": 0.9106911447084233,
+        "precision": 0.9792481916281276
+      },
+      "make/JEEP": {
+        "total": 2956,
+        "answers": 2649,
+        "known": 2648,
+        "correct": 2402,
+        "coverage": 0.8961434370771313,
+        "precision": 0.9070996978851964
+      },
+      "make/KIA": {
+        "total": 6569,
+        "answers": 5601,
+        "known": 5601,
+        "correct": 5446,
+        "coverage": 0.8526411934845486,
+        "precision": 0.9723263702910194
+      },
+      "make/LAND ROVER": {
+        "total": 1688,
+        "answers": 798,
+        "known": 794,
+        "correct": 700,
+        "coverage": 0.4727488151658768,
+        "precision": 0.8816120906801007
+      },
+      "make/LEXUS": {
+        "total": 1723,
+        "answers": 1405,
+        "known": 1405,
+        "correct": 1395,
+        "coverage": 0.8154381892048752,
+        "precision": 0.9928825622775801
+      },
+      "make/MAZDA": {
+        "total": 5385,
+        "answers": 5016,
+        "known": 5015,
+        "correct": 4919,
+        "coverage": 0.9314763231197771,
+        "precision": 0.9808574277168495
+      },
+      "make/MERCEDES-BENZ": {
+        "total": 8155,
+        "answers": 1290,
+        "known": 1290,
+        "correct": 1165,
+        "coverage": 0.15818516247700798,
+        "precision": 0.9031007751937985
+      },
+      "make/MITSUBISHI": {
+        "total": 4519,
+        "answers": 3654,
+        "known": 3654,
+        "correct": 3642,
+        "coverage": 0.808585970347422,
+        "precision": 0.9967159277504105
+      },
+      "make/NISSAN": {
+        "total": 10421,
+        "answers": 9332,
+        "known": 9331,
+        "correct": 9062,
+        "coverage": 0.8954994722195566,
+        "precision": 0.9711713642696388
+      },
+      "make/OPEL": {
+        "total": 6858,
+        "answers": 4581,
+        "known": 4581,
+        "correct": 4497,
+        "coverage": 0.6679790026246719,
+        "precision": 0.9816633922724296
+      },
+      "make/PEUGEOT": {
+        "total": 3659,
+        "answers": 2942,
+        "known": 2942,
+        "correct": 2894,
+        "coverage": 0.8040448209893414,
+        "precision": 0.9836845683208701
+      },
+      "make/RENAULT": {
+        "total": 14082,
+        "answers": 11684,
+        "known": 11683,
+        "correct": 11592,
+        "coverage": 0.8297116886805851,
+        "precision": 0.9922109047333733
+      },
+      "make/SKODA": {
+        "total": 10206,
+        "answers": 7346,
+        "known": 7346,
+        "correct": 7172,
+        "coverage": 0.7197726827356457,
+        "precision": 0.976313640076232
+      },
+      "make/SUBARU": {
+        "total": 1533,
+        "answers": 1212,
+        "known": 1212,
+        "correct": 1181,
+        "coverage": 0.7906066536203522,
+        "precision": 0.9744224422442245
+      },
+      "make/SUZUKI": {
+        "total": 1521,
+        "answers": 688,
+        "known": 688,
+        "correct": 675,
+        "coverage": 0.4523339907955293,
+        "precision": 0.9811046511627907
+      },
+      "make/TESLA": {
+        "total": 2250,
+        "answers": 2169,
+        "known": 2166,
+        "correct": 2081,
+        "coverage": 0.964,
+        "precision": 0.9607571560480148
+      },
+      "make/TOYOTA": {
+        "total": 9843,
+        "answers": 5815,
+        "known": 5814,
+        "correct": 5724,
+        "coverage": 0.5907751701716957,
+        "precision": 0.9845201238390093
+      },
+      "make/VOLKSWAGEN": {
+        "total": 23048,
+        "answers": 16089,
+        "known": 16087,
+        "correct": 15637,
+        "coverage": 0.6980649080180493,
+        "precision": 0.9720271026294524
+      },
+      "make/VOLVO": {
+        "total": 2666,
+        "answers": 2472,
+        "known": 2472,
+        "correct": 2444,
+        "coverage": 0.927231807951988,
+        "precision": 0.988673139158576
+      },
+      "make/\u0412\u0410\u0417": {
+        "total": 10281,
+        "answers": 4047,
+        "known": 4047,
+        "correct": 3892,
+        "coverage": 0.3936387510942515,
+        "precision": 0.9617000247096614
+      },
+      "make/\u0413\u0410\u0417": {
+        "total": 1068,
+        "answers": 200,
+        "known": 200,
+        "correct": 194,
+        "coverage": 0.18726591760299627,
+        "precision": 0.97
+      },
+      "make/\u0417\u0410\u0417": {
+        "total": 2713,
+        "answers": 661,
+        "known": 661,
+        "correct": 651,
+        "coverage": 0.24364172502764467,
+        "precision": 0.9848714069591528
+      },
+      "region/Africa": {
+        "total": 394,
+        "answers": 74,
+        "known": 74,
+        "correct": 73,
+        "coverage": 0.18781725888324874,
+        "precision": 0.9864864864864865
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 29230,
+        "known": 29226,
+        "correct": 28656,
+        "coverage": 0.7151945192072425,
+        "precision": 0.9804968179018682
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 83751,
+        "known": 83738,
+        "correct": 81573,
+        "coverage": 0.6375054234888448,
+        "precision": 0.9741455492130215
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 18935,
+        "known": 18932,
+        "correct": 17822,
+        "coverage": 0.7876455906821963,
+        "precision": 0.9413691105007395
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 1200,
+        "known": 1199,
+        "correct": 1158,
+        "coverage": 0.9195402298850575,
+        "precision": 0.9658048373644704
+      },
+      "region/South America": {
+        "total": 20,
+        "answers": 18,
+        "known": 18,
+        "correct": 18,
+        "coverage": 0.9,
+        "precision": 1.0
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "regional": {
+    "overall": {
+      "answers": 130036,
+      "correct": 126195,
+      "evaluable": 130013,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6566247721385398,
+      "precision": 0.9706337058601832,
+      "recall": 0.6373838950648774
+    },
+    "groups": {
+      "make/AUDI": {
+        "total": 10647,
+        "answers": 8998,
+        "known": 8994,
+        "correct": 8742,
+        "coverage": 0.8451206912745375,
+        "precision": 0.9719813208805871
+      },
+      "make/BMW": {
+        "total": 8941,
+        "answers": 2720,
+        "known": 2719,
+        "correct": 2451,
+        "coverage": 0.30421653058941955,
+        "precision": 0.9014343508642884
+      },
+      "make/BYD": {
+        "total": 1235,
+        "answers": 39,
+        "known": 39,
+        "correct": 38,
+        "coverage": 0.031578947368421054,
+        "precision": 0.9743589743589743
+      },
+      "make/CHERY": {
+        "total": 1142,
+        "answers": 476,
+        "known": 476,
+        "correct": 450,
+        "coverage": 0.4168126094570928,
+        "precision": 0.9453781512605042
+      },
+      "make/CHEVROLET": {
+        "total": 3942,
+        "answers": 3082,
+        "known": 3081,
+        "correct": 3066,
+        "coverage": 0.7818366311516997,
+        "precision": 0.9951314508276533
+      },
+      "make/CITROEN": {
+        "total": 2697,
+        "answers": 2175,
+        "known": 2175,
+        "correct": 2132,
+        "coverage": 0.8064516129032258,
+        "precision": 0.9802298850574712
+      },
+      "make/DACIA": {
+        "total": 1514,
+        "answers": 1505,
+        "known": 1505,
+        "correct": 1434,
+        "coverage": 0.9940554821664465,
+        "precision": 0.9528239202657808
+      },
+      "make/DAEWOO": {
+        "total": 3177,
+        "answers": 2292,
+        "known": 2291,
+        "correct": 2180,
+        "coverage": 0.7214353163361662,
+        "precision": 0.9515495416848537
+      },
+      "make/FIAT": {
+        "total": 2178,
+        "answers": 1463,
+        "known": 1462,
+        "correct": 1404,
+        "coverage": 0.6717171717171717,
+        "precision": 0.960328317373461
+      },
+      "make/FORD": {
+        "total": 9637,
+        "answers": 5742,
+        "known": 5742,
+        "correct": 5619,
+        "coverage": 0.595828577358099,
+        "precision": 0.9785788923719958
+      },
+      "make/HONDA": {
+        "total": 2581,
+        "answers": 1652,
+        "known": 1652,
+        "correct": 1635,
+        "coverage": 0.640061991476172,
+        "precision": 0.9897094430992736
+      },
+      "make/HYUNDAI": {
+        "total": 9260,
+        "answers": 8616,
+        "known": 8616,
+        "correct": 8412,
+        "coverage": 0.9304535637149028,
+        "precision": 0.9763231197771588
+      },
+      "make/JEEP": {
+        "total": 2956,
+        "answers": 1959,
+        "known": 1958,
+        "correct": 1777,
+        "coverage": 0.6627198917456022,
+        "precision": 0.90755873340143
+      },
+      "make/KIA": {
+        "total": 6569,
+        "answers": 5586,
+        "known": 5586,
+        "correct": 5414,
+        "coverage": 0.8503577409042472,
+        "precision": 0.9692087361260293
+      },
+      "make/LAND ROVER": {
+        "total": 1688,
+        "answers": 1145,
+        "known": 1140,
+        "correct": 1012,
+        "coverage": 0.6783175355450237,
+        "precision": 0.887719298245614
+      },
+      "make/LEXUS": {
+        "total": 1723,
+        "answers": 1303,
+        "known": 1303,
+        "correct": 1296,
+        "coverage": 0.7562391178177598,
+        "precision": 0.9946277820414429
+      },
+      "make/MAZDA": {
+        "total": 5385,
+        "answers": 4746,
+        "known": 4746,
+        "correct": 4649,
+        "coverage": 0.8813370473537604,
+        "precision": 0.9795617361989043
+      },
+      "make/MERCEDES-BENZ": {
+        "total": 8155,
+        "answers": 1168,
+        "known": 1167,
+        "correct": 1053,
+        "coverage": 0.14322501532801962,
+        "precision": 0.9023136246786633
+      },
+      "make/MITSUBISHI": {
+        "total": 4519,
+        "answers": 3707,
+        "known": 3706,
+        "correct": 3679,
+        "coverage": 0.820314228811684,
+        "precision": 0.9927145169994603
+      },
+      "make/NISSAN": {
+        "total": 10421,
+        "answers": 8892,
+        "known": 8891,
+        "correct": 8667,
+        "coverage": 0.8532770367527108,
+        "precision": 0.9748059835789
+      },
+      "make/OPEL": {
+        "total": 6858,
+        "answers": 4767,
+        "known": 4767,
+        "correct": 4662,
+        "coverage": 0.6951006124234471,
+        "precision": 0.9779735682819384
+      },
+      "make/PEUGEOT": {
+        "total": 3659,
+        "answers": 3108,
+        "known": 3108,
+        "correct": 3029,
+        "coverage": 0.8494124077616835,
+        "precision": 0.9745817245817245
+      },
+      "make/RENAULT": {
+        "total": 14082,
+        "answers": 11894,
+        "known": 11893,
+        "correct": 11803,
+        "coverage": 0.8446243431330777,
+        "precision": 0.9924325233330531
+      },
+      "make/SKODA": {
+        "total": 10206,
+        "answers": 8263,
+        "known": 8263,
+        "correct": 8034,
+        "coverage": 0.8096217911032726,
+        "precision": 0.972286094638751
+      },
+      "make/SUBARU": {
+        "total": 1533,
+        "answers": 1210,
+        "known": 1210,
+        "correct": 1179,
+        "coverage": 0.7893020221787345,
+        "precision": 0.9743801652892562
+      },
+      "make/SUZUKI": {
+        "total": 1521,
+        "answers": 705,
+        "known": 705,
+        "correct": 691,
+        "coverage": 0.4635108481262327,
+        "precision": 0.9801418439716312
+      },
+      "make/TESLA": {
+        "total": 2250,
+        "answers": 945,
+        "known": 944,
+        "correct": 921,
+        "coverage": 0.42,
+        "precision": 0.975635593220339
+      },
+      "make/TOYOTA": {
+        "total": 9843,
+        "answers": 5836,
+        "known": 5835,
+        "correct": 5698,
+        "coverage": 0.5929086660570965,
+        "precision": 0.9765209940017138
+      },
+      "make/VOLKSWAGEN": {
+        "total": 23048,
+        "answers": 14366,
+        "known": 14364,
+        "correct": 14003,
+        "coverage": 0.6233078792086081,
+        "precision": 0.9748677248677249
+      },
+      "make/VOLVO": {
+        "total": 2666,
+        "answers": 2497,
+        "known": 2497,
+        "correct": 2469,
+        "coverage": 0.9366091522880721,
+        "precision": 0.9887865438526231
+      },
+      "make/\u0412\u0410\u0417": {
+        "total": 10281,
+        "answers": 4592,
+        "known": 4592,
+        "correct": 4385,
+        "coverage": 0.44664915864215543,
+        "precision": 0.9549216027874564
+      },
+      "make/\u0413\u0410\u0417": {
+        "total": 1068,
+        "answers": 226,
+        "known": 226,
+        "correct": 219,
+        "coverage": 0.21161048689138576,
+        "precision": 0.9690265486725663
+      },
+      "make/\u0417\u0410\u0417": {
+        "total": 2713,
+        "answers": 872,
+        "known": 872,
+        "correct": 850,
+        "coverage": 0.3214154072981939,
+        "precision": 0.9747706422018348
+      },
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 30891,
+        "known": 30887,
+        "correct": 30079,
+        "coverage": 0.7558355762172743,
+        "precision": 0.9738401269142357
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 89154,
+        "known": 89136,
+        "correct": 86502,
+        "coverage": 0.6786325957388505,
+        "precision": 0.9704496499730748
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 9766,
+        "known": 9765,
+        "correct": 9390,
+        "coverage": 0.4062396006655574,
+        "precision": 0.9615975422427036
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "personalized": {
+    "overall": {
+      "answers": 120277,
+      "correct": 116552,
+      "evaluable": 120258,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6073461019910421,
+      "precision": 0.9691829233813967,
+      "recall": 0.5886791690447449
+    },
+    "groups": {
+      "make/AUDI": {
+        "total": 10647,
+        "answers": 8370,
+        "known": 8368,
+        "correct": 8167,
+        "coverage": 0.7861369399830939,
+        "precision": 0.9759799235181644
+      },
+      "make/BMW": {
+        "total": 8941,
+        "answers": 1,
+        "known": 1,
+        "correct": 1,
+        "coverage": 0.00011184431271669836,
+        "precision": 1.0
+      },
+      "make/BYD": {
+        "total": 1235,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "make/CHERY": {
+        "total": 1142,
+        "answers": 476,
+        "known": 476,
+        "correct": 450,
+        "coverage": 0.4168126094570928,
+        "precision": 0.9453781512605042
+      },
+      "make/CHEVROLET": {
+        "total": 3942,
+        "answers": 3082,
+        "known": 3081,
+        "correct": 3066,
+        "coverage": 0.7818366311516997,
+        "precision": 0.9951314508276533
+      },
+      "make/CITROEN": {
+        "total": 2697,
+        "answers": 2129,
+        "known": 2129,
+        "correct": 2090,
+        "coverage": 0.7893956247682611,
+        "precision": 0.9816815406294035
+      },
+      "make/DACIA": {
+        "total": 1514,
+        "answers": 1505,
+        "known": 1505,
+        "correct": 1434,
+        "coverage": 0.9940554821664465,
+        "precision": 0.9528239202657808
+      },
+      "make/DAEWOO": {
+        "total": 3177,
+        "answers": 2290,
+        "known": 2289,
+        "correct": 2180,
+        "coverage": 0.7208057916273214,
+        "precision": 0.9523809523809523
+      },
+      "make/FIAT": {
+        "total": 2178,
+        "answers": 1463,
+        "known": 1462,
+        "correct": 1404,
+        "coverage": 0.6717171717171717,
+        "precision": 0.960328317373461
+      },
+      "make/FORD": {
+        "total": 9637,
+        "answers": 5725,
+        "known": 5725,
+        "correct": 5608,
+        "coverage": 0.5940645429075438,
+        "precision": 0.9795633187772925
+      },
+      "make/HONDA": {
+        "total": 2581,
+        "answers": 1666,
+        "known": 1666,
+        "correct": 1640,
+        "coverage": 0.6454862456412244,
+        "precision": 0.9843937575030012
+      },
+      "make/HYUNDAI": {
+        "total": 9260,
+        "answers": 8824,
+        "known": 8824,
+        "correct": 8601,
+        "coverage": 0.9529157667386609,
+        "precision": 0.974728014505893
+      },
+      "make/JEEP": {
+        "total": 2956,
+        "answers": 2460,
+        "known": 2459,
+        "correct": 2235,
+        "coverage": 0.8322056833558863,
+        "precision": 0.9089060593737291
+      },
+      "make/KIA": {
+        "total": 6569,
+        "answers": 5366,
+        "known": 5366,
+        "correct": 5217,
+        "coverage": 0.8168671030598265,
+        "precision": 0.9722325754752144
+      },
+      "make/LAND ROVER": {
+        "total": 1688,
+        "answers": 1145,
+        "known": 1140,
+        "correct": 1012,
+        "coverage": 0.6783175355450237,
+        "precision": 0.887719298245614
+      },
+      "make/LEXUS": {
+        "total": 1723,
+        "answers": 1303,
+        "known": 1303,
+        "correct": 1296,
+        "coverage": 0.7562391178177598,
+        "precision": 0.9946277820414429
+      },
+      "make/MAZDA": {
+        "total": 5385,
+        "answers": 5076,
+        "known": 5076,
+        "correct": 4706,
+        "coverage": 0.9426183844011142,
+        "precision": 0.9271079590228526
+      },
+      "make/MERCEDES-BENZ": {
+        "total": 8155,
+        "answers": 6,
+        "known": 6,
+        "correct": 5,
+        "coverage": 0.0007357449417535254,
+        "precision": 0.8333333333333334
+      },
+      "make/MITSUBISHI": {
+        "total": 4519,
+        "answers": 3784,
+        "known": 3783,
+        "correct": 3748,
+        "coverage": 0.8373533967691967,
+        "precision": 0.9907480835315887
+      },
+      "make/NISSAN": {
+        "total": 10421,
+        "answers": 7205,
+        "known": 7204,
+        "correct": 7076,
+        "coverage": 0.6913923807695999,
+        "precision": 0.9822320932815103
+      },
+      "make/OPEL": {
+        "total": 6858,
+        "answers": 4984,
+        "known": 4984,
+        "correct": 4866,
+        "coverage": 0.7267424905220181,
+        "precision": 0.9763242375601926
+      },
+      "make/PEUGEOT": {
+        "total": 3659,
+        "answers": 3362,
+        "known": 3362,
+        "correct": 3222,
+        "coverage": 0.918830281497677,
+        "precision": 0.9583581201665675
+      },
+      "make/RENAULT": {
+        "total": 14082,
+        "answers": 12555,
+        "known": 12554,
+        "correct": 12360,
+        "coverage": 0.8915636983383042,
+        "precision": 0.9845467580054166
+      },
+      "make/SKODA": {
+        "total": 10206,
+        "answers": 6986,
+        "known": 6986,
+        "correct": 6837,
+        "coverage": 0.6844993141289437,
+        "precision": 0.9786716289722301
+      },
+      "make/SUBARU": {
+        "total": 1533,
+        "answers": 1210,
+        "known": 1210,
+        "correct": 1179,
+        "coverage": 0.7893020221787345,
+        "precision": 0.9743801652892562
+      },
+      "make/SUZUKI": {
+        "total": 1521,
+        "answers": 705,
+        "known": 705,
+        "correct": 691,
+        "coverage": 0.4635108481262327,
+        "precision": 0.9801418439716312
+      },
+      "make/TESLA": {
+        "total": 2250,
+        "answers": 170,
+        "known": 169,
+        "correct": 169,
+        "coverage": 0.07555555555555556,
+        "precision": 1.0
+      },
+      "make/TOYOTA": {
+        "total": 9843,
+        "answers": 6246,
+        "known": 6245,
+        "correct": 6004,
+        "coverage": 0.6345626333434928,
+        "precision": 0.9614091273018415
+      },
+      "make/VOLKSWAGEN": {
+        "total": 23048,
+        "answers": 15899,
+        "known": 15897,
+        "correct": 15430,
+        "coverage": 0.6898212426240888,
+        "precision": 0.9706233880606404
+      },
+      "make/VOLVO": {
+        "total": 2666,
+        "answers": 2641,
+        "known": 2641,
+        "correct": 2565,
+        "coverage": 0.9906226556639159,
+        "precision": 0.9712230215827338
+      },
+      "make/\u0412\u0410\u0417": {
+        "total": 10281,
+        "answers": 10,
+        "known": 10,
+        "correct": 0,
+        "coverage": 0.0009726680284019065,
+        "precision": 0.0
+      },
+      "make/\u0413\u0410\u0417": {
+        "total": 1068,
+        "answers": 226,
+        "known": 226,
+        "correct": 219,
+        "coverage": 0.21161048689138576,
+        "precision": 0.9690265486725663
+      },
+      "make/\u0417\u0410\u0417": {
+        "total": 2713,
+        "answers": 2,
+        "known": 2,
+        "correct": 0,
+        "coverage": 0.0007371913011426465,
+        "precision": 0.0
+      },
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 30926,
+        "known": 30922,
+        "correct": 29837,
+        "coverage": 0.7566919500856374,
+        "precision": 0.9649117133432508
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 79261,
+        "known": 79247,
+        "correct": 77057,
+        "coverage": 0.603327928874274,
+        "precision": 0.972364884475122
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 9865,
+        "known": 9864,
+        "correct": 9434,
+        "coverage": 0.4103577371048253,
+        "precision": 0.9564071370640713
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  }
+}

@@ -54,7 +54,7 @@ def public(date):
     return date[:4].isdigit() and date[:10] <= "2026-12-15"
 
 
-def build():
+def build(report="R14-import.json"):
     start = time.monotonic()
     path = Path("data/raw/v.zip")
     with path.open("rb") as f:
@@ -219,7 +219,7 @@ def build():
         seconds=time.monotonic() - start,
         peak_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
     )
-    Path("research/reports/R14-import.json").write_text(
+    (Path("research/reports") / report).write_text(
         json.dumps(dict(counts=counters, elements=elements), indent=2) + "\n"
     )
     print(counters, elements)

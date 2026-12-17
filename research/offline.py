@@ -71,6 +71,7 @@ class Decoder:
             facts = self.us_passenger.decode(v, year, market)
             mapping = {"Make":"make", "Model":"model", "BodyClass":"body",
                        "DriveType":"drive","FuelTypePrimary":"fuel","Trim":"trim",
+                       "Trim2":"trim2","Series":"series","Series2":"series2","Doors":"doors",
                        "EngineCylinders":"cylinders","DisplacementCC":"displacement_cc",
                        "TransmissionStyle":"transmission","TransmissionSpeeds":"speeds",
                        "EngineModel":"engine_model","EngineHP":"engine_hp"}

@@ -7,6 +7,10 @@ import sqlite3
 
 FILE = Path("data/processed/us.db")
 FIELDS = {
+    14: "Doors",
+    34: "Series",
+    109: "Trim2",
+    110: "Series2",
     5: "BodyClass",
     9: "EngineCylinders",
     11: "DisplacementCC",

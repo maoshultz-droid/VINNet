@@ -27,7 +27,7 @@ class Decoder:
             "0.978"
         ]["cutoff"]
 
-    def decode(self, vin):
+    def features(self, vin):
         p = prefix_of(vin)
         key = p[:8], p[9]
         s = self.stack
@@ -37,6 +37,10 @@ class Decoder:
         outputs.append(single(s.table, s.cat, generate, key))
         outputs.append(tr.predict(s.net, s.labels, [key]))
         _, pairs, x, _, _ = matrix({key: Counter()}, outputs, s.old.lookup)
+        return key, pairs, x
+
+    def decode(self, vin):
+        _, pairs, x = self.features(vin)
         answer = (None, None)
         if pairs:
             scores = self.model.predict_proba(x, thread_count=1)[:, 1]
