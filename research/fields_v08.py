@@ -7,7 +7,8 @@ from .training_v07 import split, ROOT, CACHE
 from .hybrid_v08 import OUT, TARGET, base
 
 
-def project(db):
+def project(db, output=OUT, include_fit=False):
+    periods = "0,1,2" if include_fit else "0,2"
     manifest = json.loads((ROOT / "split.json").read_text())
     paths = [CACHE / (k + ".parquet") for k in manifest["inputs"]]
     if (
@@ -29,18 +30,19 @@ def project(db):
           CASE WHEN min(f)=max(f) THEN min(f) END fuel,
           CASE WHEN min(d)=max(d) THEN min(d) END cc
           FROM cohort JOIN obs USING(token,period)
-          WHERE NOT mixed AND (period=4 OR (period IN (0,2) AND make IS NOT NULL AND model IS NOT NULL))
+          WHERE NOT mixed AND (period=4 OR (period IN ({periods}) AND make IS NOT NULL AND model IS NOT NULL))
           GROUP BY ALL)
         SELECT period,family,p10,body,fuel,cc,count(*) n FROM vehicles GROUP BY ALL ORDER BY ALL)
-        TO '{OUT}/fields.parquet' (FORMAT parquet)""")
+        TO '{output}/fields.parquet' (FORMAT parquet)""")
     sizes = dict(
         db.execute(
-            f"SELECT period,sum(n) FROM '{OUT}/fields.parquet' GROUP BY period"
+            f"SELECT period,sum(n) FROM '{output}/fields.parquet' GROUP BY period"
         ).fetchall()
     )
     if sizes != {
         i: manifest["splits"][k]["vehicles"]
-        for i, k in [(0, "train"), (2, "calibration"), (4, "test")]
+        for i, k in [(0, "train"), (1, "fit"), (2, "calibration"), (4, "test")]
+        if include_fit or i != 1
     }:
         raise ValueError("Cohort mismatch")
 
