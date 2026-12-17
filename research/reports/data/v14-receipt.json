@@ -1,0 +1,194 @@
+{
+  "storage": {
+    "repo": "Mao2/VINNet-Datasets",
+    "revision": "00937109ea8a25cb54d6df73a234bb1e20d84818",
+    "prefix": "quarantine/v14/d7407ee62e6b292c19bc/",
+    "verified": true
+  },
+  "manifest": {
+    "version": "1.4",
+    "split": "review_only",
+    "training": false,
+    "redistribution": false,
+    "sources": {
+      "dmv": {
+        "url": "https://data.ny.gov/resource/w4pv-hbkt.csv?$select=vin,make,model_year,body_type,fuel_type&$limit=500000",
+        "sha256": "c658e4257be8bb5867ee37c15eacc21e8fbcdb2d522ccc03ad5bc09d6cee5d0b",
+        "accepted": 467445,
+        "rejected": 32555,
+        "fields": [
+          "vin",
+          "make",
+          "model_year",
+          "body_type",
+          "fuel_type"
+        ]
+      },
+      "inspection": {
+        "url": "https://data.ny.gov/resource/vezn-fmmk.csv?$select=vin,make_code,model_name,model_year,fuel_type,vehicle_transmission_type,hybrid&$limit=500000",
+        "sha256": "c7d2f4065d34829de088fe8dff6be16f023deda31d17c4f4e5c98524ecbc5517",
+        "accepted": 486488,
+        "rejected": 13512,
+        "fields": [
+          "vin",
+          "make_code",
+          "model_name",
+          "model_year",
+          "fuel_type",
+          "vehicle_transmission_type",
+          "hybrid"
+        ]
+      },
+      "usa": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/doaaalsenani/usa-cers-dataset",
+        "sha256": "ba36625103e0509c9a304c71ec1da77dc2709d3db19589e1247b25949570a899",
+        "accepted": 2498,
+        "rejected": 1,
+        "fields": [
+          "vin",
+          "brand",
+          "model",
+          "year"
+        ]
+      },
+      "copart": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/rebrowser/copart-dataset",
+        "sha256": "7e8c66f7ab3edef89a84b60d7cad9f4324e6845eb2edb5c8a0e471f012b200a2",
+        "accepted": 26064,
+        "rejected": 0,
+        "fields": [
+          "make",
+          "modelGroup",
+          "year",
+          "trim",
+          "engine",
+          "transmission",
+          "fuelType",
+          "bodyStyle",
+          "modelDetail"
+        ]
+      },
+      "iaai": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/rebrowser/iaai-dataset",
+        "sha256": "b05d82e87a2f54ed3c3f8a489c3601b23fe30e8fd9e08aa7d501f27dbdfeb6e6",
+        "accepted": 23169,
+        "rejected": 0,
+        "fields": [
+          "make",
+          "model",
+          "year",
+          "series",
+          "engine",
+          "transmission",
+          "fuelType",
+          "bodyStyle"
+        ]
+      },
+      "es": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/anrodon/spain-car-registrations-microdata-2015-to-2024",
+        "sha256": "d901465631ac2f0c0656b6a94369c38f11d081aeb2a30cb8d2ccd3e2be0c34e2",
+        "accepted": 1425704,
+        "rejected": 38097,
+        "fields": [
+          "BASTIDOR_ITV",
+          "MARCA_ITV",
+          "MODELO_ITV",
+          "COD_TIPO",
+          "COD_PROPULSION_ITV",
+          "CILINDRADA_ITV",
+          "POTENCIA_ITV",
+          "TARA",
+          "PESO_MAX",
+          "NUM_PLAZAS"
+        ]
+      }
+    },
+    "files": {
+      "dmv": {
+        "sha256": "83dfffe03e437daa6402e0554e42f43985ab6691f3a8f9b2a792950803b0a4ca",
+        "columns": [
+          "vin10",
+          "make",
+          "year",
+          "body",
+          "fuel",
+          "occurrences"
+        ],
+        "rows": 95161
+      },
+      "inspection": {
+        "sha256": "a86f05a44fd8928d5d68b82d059e791e3aa74f8e25de4a4c9b2972258a138456",
+        "columns": [
+          "vin10",
+          "make",
+          "model",
+          "year",
+          "fuel",
+          "transmission",
+          "hybrid",
+          "occurrences"
+        ],
+        "rows": 189238
+      },
+      "usa": {
+        "sha256": "59cdd0bcb57c7584bd5b3781176ee983ca45510352fe922aed2c64bba704a887",
+        "columns": [
+          "vin10",
+          "make",
+          "model",
+          "year",
+          "occurrences"
+        ],
+        "rows": 2019
+      },
+      "copart": {
+        "sha256": "d1bfc99eda2f0ba49a5e798659aa0b76e579813739b5cb3eccc316cd97371ba9",
+        "columns": [
+          "make",
+          "model",
+          "year",
+          "grade",
+          "engine",
+          "transmission",
+          "fuel",
+          "body",
+          "detail",
+          "occurrences"
+        ],
+        "rows": 13035
+      },
+      "iaai": {
+        "sha256": "02e2889034813ce7f3792ecab9a7fdebdeef908f3dcf99ee502401d7c5de343d",
+        "columns": [
+          "make",
+          "model",
+          "year",
+          "grade",
+          "engine",
+          "transmission",
+          "fuel",
+          "body",
+          "occurrences"
+        ],
+        "rows": 11595
+      },
+      "es": {
+        "sha256": "29f9ccca576fbc908dd086d5dc5f8e656965c4921057f0eeab83831d50ac7d72",
+        "columns": [
+          "vin10",
+          "make",
+          "model",
+          "type",
+          "propulsion",
+          "cc",
+          "power",
+          "tare",
+          "max_weight",
+          "seats",
+          "occurrences"
+        ],
+        "rows": 179962
+      }
+    }
+  }
+}

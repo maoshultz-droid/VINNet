@@ -1,0 +1,23 @@
+{
+  "cutoff": 0.9420009080033154,
+  "calibration": {
+    "answers": 242005,
+    "correct": 236202,
+    "evaluable": 242005,
+    "total": 393210,
+    "known": 393210,
+    "coverage": 0.6154599323516696,
+    "precision": 0.9760211565876739,
+    "recall": 0.600701915007248
+  },
+  "test": {
+    "answers": 123725,
+    "correct": 120526,
+    "evaluable": 123708,
+    "total": 198037,
+    "known": 197989,
+    "coverage": 0.624756989855431,
+    "precision": 0.9742781388430821,
+    "recall": 0.6087509912166837
+  }
+}

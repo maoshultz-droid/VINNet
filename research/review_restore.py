@@ -16,7 +16,7 @@ def restore():
     if HfApi(token=token).dataset_info(repo).private is not True:
         raise ValueError("Private source required")
     BASE.mkdir(parents=True, exist_ok=True)
-    for name in ["v04-receipt.json", "v04-sales.json","v05-receipt.json","v06-receipt.json","v13-receipt.json"]:
+    for name in ["v04-receipt.json", "v04-sales.json","v05-receipt.json","v06-receipt.json","v13-receipt.json","v14-receipt.json"]:
         receipt = json.loads((Path("research/reports/data") / name).read_text())
         src = receipt["storage"]
         version = name[:3]
@@ -29,6 +29,9 @@ def restore():
         for key, item in receipt["manifest"]["files"].items():
             if key not in REVIEW_KEYS[version]:
                 raise ValueError("Unexpected file")
+            if version == "v14":
+                meta = dict(source=receipt["manifest"]["sources"][key], file=item)
+                (base / (key + ".json")).write_text(json.dumps(meta, indent=2))
             target = base / (key+".parquet")
             if target.exists():
                 if sha(target) != item["sha256"]:
