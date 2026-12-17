@@ -1,0 +1,156 @@
+{
+  "merge": {
+    "inputs": {
+      "ru": "5eaeadf4d899328cd94d0b3c31abbe74bdb4fcc2d3b7db15279cd6a64c2aae2a",
+      "wa": "aa946dc05e882393d626792bfbc36ad125ec740478129b67474f7efd5eabde01",
+      "nl": "9b473848d1228a185574c4009f5682edd33d4cec891f8d2faefe029a0711813c",
+      "kz": "839777cc4485d25bdb29a96013cc1b75241fe386ce504f3e0743ab52f629b7c1",
+      "sales": "f07debc45669db5bd832560fdb628ee7aba8d7737d6916c4853d29a7b58c399e",
+      "kr": "0837edf4ae1697f826d3994961348ff2a367da95e913d86fa05bd9adb7e626ba",
+      "cn": "6d0b14e4f25d5b40f3dcddccbe01b92e3a5eff999726d8b163593ad6edcc85be",
+      "ca": "e5e83bcc1b594b35664d9585de1ea6246fd10c437b00c8239ccf6b5a441c5284",
+      "jp": "bba9e9b05416e48dc6008c531d40637cafcb80206fc08ad065c42c3cf2b1117b",
+      "listings": "b583f767c1b08fc1a6fe05c0b9cdae87280d0bbcaeca699f9d080a696715d4bc",
+      "auction": "8f59155d78446a81aa3b024ae05d447e1615dd4db1cde2f16bd16f66767fcb1c",
+      "spain": "0f044116a9d0971ee185609e84e4f137ce59457b24d4bb6f4bcc9c3fef0059cb",
+      "ny": "bc94533b06dc029e29b4c64da9b44786e79aed656e5f1d0f932a53f7c420e616",
+      "au": "6361a7adc96d443ff6baf1058f2c7eaa4b02241f36926f54fcb013887ec98ba8",
+      "ae": "01e46fe92c579f2ec82ee19f787cc960767a8823aa31de5b20dcb6c7306d066c",
+      "ar": "5130c1d85d76dcf04f6db92b971ebdfd64f2f071476c27c816ff2c55c0e874d7",
+      "catalog_uk": "23956beb4f27304eb914b98bbde52ef25905c8494b34b793af4ad81457bfda3b",
+      "catalog_nl": "92a60c51c623447d97dfc1fd2ce9263846cd5179ba15a8131198ce21c36a16e1",
+      "catalog_ua": "0265751a4f17e717905905b22866e71c443c789fc493a10f6d87e811d3a8f848"
+    },
+    "excluded": {
+      "ru": "unreliable model mapping",
+      "kz": "aggregate marginals only"
+    },
+    "raw_pairs": 120493,
+    "canonical_pairs": 118251,
+    "prefixes": 405483,
+    "multi_pair_prefixes": 153378,
+    "groups": 806964,
+    "sha256": "c09017f331d795a0c2f2cc49a2a128c4d4be3ad3babd703a5ca42423539e5a4f"
+  },
+  "split": {
+    "source": "ua_mvs",
+    "inputs": {
+      "ec862840d31581d29b7c811eeb14fbf33b0859b0939ad23f396c10ec6a09a609": "6554609fbe61938b5f0e31bfbf47b1d73aaef10e031db350c5556fda0a615e74",
+      "0ffb0276f33fa9981059a9c2e4e49b380e7c2f3ee88923a88661cd0272ff1df0": "5469c671581a734dc4ea976cbc4a628601c4adfea44754944ae266349be76bff",
+      "2e13cd2c0a3b42288a7735d32e464c3a13ac7140f144df81882e05d38ed4a0ce": "9e3ca5fa9bfa5029a1e22aa63386864853d98dfaa9e0fd15f76780dc7e10e7bd",
+      "2caffbd9c8f383a258f76902551261bac34114ddc2172c521bfc5611f8e82cc5": "58c7a9f614d682f4d2670f3b6199d00a4bd1b4c564c05b93fbf7fb25b5628262",
+      "00c9a73e37f04366998a68b86b109a4e9f1fedafe06f133cbc52374fc50e9459": "c43321678a0dc74ba2e323b5aa80b538bc8b4db1d2af722397cb42ad9536a8bc",
+      "8f45007b47440d614f90bd1a117bd24263e0ae4307ed0a5de0c26dee1ef2bd0f": "60decaabff369ab320e86844dd5cf583cd25a98206d1c6d8e77d31171c5a83aa"
+    },
+    "features": [
+      "family",
+      "p10"
+    ],
+    "overlap": 0,
+    "splits": {
+      "train": {
+        "vehicles": 4200463,
+        "families": 42100,
+        "groups": 119931,
+        "sha256": "0b69ada0078690497648430b373ff39280c0e4bf9f11e7b5642ea78c9e5121e8"
+      },
+      "fit": {
+        "vehicles": 332205,
+        "families": 19512,
+        "groups": 44387,
+        "sha256": "e5dd5254b9d057843d04903cdb752ccca30cec0b591d919baa5e43aec8d65c08"
+      },
+      "calibration": {
+        "vehicles": 393210,
+        "families": 20310,
+        "groups": 47779,
+        "sha256": "1746b188df184c607df38d5610c0ead9510be5799e3e2fbd76d7bd9cac8b1443"
+      },
+      "test": {
+        "vehicles": 198037,
+        "families": 16328,
+        "groups": 36056,
+        "sha256": "c0d62ba00b54a8a31721c450f9072173a77e95849fd816e9cdd94feb1e80a178"
+      }
+    }
+  },
+  "policy": {
+    "with10": {
+      "sha256": "1d03f98143be38dbdf8174b56de440e45c6979d0f9027b4918d601d269bbf9b6",
+      "bytes": 211352,
+      "cutoff": 0.8884732670455474,
+      "strict_cutoff": 0.9214283581599595,
+      "calibration": {
+        "answers": 268523,
+        "correct": 260473,
+        "evaluable": 268523,
+        "total": 393210,
+        "known": 393210,
+        "coverage": 0.6828997227944356,
+        "precision": 0.9700211899911739,
+        "recall": 0.6624272017497012
+      },
+      "test": {
+        "answers": 138597,
+        "correct": 133721,
+        "evaluable": 138572,
+        "total": 198037,
+        "known": 197989,
+        "coverage": 0.6998540676742225,
+        "precision": 0.964992927864215,
+        "recall": 0.6753961078645784
+      },
+      "novel": {
+        "answers": 1152,
+        "correct": 1107,
+        "evaluable": 1152,
+        "total": 7898,
+        "known": 7894,
+        "coverage": 0.14585971131932135,
+        "precision": 0.9609375,
+        "recall": 0.14023308842158602
+      },
+      "seconds": 4.35,
+      "peak_KiB": 500836
+    },
+    "eight": {
+      "sha256": "8ba4eb90257d5b22acd62b5a2929e37b654a12cb9b6888685da69cebcc32398c",
+      "bytes": 211840,
+      "cutoff": 0.9040074028161356,
+      "strict_cutoff": 0.9329238942515858,
+      "calibration": {
+        "answers": 255978,
+        "correct": 248314,
+        "evaluable": 255978,
+        "total": 393210,
+        "known": 393210,
+        "coverage": 0.6509956511787595,
+        "precision": 0.9700599270249787,
+        "recall": 0.6315047938760459
+      },
+      "test": {
+        "answers": 132418,
+        "correct": 127937,
+        "evaluable": 132395,
+        "total": 198037,
+        "known": 197989,
+        "coverage": 0.6686528275019314,
+        "precision": 0.9663280335360097,
+        "recall": 0.6461823636666684
+      },
+      "novel": {
+        "answers": 1091,
+        "correct": 1051,
+        "evaluable": 1091,
+        "total": 7898,
+        "known": 7894,
+        "coverage": 0.1381362370220309,
+        "precision": 0.9633363886342805,
+        "recall": 0.13313909298201165
+      },
+      "seconds": 3.07,
+      "peak_KiB": 500836
+    },
+    "selected": "with10"
+  }
+}

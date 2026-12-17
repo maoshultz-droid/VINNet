@@ -1,5 +1,7 @@
 # VINNet Research v0.2 — 2026-12-15 UTC
 
+Latest experiment [v0.7 merge and UA training](data/V07.md).
+
 [Roadmap](../ROADMAP_v0.2.md) · [R10](R10.md) · [#10](https://github.com/maoshultz-droid/VINNet/issues/10)
 
 R10 scaling complete, LCV class verification partial. 4,200,463 training
