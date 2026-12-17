@@ -105,6 +105,7 @@ def build():
 
 
 REVIEW_KEYS = {
+    "v15": {"candidates","conflicts"},
     "v14": {"copart","iaai","dmv","inspection","usa","es"},
     "v13": {"us","de","nl","jp"},
     "v04": {"ru","wa","nl","kz","sales"},
@@ -120,7 +121,7 @@ def review_dir(version):
 
 
 def upload(m):
-    version = {"1.4":"v14", "1.3":"v13", "0.4": "v04", "0.5": "v05", "0.6": "v06"}[m["version"]]
+    version = {"1.5":"v15", "1.4":"v14", "1.3":"v13", "0.4": "v04", "0.5": "v05", "0.6": "v06"}[m["version"]]
     base = review_dir(version)
     if m.get("split") != "review_only" or m.get("training") is not False or m.get("redistribution") is not False:
         raise ValueError("Review-only snapshots required")
