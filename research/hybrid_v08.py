@@ -40,12 +40,12 @@ def generator(tables):
 
 
 class Neural:
-    def fit(self, x, h, w):
+    def fit(self, x, h, w, epochs=40):
         self.scale = StandardScaler()
         z = self.scale.fit_transform(np.log1p(x))
         weights = np.r_[h, w - h]
         keep = weights > 0
-        self.net = MLPClassifier((32, 16), random_state=17, max_iter=40, batch_size=512)
+        self.net = MLPClassifier((32, 16), random_state=17, max_iter=epochs, batch_size=512)
         self.net.fit(
             np.vstack([z, z])[keep],
             np.repeat([1, 0], len(h))[keep],

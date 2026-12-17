@@ -10,13 +10,17 @@ from .fields_v08 import field_model
 
 
 class Decoder:
-    def __init__(self):
+    def load_pairs(self):
         policy = json.loads((OUT / "policy.json").read_text())
         selected = policy["selected"]
         self.threshold = policy["models"][selected]["policy"]
         self.model = joblib.load(OUT / (selected + ".pkl"))
         self.generate = generator(joblib.load(OUT / "masks.pkl"))
         self.lookup = base.index(base.read("train"))
+        self.reference = self.lookup
+
+    def __init__(self):
+        self.load_pairs()
         self.fields = {}
         technical = json.loads((OUT / "technical.json").read_text())
         with duckdb.connect() as db:
@@ -38,7 +42,7 @@ class Decoder:
                 np.asarray(x, dtype=np.float32), thread_count=1
             )[:, 1]
             i = int(scores.argmax())
-            if float(scores[i]) >= self.threshold[str(f not in self.lookup)]:
+            if float(scores[i]) >= self.threshold[str(f not in self.reference)]:
                 result["make"], result["model"] = labels[i]
         for name, (table, threshold) in self.fields.items():
             match = table.get(f + c, table.get(f))
