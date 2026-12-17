@@ -1,0 +1,130 @@
+{
+  "make": {
+    "common": {
+      "correct": 104058,
+      "n": 104536
+    },
+    "all": {
+      "correct": 388061,
+      "n": 391265
+    },
+    "rare": {
+      "correct": 39536,
+      "n": 40238
+    },
+    "new": {
+      "correct": 13294,
+      "n": 13776
+    },
+    "frequent": {
+      "correct": 231173,
+      "n": 232715
+    }
+  },
+  "model": {
+    "common": {
+      "correct": 67200,
+      "n": 69226
+    },
+    "all": {
+      "correct": 251132,
+      "n": 257500
+    },
+    "rare": {
+      "correct": 23788,
+      "n": 24521
+    },
+    "new": {
+      "correct": 6208,
+      "n": 6312
+    },
+    "frequent": {
+      "correct": 153936,
+      "n": 157441
+    }
+  },
+  "body": {
+    "rare": {
+      "correct": 25149,
+      "n": 25871
+    },
+    "all": {
+      "correct": 304519,
+      "n": 312327
+    },
+    "common": {
+      "correct": 87655,
+      "n": 90163
+    },
+    "new": {
+      "correct": 7740,
+      "n": 8087
+    },
+    "frequent": {
+      "correct": 183975,
+      "n": 188206
+    }
+  },
+  "fuel": {
+    "new": {
+      "correct": 8570,
+      "n": 8778
+    },
+    "all": {
+      "correct": 244959,
+      "n": 249956
+    },
+    "rare": {
+      "correct": 34519,
+      "n": 35307
+    },
+    "common": {
+      "correct": 78721,
+      "n": 80151
+    },
+    "frequent": {
+      "correct": 123149,
+      "n": 125720
+    }
+  },
+  "cc": {
+    "rare": {
+      "correct": 19418,
+      "n": 19807
+    },
+    "all": {
+      "correct": 171418,
+      "n": 174916
+    },
+    "common": {
+      "correct": 54326,
+      "n": 55346
+    },
+    "new": {
+      "correct": 4362,
+      "n": 4476
+    },
+    "frequent": {
+      "correct": 93312,
+      "n": 95287
+    }
+  },
+  "manufacture_year": {
+    "common": {
+      "correct": 5721,
+      "n": 5999
+    },
+    "all": {
+      "correct": 21924,
+      "n": 22370
+    },
+    "frequent": {
+      "correct": 15718,
+      "n": 15877
+    },
+    "rare": {
+      "correct": 485,
+      "n": 494
+    }
+  }
+}

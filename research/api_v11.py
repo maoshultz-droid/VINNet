@@ -37,10 +37,10 @@ CATALOG = {
 }
 
 
-def generation(make, model, year):
+def generation(make, model, year, catalog=CATALOG):
     if make != "VOLKSWAGEN" or type(year) != int:
         return None, None
-    entries = CATALOG.get(model, [])
+    entries = catalog.get(model, [])
     matches = [
         (name, VW + slug) for name, start, end, slug in entries if start <= year <= end
     ]
@@ -106,8 +106,8 @@ class Decoder:
         return dict(version="1.1", market="UA", **result)
 
 
-def main():
-    decoder = Decoder()
+def main(decoder_class=Decoder):
+    decoder = decoder_class()
     for line in sys.stdin:
         try:
             item = json.loads(line)

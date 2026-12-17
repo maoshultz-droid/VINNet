@@ -1,0 +1,32 @@
+{
+  "make": {
+    "correct": 195361,
+    "n": 197114,
+    "weighted_absolute_gap": 0.0019985282628326518
+  },
+  "model": {
+    "correct": 129300,
+    "n": 133187,
+    "weighted_absolute_gap": 0.0045529126716571935
+  },
+  "body": {
+    "correct": 150382,
+    "n": 154334,
+    "weighted_absolute_gap": 0.00299720988246267
+  },
+  "fuel": {
+    "correct": 113767,
+    "n": 116776,
+    "weighted_absolute_gap": 0.0056554601116667515
+  },
+  "cc": {
+    "correct": 102902,
+    "n": 104934,
+    "weighted_absolute_gap": 0.0018347290677949934
+  },
+  "manufacture_year": {
+    "correct": 7152,
+    "n": 7419,
+    "weighted_absolute_gap": 0.015556114031540712
+  }
+}

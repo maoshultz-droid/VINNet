@@ -23,16 +23,18 @@ def project(db, output=OUT, include_fit=False):
           WHEN yr=2025 THEN 2 WHEN reg_month=1 THEN 3 ELSE 4 END AS period,
           CASE WHEN body NOT IN ('','-','0','NULL','UNKNOWN','N/A','НЕ ВИЗНАЧЕНО') THEN body END b,
           CASE WHEN fuel NOT IN ('','-','0','NULL','UNKNOWN','N/A','НЕ ВИЗНАЧЕНО') THEN fuel END f,
-          CASE WHEN cc BETWEEN 1 AND 20000 THEN cc END d
+          CASE WHEN cc BETWEEN 1 AND 20000 THEN cc END d,
+          CASE WHEN manufacture_year BETWEEN 1886 AND yr THEN manufacture_year END y
           FROM events WHERE yr BETWEEN 2021 AND 2025 OR (yr=2026 AND reg_month BETWEEN 1 AND 5)),
         vehicles AS (SELECT token,period,family,p10,
           CASE WHEN min(b)=max(b) THEN min(b) END body,
           CASE WHEN min(f)=max(f) THEN min(f) END fuel,
-          CASE WHEN min(d)=max(d) THEN min(d) END cc
+          CASE WHEN min(d)=max(d) THEN min(d) END cc,
+          CASE WHEN min(y)=max(y) THEN min(y) END manufacture_year
           FROM cohort JOIN obs USING(token,period)
           WHERE NOT mixed AND (period=4 OR (period IN ({periods}) AND make IS NOT NULL AND model IS NOT NULL))
           GROUP BY ALL)
-        SELECT period,family,p10,body,fuel,cc,count(*) n FROM vehicles GROUP BY ALL ORDER BY ALL)
+        SELECT period,family,p10,body,fuel,cc,manufacture_year,count(*) n FROM vehicles GROUP BY ALL ORDER BY ALL)
         TO '{output}/fields.parquet' (FORMAT parquet)""")
     sizes = dict(
         db.execute(
