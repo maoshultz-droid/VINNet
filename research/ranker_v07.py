@@ -47,8 +47,9 @@ def index(rows, use_year=True):
     return {key:(c.total(),c.most_common(1)[0][0],c) for key,c in counts.items()}
 
 
-def candidates(lookup, family, code, use_year):
+def candidates(lookup, family, code, use_year, extra=()):
     groups = [lookup.get(key) for key in masks(family,code,use_year)]
+    groups[-1:-1] = extra
     labels = sorted({g[1] for g in groups[:-1] if g})
     for label in labels:
         features = []
@@ -61,13 +62,13 @@ def candidates(lookup, family, code, use_year):
         yield label, features
 
 
-def examples(lookup, rows, use_year):
+def examples(lookup, rows, use_year, generator=candidates):
     truth = defaultdict(Counter)
     for f,c,a,b,n in rows:
         truth[f,c][a,b] += n
     features, pairs, hits, weights = [], [], [], []
     for key, counts in truth.items():
-        for label, x in candidates(lookup,*key,use_year):
+        for label, x in generator(lookup,*key,use_year):
             features.append(x)
             pairs.append((key,label))
             hits.append(counts[label])

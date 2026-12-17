@@ -1,0 +1,72 @@
+{
+  "body": {
+    "cutoff": 0.7823529411764706,
+    "calibration": {
+      "answers": 312400,
+      "correct": 304519,
+      "evaluable": 312327,
+      "total": 393210,
+      "known": 392991,
+      "coverage": 0.7944864067546603,
+      "precision": 0.9750005603101877,
+      "recall": 0.7748752515960925
+    },
+    "test": {
+      "answers": 154362,
+      "correct": 150382,
+      "evaluable": 154334,
+      "total": 198037,
+      "known": 197943,
+      "coverage": 0.7794604038639245,
+      "precision": 0.9743931991654464,
+      "recall": 0.7597237588598738
+    }
+  },
+  "fuel": {
+    "cutoff": 0.7830882352941176,
+    "calibration": {
+      "answers": 240673,
+      "correct": 234412,
+      "evaluable": 240416,
+      "total": 393210,
+      "known": 391823,
+      "coverage": 0.612072429490603,
+      "precision": 0.9750266205244243,
+      "recall": 0.5982599285902053
+    },
+    "test": {
+      "answers": 112101,
+      "correct": 108351,
+      "evaluable": 111982,
+      "total": 198037,
+      "known": 197399,
+      "coverage": 0.5660608876119109,
+      "precision": 0.967575146005608,
+      "recall": 0.5488933581223816
+    }
+  },
+  "cc": {
+    "cutoff": 0.8870967741935484,
+    "calibration": {
+      "answers": 175595,
+      "correct": 170880,
+      "evaluable": 175261,
+      "total": 393210,
+      "known": 315487,
+      "coverage": 0.4465679916584014,
+      "precision": 0.9750029955323775,
+      "recall": 0.5416387996969764
+    },
+    "test": {
+      "answers": 103297,
+      "correct": 100754,
+      "evaluable": 103255,
+      "total": 198037,
+      "known": 188080,
+      "coverage": 0.5216045486449502,
+      "precision": 0.9757784126676674,
+      "recall": 0.5356975754997874
+    }
+  },
+  "blocked_prefixes": 4487
+}
