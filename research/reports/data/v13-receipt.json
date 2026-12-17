@@ -1,0 +1,142 @@
+{
+  "storage": {
+    "repo": "Mao2/VINNet-Datasets",
+    "revision": "76249f17d33a348ec9c4f038f010d91987a1c6a9",
+    "prefix": "quarantine/v13/b3577c2fbba200339722/",
+    "verified": true
+  },
+  "manifest": {
+    "version": "1.3",
+    "split": "review_only",
+    "training": false,
+    "redistribution": false,
+    "inputs": {
+      "epa0": [
+        "https://www.epa.gov/system/files/documents/2026-11/27-testcar-2026-11-24.xlsx",
+        "7269b6bae4ca58bddd2d805a46408d034e70523ca81257d5daa065bbdc69e454"
+      ],
+      "epa1": [
+        "https://www.epa.gov/system/files/documents/2026-11/26-testcar-2026-11-24.xlsx",
+        "0e2777c9aa98131076d46c6ea2943a0315c904f1b2f28dce2c88765a4baa5d89"
+      ],
+      "epa2": [
+        "https://www.epa.gov/system/files/documents/2026-01/25-testcar-2026-01-21.xlsx",
+        "f131cbb353d0737874e9d61215ba8055b47e4df845f34072bf77faaf780e9dbc"
+      ],
+      "epa3": [
+        "https://www.epa.gov/system/files/documents/2025-05/24-testcar-2025-05.xlsx",
+        "e3a5378fa5e6820861d705e36fd2f2046234be8d050026bcfde29f0b8e63a6f9"
+      ],
+      "epa4": [
+        "https://www.epa.gov/system/files/documents/2024-05/23-testcar-2024-05-17_0.xlsx",
+        "985fc3090c1e913168ab8147b9173735e25b7bc5b086ea4df60dd659de9c030e"
+      ],
+      "epa5": [
+        "https://www.epa.gov/system/files/documents/2023-06/22-testcar-2023-06-13.xlsx",
+        "857edfa5d344660f9f401afbe68d9007f0102bd3292a735d2ba3b0750ad62111"
+      ],
+      "epa6": [
+        "https://www.epa.gov/system/files/documents/2022-04/21-tstcar-2022-04-15.xlsx",
+        "f7441de1be356d946fdb8578cb7641f9c899c35940bd6a8b767d97e7b06664a5"
+      ],
+      "epa7": [
+        "https://www.epa.gov/sites/default/files/2021-03/20tstcar-2021-03-02.xlsx",
+        "58b0e9beae3d949c57089dba6be15de03153459e4e61839c61dc730eeb63c632"
+      ],
+      "606": [
+        "https://www.mlit.go.jp/jidosha/content/001741606.xls",
+        "05ddda19af9ce686c44d53d8605b7d1bb8148efccf4931729b9a334f13f4147c"
+      ],
+      "609": [
+        "https://www.mlit.go.jp/jidosha/content/001741609.xls",
+        "f816135e25455ebaa606a05aa2fb39c2b8b1585aa6e2c961ef19f92b3f935b79"
+      ],
+      "611": [
+        "https://www.mlit.go.jp/jidosha/content/001741611.xls",
+        "e2df83296b5b592f6d8697d3798d62a75c1f6c06ebe9be964a249f265080760b"
+      ],
+      "614": [
+        "https://www.mlit.go.jp/jidosha/content/001741614.xls",
+        "b05ea24b42e63b884c682ee716cf6892e85ed32199110fabbc0875dec8590cba"
+      ],
+      "616": [
+        "https://www.mlit.go.jp/jidosha/content/001741616.xls",
+        "7cecb25fda3bb02a6120a54677aaf264c96b42d5520ee3c45cbaad0bdd811633"
+      ],
+      "nl": [
+        "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=merk,handelsbenaming,cilinderinhoud,aantal_cilinders,inrichting&$where=voertuigsoort='Personenauto'&$limit=500000",
+        "38c8809f6b47831fdf7f8df4d29e2dc0403e4fcdd76d6c3030d126806c96ce4a"
+      ],
+      "kba": [
+        "https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ2/fz2_2026.xlsx?__blob=publicationFile&v=6",
+        "8dc0b15cfe8a6eed1fb2062b85e0d47141303032c6c8a3ad1e2fe0cfb3bd49a4"
+      ]
+    },
+    "files": {
+      "us": {
+        "rows": 8118,
+        "observations": 33525,
+        "columns": [
+          "model_year",
+          "make",
+          "model",
+          "litres",
+          "hp",
+          "cylinders",
+          "engine",
+          "transmission_code",
+          "transmission",
+          "gears",
+          "occurrences"
+        ],
+        "sha256": "295368d2be7f338dba1e5333fa7b0e4ff34cc576f426ca498645f586963e6b47"
+      },
+      "de": {
+        "rows": 16397,
+        "observations": 16397,
+        "columns": [
+          "make",
+          "model",
+          "type_code",
+          "kw",
+          "fuel",
+          "awd",
+          "body",
+          "stock",
+          "occurrences"
+        ],
+        "sha256": "20e23bb40c97148c4f7828a7b8cc684ce962f0988bdce49a7ddc65b8bca2fad6"
+      },
+      "nl": {
+        "rows": 21648,
+        "observations": 500000,
+        "columns": [
+          "make",
+          "model",
+          "cc",
+          "cylinders",
+          "body",
+          "occurrences"
+        ],
+        "sha256": "b6f0163fb43638f26e31bd4702ff8c26d45373a21bb0f8627cb90b901edab90b"
+      },
+      "jp": {
+        "rows": 1190,
+        "observations": 2491,
+        "columns": [
+          "source",
+          "sheet",
+          "make",
+          "model",
+          "type_code",
+          "engine",
+          "litres",
+          "transmission",
+          "occurrences"
+        ],
+        "sha256": "e9cfb4ce13925c4e48bcb72859c2093ea1b33e1ad514762463e1c7de5a40fd3d"
+      }
+    },
+    "skipped": []
+  }
+}

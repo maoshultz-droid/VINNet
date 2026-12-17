@@ -1,6 +1,6 @@
 # VINNet Research v0.2 — 2026-12-15 UTC
 
-Latest experiment [v1.2 Transformer and field reliability](data/V12.md).
+Latest experiment [v1.3 technical catalogs and regional year evidence](data/V13.md).
 
 [Roadmap](../ROADMAP_v0.2.md) · [R10](R10.md) · [#10](https://github.com/maoshultz-droid/VINNet/issues/10)
 

@@ -16,12 +16,14 @@ def restore():
     if HfApi(token=token).dataset_info(repo).private is not True:
         raise ValueError("Private source required")
     BASE.mkdir(parents=True, exist_ok=True)
-    for name in ["v04-receipt.json", "v04-sales.json","v05-receipt.json","v06-receipt.json"]:
+    for name in ["v04-receipt.json", "v04-sales.json","v05-receipt.json","v06-receipt.json","v13-receipt.json"]:
         receipt = json.loads((Path("research/reports/data") / name).read_text())
         src = receipt["storage"]
         version = name[:3]
         base = review_dir(version)
         base.mkdir(parents=True,exist_ok=True)
+        if version == "v13":
+            (base / "manifest.json").write_text(json.dumps(receipt["manifest"], indent=2))
         if src["repo"] != repo or not src["prefix"].startswith(f"quarantine/{version}/"):
             raise ValueError("Unexpected source")
         for key, item in receipt["manifest"]["files"].items():

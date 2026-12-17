@@ -46,11 +46,11 @@ class Decoder(Raw):
         )
         r["engine_profile_support"] = self.profiles.get((*key, r["fuel"], r["cc"]))
         r["confidence"] = {
-            field: estimate(self.cal[field], group) if r[field] is not None else None
+            field: estimate(self.cal[field], group) if r.get(field) is not None else None
             for field in FIELDS
         }
         r["confidence"].update(generation_hint=None, engine_code=None)
-        r["year_status"] = "experimental" if r["manufacture_year"] else "unknown"
+        r["year_status"] = "experimental" if r.get("manufacture_year") else "unknown"
         return r
 
 

@@ -61,8 +61,8 @@ def cell(value):
     return unicodedata.normalize("NFKC", str(value)).strip() or None
 
 
-def japan(key, skipped):
-    book = xlrd.open_workbook(ROOT/key, formatting_info=True)
+def japan(key, skipped, root=ROOT):
+    book = xlrd.open_workbook(root/key, formatting_info=True)
     for sheet in book.sheets():
         offset = 1 if sheet.name=="DS" and key=="jp337996" else 0
         layout = list(range(offset,offset+11))
