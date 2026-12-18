@@ -3,7 +3,7 @@
 import time
 
 START = time.perf_counter()
-import argparse, json, resource
+import argparse, json, resource, sqlite3
 from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -14,6 +14,7 @@ from .decode_v16 import Decoder as Regional
 from .offline import Decoder as US
 from .us_rules import USRules
 from .ensemble_v15 import region
+from .feedback_v18 import Queue
 
 PAGE = Path(__file__).with_name("vinnet.html")
 
@@ -60,6 +61,7 @@ def validate(payload):
 class Service:
     def __init__(self):
         torch.set_num_threads(2)
+        self.feedback = Queue()
         self.ua = UA()
         self.regional = Regional(hybrid=True, old=self.ua.previous)
         self.us = US(us_passenger=USRules())
@@ -73,7 +75,7 @@ class Service:
         prefix = vin[:10]
         area = region(prefix)
         result = dict(
-            version="1.7",
+            version="1.8",
             market=market,
             region=area,
             alternatives=None,
@@ -102,6 +104,7 @@ class Service:
             result.update(fields=fields, method="UA · CatBoost + MLP")
             if area in ("Europe", "Asia"):
                 result["comparison"] = self.regional.decode(prefix)
+        result["feedback_token"] = self.feedback.issue(prefix, market, result["fields"])
         result["elapsed_ms"] = round((time.perf_counter() - start) * 1000, 2)
         return result
 
@@ -142,12 +145,12 @@ def serve(port):
                 if self.path == "/":
                     self.reply(200, PAGE.read_bytes())
                 elif self.path == "/health":
-                    self.reply(200, dict(version="1.7", ready=True))
+                    self.reply(200, dict(version="1.8", ready=True))
                 else:
                     self.reply(404, dict(error="not_found"))
 
             def do_POST(self):
-                if self.path != "/api/v1/decode":
+                if self.path not in ("/api/v1/decode", "/api/v1/feedback"):
                     return self.reply(404, dict(error="not_found"))
                 if self.headers.get_content_type() != "application/json":
                     return self.reply(415, dict(error="json_required"))
@@ -156,6 +159,16 @@ def serve(port):
                     if n <= 0 or n > 1024 or "Transfer-Encoding" in self.headers:
                         return self.reply(413, dict(error="invalid_size"))
                     payload = json.loads(self.rfile.read(n).decode())
+                    if self.path == "/api/v1/feedback":
+                        try:
+                            ack = worker.submit(
+                                service.feedback.submit, payload
+                            ).result()
+                        except LookupError:
+                            return self.reply(409, dict(error="expired_or_used"))
+                        except (OSError, sqlite3.Error):
+                            return self.reply(503, dict(error="storage_unavailable"))
+                        return self.reply(201, ack)
                     validate(payload)
                 except (ValueError, RecursionError):
                     return self.reply(400, dict(error="invalid_input"))

@@ -38,6 +38,12 @@ footer{padding-top:18px;padding-bottom:36px;flex-wrap:wrap}
 details{margin-top:18px;color:var(--muted)}summary{cursor:pointer}
 pre{overflow:auto;font-size:13px}
 @media(max-width:760px){.fields,.hero,dl{grid-template-columns:1fr}.hero{margin:30px 0 20px}.hero svg{display:none}section{padding:18px}header,main,footer{padding-inline:16px}.actions button[type=submit]{width:100%}.row{flex-wrap:wrap}.fields{gap:10px}header{height:68px}}
+#feedback{border-top:1px solid var(--line);margin-top:24px}
+#feedback button{font-size:15px;margin:0 10px 10px 0}
+#feedback .outline{background:transparent;border:1px solid var(--lime);color:var(--lime)}
+.edits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:16px 0}
+.edits input{font:16px system-ui;letter-spacing:normal;text-transform:none}
+#feedback [role=status]{color:#ffd1a3}
 </style>
 <header><div class="logo"><i>///</i> VINNet</div><span class="status">Локальный режим</span></header>
 <main>
@@ -68,7 +74,7 @@ pre{overflow:auto;font-size:13px}
 <div id="out" aria-live="polite"></div>
 <details><summary>Как читать результаты</summary><p>Проценты у полей показывают точность для похожих групп на калибровочной выборке Украины. Для года используется общая оценка. Частоты вариантов основаны на прошлых регистрациях. Они не гарантируют комплектацию конкретного автомобиля.</p><p>Для легкового автомобиля рынка США выберите отдельный режим NHTSA vPIC. Модельный год может отличаться от года выпуска. Сервис не проверяет историю или подлинность автомобиля.</p></details>
 </main>
-<footer><span>VINNet 1.7 · Исследовательская версия</span><span>МВС України · NHTSA vPIC</span></footer>
+<footer><span>VINNet 1.8 · Исследовательская версия</span><span>МВС України · NHTSA vPIC</span></footer>
 <script>
 const $=id=>document.getElementById(id),vin=$('vin'),market=$('market'),year=$('year'),out=$('out'),err=$('err')
 const names={make:'Марка',model:'Модель',manufacture_year:'Год выпуска · эксперимент',model_year:'Модельный год',body:'Кузов',fuel:'Топливо',cc:'Объём, см³',displacement_cc:'Объём, см³',engine_model:'Модель двигателя',engine_hp:'Мощность, л. с.',transmission:'Коробка передач',drive:'Привод',speeds:'Число передач',cylinders:'Цилиндры',trim:'Комплектация',trim2:'Доп. комплектация',series:'Серия',series2:'Доп. серия',doors:'Двери',manufacturer:'Производитель',generation_hint:'Возможное поколение',variant_hint:'Вариант модели'}
@@ -85,6 +91,61 @@ function reset(){
 $('form').oninput=reset;reset()
 $('example').onclick=()=>{vin.value='WVWZZZ1K08';year.value='';reset();vin.focus()}
 $('second').onclick=()=>{vin.value='KMHD84LF0H';year.value='';reset();vin.focus()}
+function feedback(s,d){
+ const token=d.feedback_token
+ if(!token)return
+ const box=add(s,'div','');box.id='feedback'
+ add(box,'h3','Проверьте характеристики')
+ const keys=d.market==='UA'?['make','model','manufacture_year','body','fuel','cc']:['make','model','model_year','body','fuel','displacement_cc','transmission','trim','series']
+ const hint=add(box,'p','После отправки сохраним локально символы VIN 1–8 и 10, режим, результат и правки. Полный VIN не сохраняется. Автоматическое обучение отключено.')
+ hint.className='hint'
+ const actions=add(box,'div','');actions.className='actions'
+ const ok=add(actions,'button','Всё верно')
+ ok.hidden=!keys.some(k=>d.fields[k]!=null)
+ const edit=add(actions,'button','Исправить данные');edit.className='outline'
+ const panel=add(box,'form','');panel.hidden=true;panel.autocomplete='off'
+ add(panel,'p','Заполните только поля, которые нужно изменить. Не вводите VIN или личные данные.')
+ const inputs=add(panel,'div','');inputs.className='edits'
+ for(const k of keys){
+  const label=add(inputs,'label',names[k]),i=add(label,'input','')
+  i.name=k;i.placeholder=d.fields[k]??'Нет данных';i.maxLength=48
+  if(['manufacture_year','model_year','cc','displacement_cc'].includes(k)){
+   i.type='number';i.min=k.endsWith('year')?1886:1;i.max=k.endsWith('year')?2100:20000
+  }
+ }
+ const save=add(panel,'button','Отправить исправления');save.type='submit'
+ const note=add(box,'p','');note.setAttribute('role','status')
+ edit.onclick=()=>{
+  panel.hidden=!panel.hidden
+  ok.hidden=!panel.hidden||!keys.some(k=>d.fields[k]!=null)
+  edit.textContent=panel.hidden?'Исправить данные':'Отменить'
+  note.textContent=''
+  if(!panel.hidden)inputs.querySelector('input').focus()
+ }
+ async function send(verdict,changes){
+  ok.disabled=edit.disabled=save.disabled=true;note.textContent='Сохраняем…'
+  try{
+   const r=await fetch('/api/v1/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,verdict,changes})})
+   if(r.status===409){note.textContent='Ответ уже принят или истекло время. Повторите расшифровку.';return}
+   if(!r.ok){note.textContent=r.status===400?'Проверьте значения. Уберите личные данные, VIN и лишние символы.':'Отзыв не сохранён. Попробуйте ещё раз.';return}
+   actions.hidden=panel.hidden=hint.hidden=true
+   note.textContent=verdict==='correct'?'Спасибо! Исправления сохранены для проверки.':'Спасибо! Подтверждение сохранено для проверки.'
+   note.style.color='var(--lime)'
+  }catch{note.textContent='Нет связи с сервером. Попробуйте ещё раз.'}
+  finally{ok.disabled=edit.disabled=save.disabled=false}
+ }
+ ok.onclick=()=>send('confirm',{})
+ panel.onsubmit=e=>{
+  e.preventDefault()
+  const changes={}
+  for(const [k,v] of new FormData(panel)){
+   const value=v.trim()
+   if(value&&value.toUpperCase()!==String(d.fields[k]??'').toUpperCase())changes[k]=value
+  }
+  if(Object.keys(changes).length)send('correct',changes)
+  else note.textContent='Укажите хотя бы одно изменение.'
+ }
+}
 function render(d){
  const s=add(out,'section',''), f=d.fields,top=add(s,'div','');top.className='row'
  add(top,'h2',[f.make,f.model].filter(Boolean).join(' ')||'Модель не определена')
@@ -107,7 +168,8 @@ function render(d){
  }
  if(a.other>.00001)add(s,'p','Остальные варианты — '+pct(a.other))
  }
- const detail=add(s,'details','');add(detail,'summary','Ответ API');add(detail,'pre',JSON.stringify(d,null,2))
+ feedback(s,d)
+ const detail=add(s,'details','');add(detail,'summary','Ответ API');add(detail,'pre',JSON.stringify(d,(k,v)=>k==="feedback_token"?undefined:v,2))
 }
 $('form').onsubmit=async e=>{
  e.preventDefault();reset();const rev=revision,us=market.value==='US_PASSENGER',v=vin.value.trim().toUpperCase()
