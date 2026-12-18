@@ -29,13 +29,15 @@ class Decoder:
         self.production = production
         self.masks = masks
         self.catalog = sqlite3.connect((root/"wmi.db").resolve().as_uri()+"?mode=ro",uri=True)
-        self.rules = sqlite3.connect((root/"rules.db").resolve().as_uri()+"?mode=ro",uri=True)
+        self.rules_uri = (root/"rules.db").resolve().as_uri()+"?mode=ro"
+        self.rules = None
 
     def close(self):
         if self.us_passenger is not None:
             self.us_passenger.close()
         self.catalog.close()
-        self.rules.close()
+        if self.rules is not None:
+            self.rules.close()
 
     def decode(self, vin, market=None):
         raw = vin.strip()
@@ -81,6 +83,8 @@ class Decoder:
                     fields[name] = field(facts[key],"NHTSA vPIC 2026-12 public pattern")
         if market != "UA":
             return result
+        if self.rules is None:
+            self.rules = sqlite3.connect(self.rules_uri,uri=True)
         for mask in (v[:8],v[:3]):
             for name,payload in self.rules.execute(
                     "SELECT field,payload FROM rules WHERE mask=?",(mask,)):

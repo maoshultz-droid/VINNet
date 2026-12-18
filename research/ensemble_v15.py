@@ -77,8 +77,8 @@ def breakdown(truth, winners):
 
 
 class Stack:
-    def __init__(self):
-        self.old = Decoder()
+    def __init__(self, old=None):
+        self.old = Decoder() if old is None else old
         self.table = index(list(base.read("train")) + list(base.read("fit")))
         self.cat = CatBoostClassifier().load_model(str(OUT.parent / "v14" / "pair.cbm"))
         self.labels = [

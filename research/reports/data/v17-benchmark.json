@@ -1,0 +1,19 @@
+{
+  "port": 3000,
+  "ready_seconds": 24.59,
+  "peak_kib": 2146300,
+  "data_bytes": 65373039,
+  "files": 37,
+  "UA": {
+    "n": 500,
+    "median_ms": 3.02,
+    "p95_ms": 4.65,
+    "per_second": 314.8
+  },
+  "US_synthetic": {
+    "n": 100,
+    "median_ms": 1.81,
+    "p95_ms": 2.1,
+    "per_second": 551.0
+  }
+}

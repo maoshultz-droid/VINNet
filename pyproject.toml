@@ -28,3 +28,6 @@ vinnet-decode = "research.offline:main"
 
 [tool.setuptools.packages.find]
 include = ["research*"]
+
+[tool.setuptools.package-data]
+research = ["vinnet.html"]

@@ -10,11 +10,11 @@ from .regional_v16 import Stack, OUT, route, accept, model_path
 
 
 class Decoder(Previous):
-    def __init__(self, by_make=False, hybrid=False):
+    def __init__(self, by_make=False, hybrid=False, old=None):
         if hybrid and by_make:
             raise ValueError("Choose one policy")
         self.hybrid = hybrid
-        self.stack = Stack()
+        self.stack = Stack(old=old)
         self.by_make = by_make
         self.policies = json.loads((OUT / "policy.json").read_text())
         if hybrid:
