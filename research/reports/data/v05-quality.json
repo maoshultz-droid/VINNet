@@ -1,0 +1,38 @@
+{
+  "kr": {
+    "rows": 25836,
+    "distinct_make_labels": 55,
+    "explicit_pairs": 872,
+    "matching_v04_pairs": 5,
+    "listings": 249248,
+    "missing_model": 1261,
+    "six_digit_year": 2275
+  },
+  "cn": {
+    "rows": 33877,
+    "distinct_make_labels": 215,
+    "explicit_pairs": 2002,
+    "matching_v04_pairs": 10,
+    "brand_ids": 213,
+    "series_ids": 2006,
+    "model_ids": 33877
+  },
+  "ca": {
+    "rows": 30886,
+    "distinct_make_labels": 65,
+    "explicit_pairs": 5274,
+    "matching_v04_pairs": 863,
+    "first_year": "1995",
+    "last_year": "2026",
+    "motor_kw": 1659
+  },
+  "jp": {
+    "rows": 2675,
+    "distinct_make_labels": 32,
+    "explicit_pairs": 68,
+    "matching_v04_pairs": 1,
+    "type_codes": 935,
+    "engine_labels": 234,
+    "worksheets": 70
+  }
+}

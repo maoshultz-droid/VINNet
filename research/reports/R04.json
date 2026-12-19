@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "input": 100000,
+    "other_kind": 14903,
+    "invalid_or_suspect": 406
+  },
+  "accepted": 84691,
+  "unique": 81260,
+  "conflicts": {
+    "model": 12,
+    "fuel": 39,
+    "body": 6,
+    "displacement_cc": 5,
+    "year": 1,
+    "power_kw": 3
+  },
+  "fill": {
+    "make": 81260,
+    "model": 81248,
+    "year": 81259,
+    "body": 81254,
+    "fuel": 81209,
+    "displacement_cc": 74663,
+    "power_kw": 25228,
+    "generation": 0,
+    "engine_code": 0,
+    "transmission": 0,
+    "drive": 0,
+    "trim": 0,
+    "options": 0
+  },
+  "seconds": 4.948757641000043,
+  "peak_KiB": 392300,
+  "bytes": 4704699
+}

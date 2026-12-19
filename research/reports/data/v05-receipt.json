@@ -1,0 +1,261 @@
+{
+  "storage": {
+    "repo": "Mao2/VINNet-Datasets",
+    "revision": "f2dd0f716502470cd5508b9c348f43e717def5b9",
+    "prefix": "quarantine/v05/eee0b399498e627818b3/",
+    "verified": true
+  },
+  "manifest": {
+    "version": "0.5",
+    "split": "review_only",
+    "training": false,
+    "redistribution": false,
+    "sources": {
+      "ca2": {
+        "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/026e45b4-eb63-451f-b34f-d9308ea3a3d9/download/my2012-2026-battery-electric-vehicles.csv",
+        "sha256": "d37f52ee8049e93b37f66ac233b037e6abe0218ef3635ef6cbddf8fb8c675f51",
+        "bytes": 138739
+      },
+      "ca4": {
+        "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/8812228b-a6aa-4303-b3d0-66489225120d/download/my2012-2026-plug-in-hybrid-electric-vehicles.csv",
+        "sha256": "4093cb5edad631210d7957a84967566b6b1196decdfbbdc0c345dea9a78c5c8a",
+        "bytes": 53663
+      },
+      "ca6": {
+        "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/9df1b18d-d036-4783-a61c-99f1f75b3ac5/download/my2026-fuel-consumption-ratings.csv",
+        "sha256": "88144b951172df0251b4049ea560ed30c765f418298ed459484f3b906f661991",
+        "bytes": 53702
+      },
+      "ca8": {
+        "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/d589f2bc-9a85-4f65-be2f-20f17debfcb1/download/my2025-fuel-consumption-ratings.csv",
+        "sha256": "46088cd4853987ef7a684f0b0af86e93e83dfaa378607a4750958c996248639c",
+        "bytes": 60700
+      },
+      "ca10": {
+        "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/c98b9dc8-b23f-4cd8-8b19-e892da1e4688/download/my2015-2024-fuel-consumption-ratings.csv",
+        "sha256": "adb157dccde5d954d34b8a068f9dd604ad28b0050d2bb3ba17d26678761d2cb7",
+        "bytes": 827253
+      },
+      "ca12": {
+        "url": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/42495676-28b7-40f3-b0e0-3d7fe005ca56/download/my1995-2014-fuel-consumption-ratings-5-cycle.csv",
+        "sha256": "a99334ab5e08f32ad8cb5c378eb6a9620b7a202853259f89ffa655dcf11e0f5a",
+        "bytes": 1432995
+      },
+      "jp337994": {
+        "url": "https://www.mlit.go.jp/jidosha/content/001337994.xls",
+        "sha256": "df9ad6656074b9659892fd9ae6b3d055236ec434bef7ca7752eee28c2eb4892c",
+        "bytes": 299008
+      },
+      "jp337993": {
+        "url": "https://www.mlit.go.jp/jidosha/content/001337993.xls",
+        "sha256": "a77f9fbd1de369790e55e40e4ea3db8252d8909712f67e0bdff58192236214a2",
+        "bytes": 460288
+      },
+      "jp339180": {
+        "url": "https://www.mlit.go.jp/jidosha/content/001339180.xls",
+        "sha256": "c57d236a1207da31d7cd0f4ef048c720ed5a341ec16d2d4715e516812cf1d055",
+        "bytes": 208384
+      },
+      "jp339183": {
+        "url": "https://www.mlit.go.jp/jidosha/content/001339183.xls",
+        "sha256": "ce57f93ae5678fe394975e76c438f003649fddde307eb03b07ac77144f821699",
+        "bytes": 274432
+      },
+      "jp337997": {
+        "url": "https://www.mlit.go.jp/jidosha/content/001337997.xls",
+        "sha256": "d78cd394336cb9392c4f7e8c34b67637c7ac3f1eeae2d795d0ce4de67cd3e9af",
+        "bytes": 396288
+      },
+      "jp337996": {
+        "url": "https://www.mlit.go.jp/jidosha/content/001337996.xls",
+        "sha256": "31371e2e35d43f98425d63fd1674709eee32668fa47e7a891b9d8ceb93d9f9e9",
+        "bytes": 1072128
+      },
+      "kr": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/automarketapicom/south-korea-used-cars-encar-delisted",
+        "sha256": "09ffbd4c4e17c7fdfd17d7829b56b8848bf975a296eda5581e5b4784a1f1b332",
+        "bytes": 15009060
+      },
+      "car_info": {
+        "url": "https://raw.githubusercontent.com/tianchaoyang/cardata_sql/bd8fd3c6f70c1fc4fd778d5c5b9eb8e78930d5dd/car_info.sql",
+        "sha256": "1997a3252a196a8871370157829a6c57814679155634a2efcbe2ad26d96f9742",
+        "bytes": 7513666
+      }
+    },
+    "skipped_japan_sheets": [],
+    "files": {
+      "kr": {
+        "rows": 25836,
+        "columns": [
+          "manufacturer",
+          "model",
+          "model_group",
+          "badge",
+          "category",
+          "form_year",
+          "fuel_type",
+          "transmission",
+          "displacement_cc",
+          "count_all"
+        ],
+        "bytes": 124657,
+        "sha256": "0837edf4ae1697f826d3994961348ff2a367da95e913d86fa05bd9adb7e626ba",
+        "nonempty": {
+          "manufacturer": 25835,
+          "model": 25835,
+          "model_group": 23737,
+          "badge": 25835,
+          "category": 24090,
+          "form_year": 25835,
+          "fuel_type": 25835,
+          "transmission": 23735,
+          "displacement_cc": 23729,
+          "count_all": 25836
+        }
+      },
+      "cn": {
+        "rows": 33877,
+        "columns": [
+          "id",
+          "brand_id",
+          "group_id",
+          "series_id",
+          "full_name",
+          "variant",
+          "make",
+          "manufacturer",
+          "model",
+          "year_raw"
+        ],
+        "bytes": 803932,
+        "sha256": "6d0b14e4f25d5b40f3dcddccbe01b92e3a5eff999726d8b163593ad6edcc85be",
+        "nonempty": {
+          "id": 33877,
+          "brand_id": 33877,
+          "group_id": 33877,
+          "series_id": 33877,
+          "full_name": 33877,
+          "variant": 33877,
+          "make": 33877,
+          "manufacturer": 33877,
+          "model": 33877,
+          "year_raw": 33877
+        }
+      },
+      "ca": {
+        "rows": 30886,
+        "columns": [
+          "source",
+          "source_row",
+          "Model year",
+          "Make",
+          "Model",
+          "Vehicle class",
+          "Motor (kW)",
+          "Transmission",
+          "Fuel type",
+          "City (kWh/100 km)",
+          "Highway (kWh/100 km)",
+          "Combined (kWh/100 km)",
+          "City (Le/100 km)",
+          "Highway (Le/100 km)",
+          "Combined (Le/100 km)",
+          "Range (km)",
+          "CO2 emissions (g/km)",
+          "CO2 rating",
+          "Smog rating",
+          "Recharge time (h)",
+          "Engine size (L)",
+          "Cylinders",
+          "Fuel type 1",
+          "Combined Le/100 km",
+          "Range 1 (km)",
+          "Fuel type 2",
+          "City (L/100 km)",
+          "Highway (L/100 km)",
+          "Combined (L/100 km)",
+          "Range 2 (km)",
+          "Combined (mpg)"
+        ],
+        "bytes": 352465,
+        "sha256": "e5e83bcc1b594b35664d9585de1ea6246fd10c437b00c8239ccf6b5a441c5284",
+        "nonempty": {
+          "source": 30886,
+          "source_row": 30886,
+          "Model year": 30886,
+          "Make": 30886,
+          "Model": 30886,
+          "Vehicle class": 30886,
+          "Motor (kW)": 1659,
+          "Transmission": 30886,
+          "Fuel type": 30477,
+          "City (kWh/100 km)": 1250,
+          "Highway (kWh/100 km)": 1250,
+          "Combined (kWh/100 km)": 1250,
+          "City (Le/100 km)": 1250,
+          "Highway (Le/100 km)": 1250,
+          "Combined (Le/100 km)": 1250,
+          "Range (km)": 1250,
+          "CO2 emissions (g/km)": 30886,
+          "CO2 rating": 30886,
+          "Smog rating": 30886,
+          "Recharge time (h)": 1659,
+          "Engine size (L)": 29636,
+          "Cylinders": 29636,
+          "Fuel type 1": 409,
+          "Combined Le/100 km": 409,
+          "Range 1 (km)": 409,
+          "Fuel type 2": 409,
+          "City (L/100 km)": 29636,
+          "Highway (L/100 km)": 29636,
+          "Combined (L/100 km)": 29636,
+          "Range 2 (km)": 409,
+          "Combined (mpg)": 29227
+        }
+      },
+      "jp": {
+        "rows": 2675,
+        "columns": [
+          "source",
+          "sheet",
+          "source_row",
+          "cycle",
+          "make",
+          "model",
+          "type_code",
+          "variant",
+          "engine",
+          "displacement_l",
+          "transmission",
+          "mass_kg",
+          "seats",
+          "km_l"
+        ],
+        "bytes": 46282,
+        "sha256": "bba9e9b05416e48dc6008c531d40637cafcb80206fc08ad065c42c3cf2b1117b",
+        "nonempty": {
+          "source": 2675,
+          "sheet": 2675,
+          "source_row": 2675,
+          "cycle": 2675,
+          "make": 112,
+          "model": 848,
+          "type_code": 2675,
+          "variant": 2466,
+          "engine": 2675,
+          "displacement_l": 2675,
+          "transmission": 2675,
+          "mass_kg": 2675,
+          "seats": 2675,
+          "km_l": 2675
+        }
+      }
+    },
+    "warnings": {
+      "cn": "2019 third-party catalog. No production year inference.",
+      "jp": "MLIT March 2020. Cycle-specific rows. No VIN inference.",
+      "kr": "Delisted ad counts, not vehicle counts. form_year as provided.",
+      "ca": "Canadian model years and test ratings. Keep fuel units distinct."
+    }
+  }
+}

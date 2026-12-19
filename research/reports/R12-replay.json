@@ -1,0 +1,45 @@
+{
+  "additional_bytes": 2309674,
+  "adaptive": {
+    "n": 198037,
+    "joint": {
+      "answers": 128570,
+      "correct": 123566
+    },
+    "reliability": {
+      "make": {
+        "scored": 190517,
+        "eligible": 192279,
+        "group_ece": 0.0018432136653357468
+      },
+      "model": {
+        "scored": 128970,
+        "eligible": 130371,
+        "group_ece": 0.014419477457937013
+      }
+    },
+    "p50_ms": 0.035873,
+    "p95_ms": 0.069814
+  },
+  "strict": {
+    "n": 198037,
+    "joint": {
+      "answers": 118663,
+      "correct": 114930
+    },
+    "reliability": {
+      "make": {
+        "scored": 190517,
+        "eligible": 192279,
+        "group_ece": 0.0018432136653357468
+      },
+      "model": {
+        "scored": 120028,
+        "eligible": 120465,
+        "group_ece": 0.0071412047708893115
+      }
+    },
+    "p50_ms": 0.036936,
+    "p95_ms": 0.076174
+  }
+}

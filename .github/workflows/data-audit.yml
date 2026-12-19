@@ -1,0 +1,45 @@
+name: Data audit
+on:
+  push:
+    branches: [research/data-discovery-v0]
+    paths: ['.github/workflows/data-audit.yml', 'research/**', 'tests/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -e ".[dev,scale]"
+      - run: pytest -q
+  audit:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [carscom_hf, drom_hf]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e ".[dev,scale]"
+      - run: pytest -q
+      - name: Audit bounded sample
+        env:
+          SOURCE: ${{ matrix.source }}
+        run: |
+          mkdir -p data/reports
+          python -m research.audit "$SOURCE" > "data/reports/$SOURCE.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audit-${{ matrix.source }}
+          path: data/reports/*.json
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VINNet · Декодер</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10161c;color:#edf1ef;font:16px/1.5 system-ui,sans-serif;--lime:#c8f470;--muted:#a5b3be;--line:#35414b}
+main,header,footer{max-width:1060px;margin:auto;padding:0 28px}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{height:84px;border-bottom:1px solid var(--line)}
+.logo{font:bold 25px Arial;letter-spacing:-1px}.logo i{color:var(--lime);font-style:normal}
+small,.hint,footer{font-size:14px;color:var(--muted)}
+.status{font:13px monospace;color:var(--lime)}.status:before{content:"";display:inline-block;width:7px;height:7px;background:currentColor;border-radius:50%;margin-right:8px}
+.hero{display:grid;grid-template-columns:1fr 42%;align-items:center;margin:42px 0 28px}
+h1{font-size:clamp(36px,5vw,60px);letter-spacing:-.05em;line-height:1.1;margin:12px 0 16px}
+p{margin:6px 0;color:var(--muted)}
+svg{width:100%;color:#9dadb9}
+section{padding:28px;background:#192129;border:1px solid var(--line);border-radius:18px;margin:18px 0}
+.fields{display:grid;grid-template-columns:1fr 230px 130px;gap:15px}
+label{font-size:14px;font-weight:550}
+input,select,button{font:inherit;border-radius:9px;padding:13px 14px;color:inherit;min-width:0}
+input,select{margin-top:8px;width:100%;height:54px;background:#10171e;border:1px solid #46535e;font-size:16px}
+input{font:18px monospace;letter-spacing:.07em;text-transform:uppercase}
+input:disabled{opacity:.35}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+button{border:0;background:var(--lime);color:#17200f;font-weight:bold;cursor:pointer;padding-inline:22px}
+button:hover{filter:brightness(1.08)}button:disabled{opacity:.55}
+.actions{margin-top:20px;flex-wrap:wrap}
+.link{background:none;padding:4px;color:var(--lime);font-size:14px}
+#err{color:#ffae93;margin-top:12px}
+h2{margin:0;font-size:26px;letter-spacing:-.025em}h3{font-size:17px;margin:22px 0 8px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+dl div,.option{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+dt{font-size:13px;color:var(--muted)}dd{margin:3px 0;font-weight:600}dd small{margin-left:10px;color:var(--lime)}
+meter{width:100%;accent-color:var(--lime)}meter::-webkit-meter-optimum-value{background:var(--lime)}
+footer{padding-top:18px;padding-bottom:36px;flex-wrap:wrap}
+details{margin-top:18px;color:var(--muted)}summary{cursor:pointer}
+pre{overflow:auto;font-size:13px}
+@media(max-width:760px){.fields,.hero,dl{grid-template-columns:1fr}.hero{margin:30px 0 20px}.hero svg{display:none}section{padding:18px}header,main,footer{padding-inline:16px}.actions button[type=submit]{width:100%}.row{flex-wrap:wrap}.fields{gap:10px}header{height:68px}}
+#feedback{border-top:1px solid var(--line);margin-top:24px}
+#feedback button{font-size:15px;margin:0 10px 10px 0}
+#feedback .outline{background:transparent;border:1px solid var(--lime);color:var(--lime)}
+.edits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:16px 0}
+.edits input{font:16px system-ui;letter-spacing:normal;text-transform:none}
+#feedback [role=status]{color:#ffd1a3}
+</style>
+<header><div class="logo"><i>///</i> VINNet</div><span class="status">Локальный режим</span></header>
+<main>
+<div class="hero"><div><h1>Расшифровка VIN</h1><p>Проверьте марку, модель и характеристики автомобиля.<br>Запрос обрабатывается на этом сервере без отправки во внешние сервисы.</p></div>
+<svg viewBox="0 0 460 170" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" stroke="#27333c" stroke-width="1"/></pattern>
+<g id="wheel"><circle r="29"/><circle r="18"/><circle r="5"/><path d="M0-18V-5M0 5V18M-18 0H-5M5 0H18M-13-13L-4-4M4 4L13 13M-13 13L-4 4M4-4L13-13"/></g></defs>
+<rect width="460" height="170" fill="url(#grid)" stroke="none"/>
+<path d="M10 146H450M88 23V158M361 23V158" stroke-dasharray="3 5" opacity=".45"/>
+<use href="#wheel" x="88" y="116"/><use href="#wheel" x="361" y="116"/>
+<path d="M54 121L20 114L17 96L26 89L29 66L62 60Q133 24 183 23L235 24Q264 26 322 66Q414 74 428 89L438 109L431 118L395 121C395 70 326 70 326 122L123 122C123 70 54 70 54 121Z" fill="#17232d"/>
+<path d="M90 64Q132 33 184 32L229 33Q259 34 302 66Z M191 33L189 66M201 33L205 66M123 67L139 113H297L308 68M199 68V113M135 76H150M215 76H230M31 73L67 75L57 85H26M399 86L410 97H431M124 96L302 90"/>
+<path d="M45 151H406M43 146V156M408 146V156M322 66L301 64L293 56L306 54L316 60Z" stroke="#c8f470"/>
+</svg></div>
+<section>
+<form id="form" autocomplete="off">
+<div class="fields">
+<label>VIN или первые 10 символов<input id="vin" placeholder="Введите VIN" spellcheck="false" required autocapitalize="characters"></label>
+<label>Режим декодирования<select id="market"><option value="UA">Украина · модель</option><option value="US_PASSENGER">США · легковой</option></select></label>
+<label>Год выпуска<input id="year" type="number" min="1886" max="2100" placeholder="—"></label>
+</div>
+<div id="err" role="alert" hidden></div>
+<div class="row actions"><div><small id="count">0 символов</small>　<button id="example" type="button" class="link">Пример VW</button> <button type="button" id="second" class="link">Hyundai</button></div>
+<button type="submit" id="submit">Расшифровать　→</button></div>
+<p id="help" class="hint"></p>
+</form>
+</section>
+<div id="out" aria-live="polite"></div>
+<details><summary>Как читать результаты</summary><p>Проценты у полей показывают точность для похожих групп на калибровочной выборке Украины. Для года используется общая оценка. Частоты вариантов основаны на прошлых регистрациях. Они не гарантируют комплектацию конкретного автомобиля.</p><p>Для легкового автомобиля рынка США выберите отдельный режим NHTSA vPIC. Модельный год может отличаться от года выпуска. Сервис не проверяет историю или подлинность автомобиля.</p></details>
+</main>
+<footer><span>VINNet 1.8 · Исследовательская версия</span><span>МВС України · NHTSA vPIC</span></footer>
+<script>
+const $=id=>document.getElementById(id),vin=$('vin'),market=$('market'),year=$('year'),out=$('out'),err=$('err')
+const names={make:'Марка',model:'Модель',manufacture_year:'Год выпуска · эксперимент',model_year:'Модельный год',body:'Кузов',fuel:'Топливо',cc:'Объём, см³',displacement_cc:'Объём, см³',engine_model:'Модель двигателя',engine_hp:'Мощность, л. с.',transmission:'Коробка передач',drive:'Привод',speeds:'Число передач',cylinders:'Цилиндры',trim:'Комплектация',trim2:'Доп. комплектация',series:'Серия',series2:'Доп. серия',doors:'Двери',manufacturer:'Производитель',generation_hint:'Возможное поколение',variant_hint:'Вариант модели'}
+const add=(parent,tag,text)=>{let e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+const pct=x=>(100*x).toLocaleString('ru',{maximumFractionDigits:2})+'%'
+let revision=0
+function reset(){
+ revision++;out.replaceChildren();err.hidden=true
+ let us=market.value==='US_PASSENGER'
+ year.disabled=us;$('example').hidden=us;$('second').hidden=us
+ $('count').textContent=vin.value.trim().length+' / '+(us?'17':'10 или 17')
+ $('help').textContent=us?'Только для легковых автомобилей рынка США. Введите полный VIN.':'Год необязателен. Он помогает определить поколение Volkswagen.'
+}
+$('form').oninput=reset;reset()
+$('example').onclick=()=>{vin.value='WVWZZZ1K08';year.value='';reset();vin.focus()}
+$('second').onclick=()=>{vin.value='KMHD84LF0H';year.value='';reset();vin.focus()}
+function feedback(s,d){
+ const token=d.feedback_token
+ if(!token)return
+ const box=add(s,'div','');box.id='feedback'
+ add(box,'h3','Проверьте характеристики')
+ const keys=d.market==='UA'?['make','model','manufacture_year','body','fuel','cc']:['make','model','model_year','body','fuel','displacement_cc','transmission','trim','series']
+ const hint=add(box,'p','После отправки сохраним локально символы VIN 1–8 и 10, режим, результат и правки. Полный VIN не сохраняется. Автоматическое обучение отключено.')
+ hint.className='hint'
+ const actions=add(box,'div','');actions.className='actions'
+ const ok=add(actions,'button','Всё верно')
+ ok.hidden=!keys.some(k=>d.fields[k]!=null)
+ const edit=add(actions,'button','Исправить данные');edit.className='outline'
+ const panel=add(box,'form','');panel.hidden=true;panel.autocomplete='off'
+ add(panel,'p','Заполните только поля, которые нужно изменить. Не вводите VIN или личные данные.')
+ const inputs=add(panel,'div','');inputs.className='edits'
+ for(const k of keys){
+  const label=add(inputs,'label',names[k]),i=add(label,'input','')
+  i.name=k;i.placeholder=d.fields[k]??'Нет данных';i.maxLength=48
+  if(['manufacture_year','model_year','cc','displacement_cc'].includes(k)){
+   i.type='number';i.min=k.endsWith('year')?1886:1;i.max=k.endsWith('year')?2100:20000
+  }
+ }
+ const save=add(panel,'button','Отправить исправления');save.type='submit'
+ const note=add(box,'p','');note.setAttribute('role','status')
+ edit.onclick=()=>{
+  panel.hidden=!panel.hidden
+  ok.hidden=!panel.hidden||!keys.some(k=>d.fields[k]!=null)
+  edit.textContent=panel.hidden?'Исправить данные':'Отменить'
+  note.textContent=''
+  if(!panel.hidden)inputs.querySelector('input').focus()
+ }
+ async function send(verdict,changes){
+  ok.disabled=edit.disabled=save.disabled=true;note.textContent='Сохраняем…'
+  try{
+   const r=await fetch('/api/v1/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,verdict,changes})})
+   if(r.status===409){note.textContent='Ответ уже принят или истекло время. Повторите расшифровку.';return}
+   if(!r.ok){note.textContent=r.status===400?'Проверьте значения. Уберите личные данные, VIN и лишние символы.':'Отзыв не сохранён. Попробуйте ещё раз.';return}
+   actions.hidden=panel.hidden=hint.hidden=true
+   note.textContent=verdict==='correct'?'Спасибо! Исправления сохранены для проверки.':'Спасибо! Подтверждение сохранено для проверки.'
+   note.style.color='var(--lime)'
+  }catch{note.textContent='Нет связи с сервером. Попробуйте ещё раз.'}
+  finally{ok.disabled=edit.disabled=save.disabled=false}
+ }
+ ok.onclick=()=>send('confirm',{})
+ panel.onsubmit=e=>{
+  e.preventDefault()
+  const changes={}
+  for(const [k,v] of new FormData(panel)){
+   const value=v.trim()
+   if(value&&value.toUpperCase()!==String(d.fields[k]??'').toUpperCase())changes[k]=value
+  }
+  if(Object.keys(changes).length)send('correct',changes)
+  else note.textContent='Укажите хотя бы одно изменение.'
+ }
+}
+function render(d){
+ const s=add(out,'section',''), f=d.fields,top=add(s,'div','');top.className='row'
+ add(top,'h2',[f.make,f.model].filter(Boolean).join(' ')||'Модель не определена')
+ add(top,'small',d.method+' · '+d.elapsed_ms+' мс')
+ if(d.checksum)add(s,'p','Контрольная цифра — '+({pass:'совпадает',fail:'не совпадает, проверьте ввод',vpic_exception:'исключение vPIC'}[d.checksum]||'нет данных'))
+ const dl=add(s,'dl','')
+ for(const [k,label] of Object.entries(names)){
+ if(f[k]==null)continue
+ const row=add(dl,'div','');add(row,'dt',label);let dd=add(row,'dd',f[k])
+ if(d.confidence[k]!=null)add(dd,'small',pct(d.confidence[k]))
+ }
+ if(d.comparison){add(s,'h3','Региональная модель · эксперимент');add(s,'p',d.comparison.model?d.comparison.make+' '+d.comparison.model:'Недостаточная уверенность для ответа')}
+ const a=d.alternatives
+ if(a){
+ add(s,'h3','Варианты по регистрациям')
+ add(s,'p','Выборка — '+a.support.toLocaleString('ru')+' авто · позиции '+(a.scope==='family'?'1–8':'1–8 и 10'))
+ for(const v of a.options){
+ const row=add(s,'div','');row.className='row option';add(row,'span',v.make+' '+v.model);add(row,'strong',pct(v.probability))
+ const bar=add(s,'meter','');bar.value=v.probability;bar.setAttribute('aria-label',v.model)
+ }
+ if(a.other>.00001)add(s,'p','Остальные варианты — '+pct(a.other))
+ }
+ feedback(s,d)
+ const detail=add(s,'details','');add(detail,'summary','Ответ API');add(detail,'pre',JSON.stringify(d,(k,v)=>k==="feedback_token"?undefined:v,2))
+}
+$('form').onsubmit=async e=>{
+ e.preventDefault();reset();const rev=revision,us=market.value==='US_PASSENGER',v=vin.value.trim().toUpperCase()
+ if(!/^[A-HJ-NPR-Z0-9]{10}([A-HJ-NPR-Z0-9]{7})?$/.test(v)||us&&v.length!==17){err.hidden=false;err.textContent='Проверьте длину VIN. Допустимы цифры и латинские буквы, кроме I, O и Q.';return}
+ $('submit').disabled=true;$('submit').textContent='Проверяем…'
+ try{
+ const r=await fetch('/api/v1/decode',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({vin:v,market:market.value,year:!us&&year.value?+year.value:null})})
+ const data=await r.json();if(rev!==revision)return
+ if(!r.ok)throw Error(r.status===400?'Проверьте VIN и год выпуска.':'Не удалось обработать запрос.')
+ render(data)
+ }catch(ex){if(rev===revision){err.hidden=false;err.textContent=ex instanceof TypeError?'Нет связи с сервером.':ex.message}}
+ finally{$('submit').disabled=false;$('submit').textContent='Расшифровать　→'}
+}
+</script>
+</html>

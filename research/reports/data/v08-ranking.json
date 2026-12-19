@@ -1,0 +1,146 @@
+{
+  "selected": "catboost",
+  "target": 0.975,
+  "models": {
+    "catboost": {
+      "policy": {
+        "False": 0.9159786080118789,
+        "True": 0.7913588597660371
+      },
+      "calibration": {
+        "all": {
+          "answers": 256313,
+          "correct": 249914,
+          "evaluable": 256313,
+          "total": 393210,
+          "known": 393210,
+          "coverage": 0.6518476132346583,
+          "precision": 0.9750344305595112,
+          "recall": 0.6355738663818316
+        },
+        "novel": {
+          "answers": 2569,
+          "correct": 2511,
+          "evaluable": 2569,
+          "total": 10869,
+          "known": 10869,
+          "coverage": 0.23636029073511822,
+          "precision": 0.9774231218372907,
+          "recall": 0.23102401324868893
+        },
+        "available": {
+          "answers": 389464,
+          "correct": 332084,
+          "evaluable": 389464,
+          "total": 393210,
+          "known": 393210,
+          "coverage": 0.9904732839958292,
+          "precision": 0.8526693096152661,
+          "recall": 0.8445461712570891
+        }
+      },
+      "test": {
+        "all": {
+          "answers": 132418,
+          "correct": 128502,
+          "evaluable": 132398,
+          "total": 198037,
+          "known": 197989,
+          "coverage": 0.6686528275019314,
+          "precision": 0.9705735736189368,
+          "recall": 0.6490360575587533
+        },
+        "novel": {
+          "answers": 1994,
+          "correct": 1931,
+          "evaluable": 1994,
+          "total": 7898,
+          "known": 7894,
+          "coverage": 0.2524689794884781,
+          "precision": 0.9684052156469408,
+          "recall": 0.24461616417532303
+        },
+        "available": {
+          "answers": 194958,
+          "correct": 168920,
+          "evaluable": 194914,
+          "total": 198037,
+          "known": 197989,
+          "coverage": 0.9844524003090331,
+          "precision": 0.8666386201093815,
+          "recall": 0.8531787119486436
+        }
+      }
+    },
+    "mlp": {
+      "policy": {
+        "False": 0.9089494347572327,
+        "True": 0.848753035068512
+      },
+      "calibration": {
+        "all": {
+          "answers": 245923,
+          "correct": 239798,
+          "evaluable": 245923,
+          "total": 393210,
+          "known": 393210,
+          "coverage": 0.6254240736502124,
+          "precision": 0.9750938301826181,
+          "recall": 0.6098471554640015
+        },
+        "novel": {
+          "answers": 2341,
+          "correct": 2284,
+          "evaluable": 2341,
+          "total": 10869,
+          "known": 10869,
+          "coverage": 0.21538319992639618,
+          "precision": 0.9756514310123878,
+          "recall": 0.21013892722421565
+        },
+        "available": {
+          "answers": 389464,
+          "correct": 331896,
+          "evaluable": 389464,
+          "total": 393210,
+          "known": 393210,
+          "coverage": 0.9904732839958292,
+          "precision": 0.8521865949099275,
+          "recall": 0.8440680552376593
+        }
+      },
+      "test": {
+        "all": {
+          "answers": 127346,
+          "correct": 123453,
+          "evaluable": 127325,
+          "total": 198037,
+          "known": 197989,
+          "coverage": 0.6430414518499068,
+          "precision": 0.9695896328293736,
+          "recall": 0.6235346408133785
+        },
+        "novel": {
+          "answers": 1952,
+          "correct": 1806,
+          "evaluable": 1952,
+          "total": 7898,
+          "known": 7894,
+          "coverage": 0.24715117751329452,
+          "precision": 0.9252049180327869,
+          "recall": 0.2287813529262731
+        },
+        "available": {
+          "answers": 194958,
+          "correct": 168850,
+          "evaluable": 194914,
+          "total": 198037,
+          "known": 197989,
+          "coverage": 0.9844524003090331,
+          "precision": 0.8662794873636578,
+          "recall": 0.8528251569531641
+        }
+      }
+    }
+  }
+}

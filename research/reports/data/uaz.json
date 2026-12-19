@@ -1,0 +1,76 @@
+[
+  {
+    "url": "https://www.uaz.ru/data/uploads/uaz/originals/manual-profi-2025.pdf",
+    "sha256": "e9fad977150689d4480ab8581b1ae9202980136117f4dd7055760b34b590ceaf",
+    "bytes": 1838181,
+    "edition": "2025-09-22",
+    "evidence": "catalog_compatible",
+    "confidence": "manual transcription",
+    "rights": "review before dataset reuse",
+    "model_indices": [
+      "236022",
+      "236324"
+    ],
+    "pages": {
+      "5": {
+        "vis_components": [
+          "model_year",
+          "assembly_plant",
+          "serial"
+        ]
+      },
+      "9": {
+        "engine": "ЗМЗ-409051",
+        "displacement_cc": 2693,
+        "power_kw": 110,
+        "torque_nm": 235.4
+      },
+      "10": {
+        "transmission": "manual",
+        "speeds": 5
+      }
+    }
+  },
+  {
+    "url": "https://www.uaz.ru/data/uploads/uaz/originals/patriot-pickup-2026.pdf",
+    "sha256": "19b7ce8f3aad006d4c107fd2420c06d0c0ad77e84963feab756b4b08fee88a5f",
+    "bytes": 2276946,
+    "edition": "2026-07-22",
+    "evidence": "catalog_compatible",
+    "confidence": "manual transcription",
+    "rights": "review before dataset reuse",
+    "model_indices": [
+      "3163",
+      "23632"
+    ],
+    "pages": {
+      "5": {
+        "vis_components": [
+          "model_year",
+          "assembly_plant",
+          "serial"
+        ]
+      },
+      "9": {
+        "engine": "ЗМЗ-409051",
+        "displacement_cc": 2693,
+        "power_kw": 110,
+        "torque_nm": 235.4
+      },
+      "10": {
+        "transmission": "manual",
+        "speeds": 5
+      }
+    }
+  },
+  {
+    "url": "https://www.uaz.ru/data/uploads/uaz/originals/manual-profi-vans-2025.pdf",
+    "sha256": "2fde79a73c2d07cec3aa275a78f48a17985346841be0a5d9a82626b98145e30d",
+    "bytes": 744911,
+    "edition": "2025-05-15",
+    "evidence": "catalog_compatible",
+    "confidence": "manual transcription",
+    "rights": "review before dataset reuse",
+    "model_indices": []
+  }
+]

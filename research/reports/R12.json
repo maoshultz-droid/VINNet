@@ -1,0 +1,550 @@
+{
+  "wmi": {
+    "all": {
+      "make": {
+        "n": 198037,
+        "known": 198036,
+        "answers": 173480,
+        "evaluated": 173479,
+        "correct": 172519,
+        "min_support": 5,
+        "coverage": 0.8759979195806844,
+        "correct_fraction": 0.8711496899553617,
+        "precision": 0.9944661889911747
+      },
+      "model": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 7956,
+        "evaluated": 7954,
+        "correct": 7458,
+        "min_support": 5,
+        "coverage": 0.040174310861101716,
+        "correct_fraction": 0.03766875937552086,
+        "precision": 0.9376414382700528
+      },
+      "joint": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 7956,
+        "evaluated": 7954,
+        "correct": 7451,
+        "min_support": 5,
+        "coverage": 0.040174310861101716,
+        "correct_fraction": 0.03763340387597291,
+        "precision": 0.9367613779230576
+      }
+    },
+    "seen": {
+      "make": {
+        "n": 190139,
+        "known": 190138,
+        "answers": 166540,
+        "evaluated": 166539,
+        "correct": 165825,
+        "min_support": 5,
+        "coverage": 0.8758855363707604,
+        "correct_fraction": 0.8721297163113108,
+        "precision": 0.9957127159404103
+      },
+      "model": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 7657,
+        "evaluated": 7655,
+        "correct": 7224,
+        "min_support": 5,
+        "coverage": 0.04027053892152583,
+        "correct_fraction": 0.038002051605776056,
+        "precision": 0.9436969301110385
+      },
+      "joint": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 7657,
+        "evaluated": 7655,
+        "correct": 7217,
+        "min_support": 5,
+        "coverage": 0.04027053892152583,
+        "correct_fraction": 0.03796522791235961,
+        "precision": 0.942782495101241
+      }
+    },
+    "unseen": {
+      "make": {
+        "n": 7898,
+        "known": 7898,
+        "answers": 6940,
+        "evaluated": 6940,
+        "correct": 6694,
+        "min_support": 5,
+        "coverage": 0.8787034692327171,
+        "correct_fraction": 0.8475563433780704,
+        "precision": 0.9645533141210375
+      },
+      "model": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 299,
+        "evaluated": 299,
+        "correct": 234,
+        "min_support": 7,
+        "coverage": 0.03785768548999747,
+        "correct_fraction": 0.029642766658221433,
+        "precision": 0.782608695652174
+      },
+      "joint": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 299,
+        "evaluated": 299,
+        "correct": 234,
+        "min_support": 7,
+        "coverage": 0.03785768548999747,
+        "correct_fraction": 0.029642766658221433,
+        "precision": 0.782608695652174
+      }
+    }
+  },
+  "exact": {
+    "all": {
+      "make": {
+        "n": 198037,
+        "known": 198036,
+        "answers": 179888,
+        "evaluated": 179887,
+        "correct": 179513,
+        "min_support": 5,
+        "coverage": 0.9083555093240152,
+        "correct_fraction": 0.9064665010402149,
+        "precision": 0.9979209170201293
+      },
+      "model": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 122683,
+        "evaluated": 122664,
+        "correct": 118760,
+        "min_support": 5,
+        "coverage": 0.6194953468291279,
+        "correct_fraction": 0.5998313037592997,
+        "precision": 0.9681732211569817
+      },
+      "joint": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 120809,
+        "evaluated": 120790,
+        "correct": 116969,
+        "min_support": 5,
+        "coverage": 0.6100324686800951,
+        "correct_fraction": 0.5907853466606731,
+        "precision": 0.9683665866379667
+      }
+    },
+    "seen": {
+      "make": {
+        "n": 190139,
+        "known": 190138,
+        "answers": 179888,
+        "evaluated": 179887,
+        "correct": 179513,
+        "min_support": 5,
+        "coverage": 0.9460868101757136,
+        "correct_fraction": 0.9441195342330307,
+        "precision": 0.9979209170201293
+      },
+      "model": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 122683,
+        "evaluated": 122664,
+        "correct": 118760,
+        "min_support": 5,
+        "coverage": 0.6452279648046955,
+        "correct_fraction": 0.6247402614482233,
+        "precision": 0.9681732211569817
+      },
+      "joint": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 120809,
+        "evaluated": 120790,
+        "correct": 116969,
+        "min_support": 5,
+        "coverage": 0.6353720173136495,
+        "correct_fraction": 0.6153186564612431,
+        "precision": 0.9683665866379667
+      }
+    },
+    "unseen": {
+      "make": {
+        "n": 7898,
+        "known": 7898,
+        "answers": 0,
+        "evaluated": 0,
+        "correct": 0,
+        "coverage": 0.0,
+        "correct_fraction": 0.0,
+        "precision": null
+      },
+      "model": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 0,
+        "evaluated": 0,
+        "correct": 0,
+        "coverage": 0.0,
+        "correct_fraction": 0.0,
+        "precision": null
+      },
+      "joint": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 0,
+        "evaluated": 0,
+        "correct": 0,
+        "coverage": 0.0,
+        "correct_fraction": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "r10": {
+    "all": {
+      "make": {
+        "n": 198037,
+        "known": 198036,
+        "answers": 191312,
+        "evaluated": 191311,
+        "correct": 190555,
+        "min_support": 5,
+        "coverage": 0.9660416992784177,
+        "correct_fraction": 0.962224040073522,
+        "precision": 0.9960483192288996
+      },
+      "model": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 122683,
+        "evaluated": 122664,
+        "correct": 118760,
+        "min_support": 5,
+        "coverage": 0.6194953468291279,
+        "correct_fraction": 0.5998313037592997,
+        "precision": 0.9681732211569817
+      },
+      "joint": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 120838,
+        "evaluated": 120819,
+        "correct": 116995,
+        "min_support": 5,
+        "coverage": 0.6101789059620172,
+        "correct_fraction": 0.5909166670875655,
+        "precision": 0.9683493490262293
+      }
+    },
+    "seen": {
+      "make": {
+        "n": 190139,
+        "known": 190138,
+        "answers": 184372,
+        "evaluated": 184371,
+        "correct": 183861,
+        "min_support": 5,
+        "coverage": 0.969669557534225,
+        "correct_fraction": 0.9669871356593632,
+        "precision": 0.9972338382934409
+      },
+      "model": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 122683,
+        "evaluated": 122664,
+        "correct": 118760,
+        "min_support": 5,
+        "coverage": 0.6452279648046955,
+        "correct_fraction": 0.6247402614482233,
+        "precision": 0.9681732211569817
+      },
+      "joint": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 120838,
+        "evaluated": 120819,
+        "correct": 116995,
+        "min_support": 5,
+        "coverage": 0.6355245373121768,
+        "correct_fraction": 0.615455430179647,
+        "precision": 0.9683493490262293
+      }
+    },
+    "unseen": {
+      "make": {
+        "n": 7898,
+        "known": 7898,
+        "answers": 6940,
+        "evaluated": 6940,
+        "correct": 6694,
+        "min_support": 5,
+        "coverage": 0.8787034692327171,
+        "correct_fraction": 0.8475563433780704,
+        "precision": 0.9645533141210375
+      },
+      "model": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 0,
+        "evaluated": 0,
+        "correct": 0,
+        "coverage": 0.0,
+        "correct_fraction": 0.0,
+        "precision": null
+      },
+      "joint": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 0,
+        "evaluated": 0,
+        "correct": 0,
+        "coverage": 0.0,
+        "correct_fraction": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "adaptive": {
+    "all": {
+      "make": {
+        "n": 198037,
+        "known": 198036,
+        "answers": 192280,
+        "evaluated": 192279,
+        "correct": 191408,
+        "min_support": 5,
+        "adaptive_answers": 968,
+        "coverage": 0.9709296747577473,
+        "correct_fraction": 0.9665313377365732,
+        "precision": 0.9954701241425221
+      },
+      "model": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 130391,
+        "evaluated": 130371,
+        "correct": 125308,
+        "min_support": 5,
+        "adaptive_answers": 7708,
+        "coverage": 0.6584173664517237,
+        "correct_fraction": 0.6329038481935865,
+        "precision": 0.9611646761933252
+      },
+      "joint": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 128570,
+        "evaluated": 128550,
+        "correct": 123566,
+        "min_support": 5,
+        "adaptive_answers": 7732,
+        "coverage": 0.649222115059307,
+        "correct_fraction": 0.6241053795917955,
+        "precision": 0.9612290937378452
+      }
+    },
+    "seen": {
+      "make": {
+        "n": 190139,
+        "known": 190138,
+        "answers": 185012,
+        "evaluated": 185011,
+        "correct": 184465,
+        "min_support": 5,
+        "adaptive_answers": 640,
+        "coverage": 0.9730355161224157,
+        "correct_fraction": 0.9701637757839043,
+        "precision": 0.997048824123971
+      },
+      "model": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 127387,
+        "evaluated": 127367,
+        "correct": 122779,
+        "min_support": 5,
+        "adaptive_answers": 4704,
+        "coverage": 0.6699677604278975,
+        "correct_fraction": 0.6458823219968963,
+        "precision": 0.9639781104995799
+      },
+      "joint": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 125566,
+        "evaluated": 125546,
+        "correct": 121038,
+        "min_support": 5,
+        "adaptive_answers": 4728,
+        "coverage": 0.660390556382436,
+        "correct_fraction": 0.6367237433914622,
+        "precision": 0.9640928424641168
+      }
+    },
+    "unseen": {
+      "make": {
+        "n": 7898,
+        "known": 7898,
+        "answers": 7268,
+        "evaluated": 7268,
+        "correct": 6943,
+        "min_support": 5,
+        "adaptive_answers": 328,
+        "coverage": 0.9202329703722462,
+        "correct_fraction": 0.8790833122309445,
+        "precision": 0.9552834342322509
+      },
+      "model": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 3004,
+        "evaluated": 3004,
+        "correct": 2529,
+        "adaptive_answers": 3004,
+        "min_support": 20,
+        "coverage": 0.3803494555583692,
+        "correct_fraction": 0.3203699011907778,
+        "precision": 0.8418774966711052
+      },
+      "joint": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 3004,
+        "evaluated": 3004,
+        "correct": 2528,
+        "adaptive_answers": 3004,
+        "min_support": 20,
+        "coverage": 0.3803494555583692,
+        "correct_fraction": 0.3202432227007854,
+        "precision": 0.8415446071904128
+      }
+    }
+  },
+  "strict": {
+    "all": {
+      "make": {
+        "n": 198037,
+        "known": 198036,
+        "answers": 192280,
+        "evaluated": 192279,
+        "correct": 191408,
+        "min_support": 5,
+        "adaptive_answers": 968,
+        "coverage": 0.9709296747577473,
+        "correct_fraction": 0.9665313377365732,
+        "precision": 0.9954701241425221
+      },
+      "model": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 120481,
+        "evaluated": 120465,
+        "correct": 116668,
+        "min_support": 5,
+        "adaptive_answers": 3433,
+        "coverage": 0.6083762125259421,
+        "correct_fraction": 0.589265060180111,
+        "precision": 0.9684804715062466
+      },
+      "joint": {
+        "n": 198037,
+        "known": 197989,
+        "answers": 118663,
+        "evaluated": 118647,
+        "correct": 114930,
+        "min_support": 5,
+        "adaptive_answers": 3456,
+        "coverage": 0.5991961098178623,
+        "correct_fraction": 0.5804867947209188,
+        "precision": 0.968671774254722
+      }
+    },
+    "seen": {
+      "make": {
+        "n": 190139,
+        "known": 190138,
+        "answers": 185012,
+        "evaluated": 185011,
+        "correct": 184465,
+        "min_support": 5,
+        "adaptive_answers": 640,
+        "coverage": 0.9730355161224157,
+        "correct_fraction": 0.9701637757839043,
+        "precision": 0.997048824123971
+      },
+      "model": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 118476,
+        "evaluated": 118460,
+        "correct": 114863,
+        "min_support": 5,
+        "adaptive_answers": 1428,
+        "coverage": 0.6231020463976354,
+        "correct_fraction": 0.6042399852705226,
+        "precision": 0.96963531993922
+      },
+      "joint": {
+        "n": 190139,
+        "known": 190095,
+        "answers": 116658,
+        "evaluated": 116642,
+        "correct": 113126,
+        "min_support": 5,
+        "adaptive_answers": 1451,
+        "coverage": 0.6135406202830561,
+        "correct_fraction": 0.5951024487756122,
+        "precision": 0.9698564839423193
+      }
+    },
+    "unseen": {
+      "make": {
+        "n": 7898,
+        "known": 7898,
+        "answers": 7268,
+        "evaluated": 7268,
+        "correct": 6943,
+        "min_support": 5,
+        "adaptive_answers": 328,
+        "coverage": 0.9202329703722462,
+        "correct_fraction": 0.8790833122309445,
+        "precision": 0.9552834342322509
+      },
+      "model": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 2005,
+        "evaluated": 2005,
+        "correct": 1805,
+        "adaptive_answers": 2005,
+        "min_support": 20,
+        "coverage": 0.25386173714864524,
+        "correct_fraction": 0.2286546744362807,
+        "precision": 0.9002493765586035
+      },
+      "joint": {
+        "n": 7898,
+        "known": 7894,
+        "answers": 2005,
+        "evaluated": 2005,
+        "correct": 1804,
+        "adaptive_answers": 2005,
+        "min_support": 20,
+        "coverage": 0.25386173714864524,
+        "correct_fraction": 0.2285279959462883,
+        "precision": 0.8997506234413966
+      }
+    }
+  }
+}

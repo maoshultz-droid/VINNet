@@ -1,0 +1,25 @@
+{
+  "manufacture_year": {
+    "cutoff": 0.95703822037617,
+    "calibration": {
+      "answers": 22371,
+      "correct": 21924,
+      "evaluable": 22370,
+      "total": 393210,
+      "known": 393197,
+      "coverage": 0.05689326314183261,
+      "precision": 0.9800625838176129,
+      "recall": 0.05575830944793577
+    },
+    "test": {
+      "answers": 7420,
+      "correct": 7152,
+      "evaluable": 7419,
+      "total": 198037,
+      "known": 198031,
+      "coverage": 0.0374677459262663,
+      "precision": 0.9640113222806308,
+      "recall": 0.03611555766521403
+    }
+  }
+}

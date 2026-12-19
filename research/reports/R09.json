@@ -1,0 +1,289 @@
+{
+  "quality": {
+    "temporal": {
+      "make": {
+        "known": 37223,
+        "answered": 35163,
+        "correct": 35088,
+        "outputs": 35163,
+        "accuracy": 0.9426429895494721,
+        "coverage": 0.9446578728205679,
+        "conditional": 0.9978670761880386
+      },
+      "model": {
+        "known": 37220,
+        "answered": 17442,
+        "correct": 17087,
+        "outputs": 17443,
+        "accuracy": 0.4590811391724879,
+        "coverage": 0.46861902203116607,
+        "conditional": 0.9796468294920307
+      },
+      "body": {
+        "known": 37221,
+        "answered": 20435,
+        "correct": 20246,
+        "outputs": 20436,
+        "accuracy": 0.5439402487842885,
+        "coverage": 0.549018027457618,
+        "conditional": 0.9907511622216785
+      },
+      "fuel": {
+        "known": 37207,
+        "answered": 11244,
+        "correct": 11087,
+        "outputs": 11245,
+        "accuracy": 0.29798156260918646,
+        "coverage": 0.3022011986991695,
+        "conditional": 0.986036997509783
+      },
+      "manufacturer": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 26605,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "year": {
+        "known": 37223,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "conditional": null
+      },
+      "generation": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "engine_code": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "displacement_cc": {
+        "known": 34481,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "conditional": null
+      },
+      "power_kw": {
+        "known": 21836,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "conditional": null
+      },
+      "transmission": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "drive": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "trim": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "options": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "intended_market": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      }
+    },
+    "unseen": {
+      "make": {
+        "known": 5201,
+        "answered": 4434,
+        "correct": 4388,
+        "outputs": 4434,
+        "accuracy": 0.8436839069409728,
+        "coverage": 0.8525283599307826,
+        "conditional": 0.9896256202074876
+      },
+      "model": {
+        "known": 5200,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "conditional": null
+      },
+      "body": {
+        "known": 5201,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "conditional": null
+      },
+      "fuel": {
+        "known": 5200,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "conditional": null
+      },
+      "manufacturer": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 3788,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "year": {
+        "known": 5201,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "conditional": null
+      },
+      "generation": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "engine_code": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "displacement_cc": {
+        "known": 4811,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "conditional": null
+      },
+      "power_kw": {
+        "known": 3163,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "conditional": null
+      },
+      "transmission": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "drive": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "trim": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "options": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      },
+      "intended_market": {
+        "known": 0,
+        "answered": 0,
+        "correct": 0,
+        "outputs": 0,
+        "accuracy": null,
+        "coverage": null,
+        "conditional": null
+      }
+    }
+  },
+  "latency": {
+    "n": 42424,
+    "peak_KiB": 14848,
+    "p50_ms": 0.027563,
+    "p95_ms": 0.10319,
+    "p99_ms": 0.332199
+  },
+  "bytes": {
+    "rules.db": 1130496,
+    "wmi.db": 1708032
+  }
+}

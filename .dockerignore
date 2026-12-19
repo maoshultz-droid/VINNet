@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!pyproject.toml
+!research/
+!research/*.py
+!research/vinnet.html

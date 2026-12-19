@@ -1,0 +1,20 @@
+services:
+  vinnet:
+    build: .
+    ports:
+      - "127.0.0.1:${VINNET_PORT:-3020}:3018"
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - type: bind
+        source: ./data/staging/runtime/processed
+        target: /app/data/processed
+        read_only: true
+        bind:
+          create_host_path: false
+      - feedback:/app/data/reports
+volumes:
+  feedback:

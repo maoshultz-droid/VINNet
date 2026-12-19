@@ -1,0 +1,989 @@
+{
+  "target": 0.9794044568677692,
+  "allowed": [
+    "exact/4/4",
+    "backoff/3/4",
+    "exact/3/4",
+    "exact/4/3",
+    "backoff/1/4",
+    "exact/2/4",
+    "backoff/2/4",
+    "exact/3/3",
+    "exact/3/2",
+    "exact/2/2",
+    "exact/4/2",
+    "exact/4/1",
+    "exact/4/0",
+    "exact/3/1",
+    "backoff/4/4",
+    "exact/0/4",
+    "exact/2/0",
+    "exact/2/1",
+    "backoff/3/3",
+    "exact/3/0",
+    "exact/1/0",
+    "backoff/3/1"
+  ],
+  "calibration": {
+    "make": {
+      "seen/exact/1/4": {
+        "n": 20439,
+        "correct": 20400,
+        "paired": 20427,
+        "joint": 11995
+      },
+      "seen/exact/0/4": {
+        "n": 8960,
+        "correct": 8953,
+        "paired": 8952,
+        "joint": 6627
+      },
+      "seen/exact/3/4": {
+        "n": 73820,
+        "correct": 73764,
+        "paired": 73774,
+        "joint": 52079
+      },
+      "seen/exact/2/4": {
+        "n": 34526,
+        "correct": 34401,
+        "paired": 34508,
+        "joint": 22414
+      },
+      "seen/WMI/4/4": {
+        "n": 2756,
+        "correct": 2756,
+        "paired": 2755,
+        "joint": 1230
+      },
+      "novel/WMI/4/4": {
+        "n": 4026,
+        "correct": 3598,
+        "paired": 4023,
+        "joint": 405
+      },
+      "novel/WMI/4/3": {
+        "n": 4155,
+        "correct": 4135,
+        "paired": 4151,
+        "joint": 1941
+      },
+      "seen/WMI/4/3": {
+        "n": 3500,
+        "correct": 3296,
+        "paired": 3499,
+        "joint": 987
+      },
+      "seen/WMI/2/1": {
+        "n": 5,
+        "correct": 5,
+        "paired": 5,
+        "joint": 2
+      },
+      "seen/WMI/1/4": {
+        "n": 168,
+        "correct": 163,
+        "paired": 168,
+        "joint": 0
+      },
+      "novel/backoff/4/4": {
+        "n": 81,
+        "correct": 78,
+        "paired": 81,
+        "joint": 28
+      },
+      "novel/backoff/2/4": {
+        "n": 90,
+        "correct": 89,
+        "paired": 90,
+        "joint": 12
+      },
+      "novel/backoff/1/4": {
+        "n": 42,
+        "correct": 30,
+        "paired": 42,
+        "joint": 6
+      },
+      "seen/exact/4/4": {
+        "n": 201627,
+        "correct": 201617,
+        "paired": 201556,
+        "joint": 129023
+      },
+      "seen/backoff/3/4": {
+        "n": 79,
+        "correct": 79,
+        "paired": 79,
+        "joint": 39
+      },
+      "seen/backoff/4/4": {
+        "n": 222,
+        "correct": 222,
+        "paired": 222,
+        "joint": 204
+      },
+      "seen/backoff/4/3": {
+        "n": 102,
+        "correct": 97,
+        "paired": 102,
+        "joint": 58
+      },
+      "seen/backoff/1/4": {
+        "n": 32,
+        "correct": 32,
+        "paired": 32,
+        "joint": 3
+      },
+      "seen/exact/2/0": {
+        "n": 63,
+        "correct": 63,
+        "paired": 63,
+        "joint": 14
+      },
+      "seen/exact/3/2": {
+        "n": 194,
+        "correct": 189,
+        "paired": 193,
+        "joint": 100
+      },
+      "novel/backoff/4/3": {
+        "n": 44,
+        "correct": 43,
+        "paired": 44,
+        "joint": 9
+      },
+      "seen/exact/4/3": {
+        "n": 17664,
+        "correct": 17639,
+        "paired": 17657,
+        "joint": 8378
+      },
+      "seen/backoff/2/4": {
+        "n": 60,
+        "correct": 60,
+        "paired": 60,
+        "joint": 39
+      },
+      "seen/backoff/3/3": {
+        "n": 4,
+        "correct": 2,
+        "paired": 4,
+        "joint": 0
+      },
+      "seen/exact/3/3": {
+        "n": 1178,
+        "correct": 1121,
+        "paired": 1178,
+        "joint": 587
+      },
+      "seen/exact/3/1": {
+        "n": 256,
+        "correct": 246,
+        "paired": 256,
+        "joint": 148
+      },
+      "seen/backoff/3/1": {
+        "n": 1,
+        "correct": 1,
+        "paired": 1,
+        "joint": 0
+      },
+      "seen/WMI/2/4": {
+        "n": 181,
+        "correct": 181,
+        "paired": 181,
+        "joint": 25
+      },
+      "novel/WMI/3/4": {
+        "n": 213,
+        "correct": 213,
+        "paired": 213,
+        "joint": 96
+      },
+      "seen/WMI/3/4": {
+        "n": 331,
+        "correct": 331,
+        "paired": 330,
+        "joint": 209
+      },
+      "novel/WMI/2/4": {
+        "n": 167,
+        "correct": 167,
+        "paired": 167,
+        "joint": 20
+      },
+      "seen/WMI/3/3": {
+        "n": 78,
+        "correct": 76,
+        "paired": 78,
+        "joint": 5
+      },
+      "novel/WMI/3/3": {
+        "n": 84,
+        "correct": 84,
+        "paired": 84,
+        "joint": 32
+      },
+      "novel/WMI/3/2": {
+        "n": 16,
+        "correct": 16,
+        "paired": 16,
+        "joint": 3
+      },
+      "seen/WMI/3/2": {
+        "n": 6,
+        "correct": 6,
+        "paired": 6,
+        "joint": 5
+      },
+      "seen/WMI/4/2": {
+        "n": 194,
+        "correct": 171,
+        "paired": 194,
+        "joint": 71
+      },
+      "novel/WMI/4/2": {
+        "n": 243,
+        "correct": 239,
+        "paired": 240,
+        "joint": 187
+      },
+      "novel/backoff/3/4": {
+        "n": 86,
+        "correct": 79,
+        "paired": 86,
+        "joint": 0
+      },
+      "novel/WMI/1/4": {
+        "n": 79,
+        "correct": 78,
+        "paired": 79,
+        "joint": 0
+      },
+      "novel/WMI/0/4": {
+        "n": 28,
+        "correct": 27,
+        "paired": 28,
+        "joint": 0
+      },
+      "seen/WMI/0/4": {
+        "n": 22,
+        "correct": 22,
+        "paired": 22,
+        "joint": 0
+      },
+      "seen/exact/2/1": {
+        "n": 227,
+        "correct": 223,
+        "paired": 227,
+        "joint": 117
+      },
+      "novel/WMI/4/1": {
+        "n": 104,
+        "correct": 29,
+        "paired": 104,
+        "joint": 16
+      },
+      "seen/WMI/4/1": {
+        "n": 98,
+        "correct": 82,
+        "paired": 98,
+        "joint": 0
+      },
+      "novel/WMI/3/1": {
+        "n": 24,
+        "correct": 2,
+        "paired": 24,
+        "joint": 0
+      },
+      "seen/WMI/3/1": {
+        "n": 68,
+        "correct": 66,
+        "paired": 68,
+        "joint": 0
+      },
+      "novel/WMI/4/0": {
+        "n": 46,
+        "correct": 36,
+        "paired": 46,
+        "joint": 6
+      },
+      "seen/WMI/4/0": {
+        "n": 718,
+        "correct": 711,
+        "paired": 718,
+        "joint": 14
+      },
+      "seen/WMI/2/0": {
+        "n": 1,
+        "correct": 1,
+        "paired": 1,
+        "joint": 1
+      },
+      "seen/backoff/2/1": {
+        "n": 6,
+        "correct": 6,
+        "paired": 6,
+        "joint": 0
+      },
+      "seen/exact/1/0": {
+        "n": 176,
+        "correct": 150,
+        "paired": 176,
+        "joint": 131
+      },
+      "novel/WMI/2/2": {
+        "n": 2,
+        "correct": 2,
+        "paired": 2,
+        "joint": 0
+      },
+      "seen/exact/2/2": {
+        "n": 275,
+        "correct": 274,
+        "paired": 275,
+        "joint": 81
+      },
+      "seen/exact/4/0": {
+        "n": 948,
+        "correct": 926,
+        "paired": 948,
+        "joint": 398
+      },
+      "seen/exact/4/2": {
+        "n": 2286,
+        "correct": 2215,
+        "paired": 2286,
+        "joint": 1530
+      },
+      "seen/exact/4/1": {
+        "n": 758,
+        "correct": 735,
+        "paired": 757,
+        "joint": 0
+      },
+      "seen/exact/3/0": {
+        "n": 100,
+        "correct": 84,
+        "paired": 100,
+        "joint": 57
+      },
+      "seen/backoff/3/0": {
+        "n": 11,
+        "correct": 10,
+        "paired": 11,
+        "joint": 2
+      },
+      "seen/backoff/2/2": {
+        "n": 6,
+        "correct": 6,
+        "paired": 6,
+        "joint": 2
+      },
+      "novel/WMI/1/0": {
+        "n": 11,
+        "correct": 11,
+        "paired": 11,
+        "joint": 0
+      },
+      "seen/WMI/1/0": {
+        "n": 13,
+        "correct": 13,
+        "paired": 13,
+        "joint": 0
+      },
+      "seen/WMI/3/0": {
+        "n": 8,
+        "correct": 7,
+        "paired": 8,
+        "joint": 0
+      },
+      "novel/WMI/3/0": {
+        "n": 9,
+        "correct": 8,
+        "paired": 9,
+        "joint": 0
+      },
+      "novel/backoff/4/1": {
+        "n": 24,
+        "correct": 3,
+        "paired": 24,
+        "joint": 0
+      },
+      "novel/backoff/3/2": {
+        "n": 18,
+        "correct": 3,
+        "paired": 18,
+        "joint": 0
+      },
+      "seen/backoff/3/2": {
+        "n": 4,
+        "correct": 2,
+        "paired": 4,
+        "joint": 0
+      },
+      "seen/backoff/4/1": {
+        "n": 12,
+        "correct": 10,
+        "paired": 12,
+        "joint": 0
+      },
+      "seen/backoff/4/0": {
+        "n": 250,
+        "correct": 227,
+        "paired": 250,
+        "joint": 9
+      },
+      "novel/backoff/2/2": {
+        "n": 4,
+        "correct": 3,
+        "paired": 4,
+        "joint": 1
+      },
+      "novel/WMI/2/0": {
+        "n": 2,
+        "correct": 2,
+        "paired": 2,
+        "joint": 0
+      },
+      "novel/backoff/4/0": {
+        "n": 7,
+        "correct": 7,
+        "paired": 7,
+        "joint": 0
+      },
+      "seen/backoff/4/2": {
+        "n": 75,
+        "correct": 66,
+        "paired": 75,
+        "joint": 41
+      },
+      "novel/backoff/1/0": {
+        "n": 4,
+        "correct": 0,
+        "paired": 4,
+        "joint": 0
+      },
+      "novel/backoff/4/2": {
+        "n": 11,
+        "correct": 11,
+        "paired": 11,
+        "joint": 0
+      },
+      "novel/backoff/3/3": {
+        "n": 1,
+        "correct": 0,
+        "paired": 1,
+        "joint": 0
+      },
+      "novel/backoff/2/1": {
+        "n": 20,
+        "correct": 14,
+        "paired": 20,
+        "joint": 0
+      },
+      "seen/backoff/2/0": {
+        "n": 2,
+        "correct": 0,
+        "paired": 2,
+        "joint": 0
+      }
+    },
+    "model": {
+      "seen/exact/3/4": {
+        "n": 36444,
+        "correct": 35946,
+        "paired": 36388,
+        "joint": 35883
+      },
+      "seen/exact/2/4": {
+        "n": 17922,
+        "correct": 17437,
+        "paired": 17904,
+        "joint": 17415
+      },
+      "seen/exact/1/4": {
+        "n": 13690,
+        "correct": 10957,
+        "paired": 13673,
+        "joint": 10939
+      },
+      "seen/exact/3/3": {
+        "n": 7667,
+        "correct": 7429,
+        "paired": 7657,
+        "joint": 7415
+      },
+      "seen/exact/0/4": {
+        "n": 7422,
+        "correct": 6586,
+        "paired": 7421,
+        "joint": 6584
+      },
+      "seen/backoff/4/3": {
+        "n": 1232,
+        "correct": 1066,
+        "paired": 1232,
+        "joint": 1066
+      },
+      "seen/exact/2/0": {
+        "n": 1017,
+        "correct": 941,
+        "paired": 1009,
+        "joint": 935
+      },
+      "novel/backoff/4/3": {
+        "n": 237,
+        "correct": 191,
+        "paired": 237,
+        "joint": 191
+      },
+      "seen/backoff/3/4": {
+        "n": 601,
+        "correct": 588,
+        "paired": 601,
+        "joint": 585
+      },
+      "seen/backoff/3/1": {
+        "n": 149,
+        "correct": 123,
+        "paired": 149,
+        "joint": 123
+      },
+      "novel/backoff/3/4": {
+        "n": 663,
+        "correct": 571,
+        "paired": 663,
+        "joint": 571
+      },
+      "seen/exact/2/1": {
+        "n": 1748,
+        "correct": 1658,
+        "paired": 1748,
+        "joint": 1657
+      },
+      "seen/backoff/1/4": {
+        "n": 215,
+        "correct": 207,
+        "paired": 215,
+        "joint": 207
+      },
+      "novel/backoff/2/1": {
+        "n": 2,
+        "correct": 1,
+        "paired": 2,
+        "joint": 1
+      },
+      "seen/backoff/4/0": {
+        "n": 1748,
+        "correct": 1567,
+        "paired": 1748,
+        "joint": 1567
+      },
+      "seen/exact/4/0": {
+        "n": 16077,
+        "correct": 15125,
+        "paired": 12989,
+        "joint": 12273
+      },
+      "seen/exact/4/4": {
+        "n": 50722,
+        "correct": 50246,
+        "paired": 50722,
+        "joint": 50214
+      },
+      "seen/exact/3/1": {
+        "n": 2207,
+        "correct": 2068,
+        "paired": 2207,
+        "joint": 2064
+      },
+      "seen/exact/2/2": {
+        "n": 1552,
+        "correct": 1472,
+        "paired": 1549,
+        "joint": 1469
+      },
+      "seen/exact/4/3": {
+        "n": 60869,
+        "correct": 59843,
+        "paired": 60401,
+        "joint": 59358
+      },
+      "seen/exact/3/2": {
+        "n": 3655,
+        "correct": 3545,
+        "paired": 3655,
+        "joint": 3543
+      },
+      "seen/exact/4/2": {
+        "n": 14426,
+        "correct": 13781,
+        "paired": 14426,
+        "joint": 13781
+      },
+      "seen/backoff/3/2": {
+        "n": 82,
+        "correct": 71,
+        "paired": 82,
+        "joint": 71
+      },
+      "seen/exact/4/1": {
+        "n": 3212,
+        "correct": 3040,
+        "paired": 3212,
+        "joint": 3040
+      },
+      "seen/backoff/4/2": {
+        "n": 1145,
+        "correct": 879,
+        "paired": 1145,
+        "joint": 879
+      },
+      "seen/backoff/2/0": {
+        "n": 120,
+        "correct": 108,
+        "paired": 120,
+        "joint": 108
+      },
+      "seen/backoff/4/4": {
+        "n": 409,
+        "correct": 405,
+        "paired": 409,
+        "joint": 402
+      },
+      "novel/backoff/4/4": {
+        "n": 1276,
+        "correct": 1215,
+        "paired": 1276,
+        "joint": 1215
+      },
+      "seen/backoff/2/4": {
+        "n": 444,
+        "correct": 430,
+        "paired": 383,
+        "joint": 375
+      },
+      "novel/backoff/2/4": {
+        "n": 195,
+        "correct": 184,
+        "paired": 195,
+        "joint": 184
+      },
+      "seen/exact/1/0": {
+        "n": 699,
+        "correct": 660,
+        "paired": 699,
+        "joint": 660
+      },
+      "novel/backoff/3/2": {
+        "n": 16,
+        "correct": 15,
+        "paired": 16,
+        "joint": 15
+      },
+      "seen/backoff/4/1": {
+        "n": 1187,
+        "correct": 527,
+        "paired": 1187,
+        "joint": 527
+      },
+      "seen/exact/3/0": {
+        "n": 2533,
+        "correct": 2250,
+        "paired": 2520,
+        "joint": 2238
+      },
+      "novel/backoff/4/1": {
+        "n": 50,
+        "correct": 13,
+        "paired": 50,
+        "joint": 13
+      },
+      "seen/backoff/3/3": {
+        "n": 251,
+        "correct": 232,
+        "paired": 247,
+        "joint": 232
+      },
+      "seen/backoff/3/0": {
+        "n": 972,
+        "correct": 824,
+        "paired": 972,
+        "joint": 824
+      },
+      "novel/backoff/2/2": {
+        "n": 182,
+        "correct": 181,
+        "paired": 182,
+        "joint": 181
+      },
+      "seen/backoff/2/2": {
+        "n": 70,
+        "correct": 62,
+        "paired": 70,
+        "joint": 62
+      },
+      "novel/backoff/4/0": {
+        "n": 25,
+        "correct": 24,
+        "paired": 25,
+        "joint": 24
+      },
+      "seen/backoff/2/1": {
+        "n": 75,
+        "correct": 69,
+        "paired": 75,
+        "joint": 69
+      },
+      "novel/backoff/3/0": {
+        "n": 106,
+        "correct": 83,
+        "paired": 106,
+        "joint": 83
+      },
+      "seen/backoff/1/0": {
+        "n": 62,
+        "correct": 60,
+        "paired": 62,
+        "joint": 60
+      },
+      "novel/backoff/4/2": {
+        "n": 68,
+        "correct": 61,
+        "paired": 68,
+        "joint": 61
+      },
+      "novel/backoff/1/4": {
+        "n": 139,
+        "correct": 139,
+        "paired": 139,
+        "joint": 139
+      },
+      "novel/backoff/3/3": {
+        "n": 65,
+        "correct": 49,
+        "paired": 64,
+        "joint": 49
+      },
+      "novel/backoff/1/0": {
+        "n": 8,
+        "correct": 6,
+        "paired": 8,
+        "joint": 6
+      },
+      "novel/backoff/2/0": {
+        "n": 44,
+        "correct": 8,
+        "paired": 44,
+        "joint": 8
+      },
+      "novel/backoff/3/1": {
+        "n": 33,
+        "correct": 21,
+        "paired": 33,
+        "joint": 21
+      }
+    }
+  },
+  "tune": {
+    "exact/3/4": {
+      "n": 32338,
+      "correct": 32062,
+      "paired": 32285,
+      "joint": 32004
+    },
+    "exact/2/4": {
+      "n": 14664,
+      "correct": 14494,
+      "paired": 14644,
+      "joint": 14471
+    },
+    "exact/0/4": {
+      "n": 5013,
+      "correct": 4744,
+      "paired": 5010,
+      "joint": 4738
+    },
+    "exact/1/4": {
+      "n": 8738,
+      "correct": 7800,
+      "paired": 8728,
+      "joint": 7790
+    },
+    "exact/3/3": {
+      "n": 7193,
+      "correct": 7038,
+      "paired": 7184,
+      "joint": 7025
+    },
+    "backoff/4/3": {
+      "n": 912,
+      "correct": 798,
+      "paired": 908,
+      "joint": 795
+    },
+    "exact/2/0": {
+      "n": 901,
+      "correct": 851,
+      "paired": 898,
+      "joint": 848
+    },
+    "backoff/2/2": {
+      "n": 87,
+      "correct": 83,
+      "paired": 87,
+      "joint": 83
+    },
+    "exact/2/1": {
+      "n": 1065,
+      "correct": 1004,
+      "paired": 1065,
+      "joint": 1004
+    },
+    "backoff/1/4": {
+      "n": 180,
+      "correct": 178,
+      "paired": 180,
+      "joint": 178
+    },
+    "backoff/2/1": {
+      "n": 70,
+      "correct": 66,
+      "paired": 70,
+      "joint": 66
+    },
+    "backoff/4/0": {
+      "n": 1584,
+      "correct": 1404,
+      "paired": 1584,
+      "joint": 1404
+    },
+    "exact/4/0": {
+      "n": 15169,
+      "correct": 14411,
+      "paired": 12142,
+      "joint": 11574
+    },
+    "exact/4/4": {
+      "n": 43676,
+      "correct": 43583,
+      "paired": 43676,
+      "joint": 43557
+    },
+    "exact/3/1": {
+      "n": 1596,
+      "correct": 1519,
+      "paired": 1596,
+      "joint": 1518
+    },
+    "exact/2/2": {
+      "n": 1157,
+      "correct": 1117,
+      "paired": 1157,
+      "joint": 1117
+    },
+    "backoff/3/4": {
+      "n": 437,
+      "correct": 434,
+      "paired": 437,
+      "joint": 434
+    },
+    "exact/4/3": {
+      "n": 56679,
+      "correct": 56100,
+      "paired": 56231,
+      "joint": 55621
+    },
+    "exact/3/2": {
+      "n": 3401,
+      "correct": 3306,
+      "paired": 3401,
+      "joint": 3304
+    },
+    "exact/4/2": {
+      "n": 12292,
+      "correct": 11859,
+      "paired": 12292,
+      "joint": 11859
+    },
+    "backoff/3/2": {
+      "n": 85,
+      "correct": 74,
+      "paired": 85,
+      "joint": 74
+    },
+    "exact/1/0": {
+      "n": 400,
+      "correct": 363,
+      "paired": 400,
+      "joint": 363
+    },
+    "exact/4/1": {
+      "n": 3278,
+      "correct": 3128,
+      "paired": 3278,
+      "joint": 3128
+    },
+    "backoff/4/2": {
+      "n": 585,
+      "correct": 424,
+      "paired": 585,
+      "joint": 424
+    },
+    "backoff/2/0": {
+      "n": 114,
+      "correct": 88,
+      "paired": 114,
+      "joint": 88
+    },
+    "backoff/4/4": {
+      "n": 844,
+      "correct": 803,
+      "paired": 844,
+      "joint": 802
+    },
+    "backoff/2/4": {
+      "n": 384,
+      "correct": 377,
+      "paired": 360,
+      "joint": 353
+    },
+    "backoff/4/1": {
+      "n": 671,
+      "correct": 275,
+      "paired": 671,
+      "joint": 275
+    },
+    "exact/3/0": {
+      "n": 2141,
+      "correct": 1959,
+      "paired": 2129,
+      "joint": 1946
+    },
+    "backoff/3/3": {
+      "n": 172,
+      "correct": 161,
+      "paired": 171,
+      "joint": 160
+    },
+    "backoff/3/0": {
+      "n": 758,
+      "correct": 675,
+      "paired": 758,
+      "joint": 675
+    },
+    "backoff/1/0": {
+      "n": 69,
+      "correct": 62,
+      "paired": 69,
+      "joint": 62
+    },
+    "backoff/3/1": {
+      "n": 101,
+      "correct": 91,
+      "paired": 101,
+      "joint": 91
+    }
+  }
+}

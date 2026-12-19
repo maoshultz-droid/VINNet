@@ -1,0 +1,80 @@
+{
+  "revision": "7621778ef772ff9076c3d90befdbe4ea7001725a",
+  "manifest": {
+    "schema_version": 1,
+    "snapshot_id": "ua_mvs_groups-v1-c08990fc892e8210",
+    "source_id": "ua_mvs_groups",
+    "source_revision": "c08990fc892e8210f5877494b9b968f7ec7d574d542698ded3049449a485c77e",
+    "url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
+    "license_url": "https://zakon.rada.gov.ua/laws/show/2939-17/print",
+    "attribution": "\u041c\u0412\u0421 \u0423\u043a\u0440\u0430\u0457\u043d\u0438, \u0412\u0456\u0434\u043e\u043c\u043e\u0441\u0442\u0456 \u043f\u0440\u043e \u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u043d\u0456 \u0437\u0430\u0441\u043e\u0431\u0438 \u0442\u0430 \u0457\u0445 \u0432\u043b\u0430\u0441\u043d\u0438\u043a\u0456\u0432. CC BY. VINNet derived technical groups from 2021\u20132024. At least 20 distinct vehicles per group. Source https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
+    "rights_review": {
+      "research": "permitted",
+      "training": "uncertain",
+      "redistribution": "permitted"
+    },
+    "split": "catalog_only",
+    "identifier_type": "aggregate_catalog",
+    "destination": "Mao2/VINNet-Datasets",
+    "prefix": "catalogs/models/ua_mvs_groups-v1-c08990fc892e8210",
+    "created_utc": "2026-12-15T22:59:17.038497+00:00",
+    "builder_commit": "e4cd674ed16dffcf7851619a69ce93f9a460ebe8",
+    "registration_market": "UA",
+    "production_country": null,
+    "intended_market": null,
+    "evidence": "catalog_compatible",
+    "confidence": "direct transcription only",
+    "field_sources": {
+      "segment": "KIND,TOTAL_WEIGHT",
+      "make": "BRAND",
+      "model": "MODEL",
+      "body": "BODY",
+      "fuel": "FUEL",
+      "cc": "CAPACITY",
+      "manufacture_year": "MAKE_YEAR",
+      "vehicles": "count distinct screened vehicles with consensus make/model/segment"
+    },
+    "inputs": {
+      "c5cb530d-0533-40be-b9ad-f03e06c94b10": "ec862840d31581d29b7c811eeb14fbf33b0859b0939ad23f396c10ec6a09a609",
+      "b1bcb4a9-8e60-4a1c-91c0-00faae008816": "0ffb0276f33fa9981059a9c2e4e49b380e7c2f3ee88923a88661cd0272ff1df0",
+      "c3a12388-55c2-4546-8b71-b4b7ff0d8b16": "2e13cd2c0a3b42288a7735d32e464c3a13ac7140f144df81882e05d38ed4a0ce",
+      "c3ffecc4-bb5c-4102-b761-6dcfeb60b4fe": "2caffbd9c8f383a258f76902551261bac34114ddc2172c521bfc5611f8e82cc5"
+    },
+    "columns": [
+      "segment",
+      "make",
+      "model",
+      "body",
+      "fuel",
+      "cc",
+      "manufacture_year",
+      "vehicles"
+    ],
+    "type": "string",
+    "year_semantics": "year of manufacture",
+    "input_bytes": 1971943,
+    "input_rows": 28120,
+    "row_count": 28120,
+    "distinct_make_labels": 115,
+    "distinct_make_model_pairs": 1785,
+    "ambiguous_pairs": 1049,
+    "nonempty": {
+      "segment": 28120,
+      "make": 28120,
+      "model": 28120,
+      "body": 28054,
+      "fuel": 27209,
+      "cc": 27524,
+      "manufacture_year": 28120,
+      "vehicles": 28120
+    },
+    "files": [
+      {
+        "name": "part-00000.parquet",
+        "bytes": 97152,
+        "sha256": "0265751a4f17e717905905b22866e71c443c789fc493a10f6d87e811d3a8f848",
+        "rows": 28120
+      }
+    ]
+  }
+}

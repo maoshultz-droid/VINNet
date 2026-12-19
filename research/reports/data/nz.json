@@ -1,0 +1,26 @@
+{
+  "url": "https://hub.arcgis.com/api/v3/datasets/7b4df667d5014f1a93e6050b31d18407_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1",
+  "split": "nz_holdout",
+  "method": "first complete lines, nonrandom",
+  "bytes": 8388468,
+  "sha256": "883b01e92405544efb955fad87bc35c3439102b0e0d8605482cbde13942b83c7",
+  "rows": 44227,
+  "valid_length_charset_no_XXXX": 9149,
+  "unique_vin11": 4843,
+  "families8": 2231,
+  "wmis": 120,
+  "makes": 338,
+  "pairs": 8979,
+  "nonempty": {
+    "MAKE": 44227,
+    "MODEL": 39795,
+    "VIN11": 9168,
+    "CHASSIS7": 19573,
+    "BODY_TYPE": 44227,
+    "CC_RATING": 44227,
+    "GROSS_VEHICLE_MASS": 44227,
+    "POWER_RATING": 44227,
+    "MOTIVE_POWER": 16289,
+    "TRANSMISSION_TYPE": 2523
+  }
+}

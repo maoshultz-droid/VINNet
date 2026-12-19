@@ -1,0 +1,1204 @@
+{
+  "schema_version": "0.3",
+  "last_reviewed_utc": "2026-12-16",
+  "sources": [
+    {
+      "source_id": "ua_mvs",
+      "name": "Ukraine MVS vehicle register",
+      "publisher": "МВС України",
+      "jurisdiction": "UA",
+      "url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
+      "identifier_type": "full_vin",
+      "evidence_state": "measured_full",
+      "has_individual_full_vin": true,
+      "schema_fields": [
+        "VIN",
+        "BRAND",
+        "MODEL",
+        "MAKE_YEAR",
+        "BODY",
+        "FUEL",
+        "CAPACITY"
+      ],
+      "novelty_priority": 4,
+      "next_step": "Review identifiable VIN transfers separately. Only derived group totals approved.",
+      "rights_evidence_url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
+      "verification": {
+        "method": "project R10 full local streaming audit",
+        "detail": "R10 verified 5,238,714 unique screened VIN keys from 2021-2026 records; 4,200,463 train, owner and personal fields excluded",
+        "inventory": "16/16 R10 ids, sizes and last_modified match CKAN, CC BY. No cloud VIN clearance.",
+        "refresh": "Six annual ZIP SHA pins replayed, 5238714 unique through June 2026. No individual cloud upload.",
+        "legal_sources": [
+          "https://zakon.rada.gov.ua/laws/show/2939-17/print",
+          "https://zakon.rada.gov.ua/laws/show/2297-17/print",
+          "https://huggingface.co/terms-of-service"
+        ]
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "permitted",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "cars_com_listings",
+      "name": "Cars.com listings hosted on Hugging Face",
+      "publisher": "KTHESAT / upstream Cars.com",
+      "jurisdiction": "US",
+      "url": "https://huggingface.co/datasets/KTHESAT/usa-used-car-market-cars-com",
+      "identifier_type": "full_vin",
+      "evidence_state": "measured_full",
+      "has_individual_full_vin": true,
+      "schema_fields": [
+        "vin",
+        "make",
+        "model",
+        "year",
+        "trim",
+        "engine",
+        "drivetrain"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Require documented upstream permission before further collection, training or transfer",
+      "verification": {
+        "method": "project R02 full parquet audit",
+        "detail": "R02 1,600,411 distinct syntactically valid VIN; overlapping trim/engine labels observed",
+        "terms": "Cars.com prohibits automated scraping. Archive grant unverified."
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "restricted",
+        "redistribution": "restricted"
+      },
+      "rights_evidence_url": "https://www.cars.com/about/terms/"
+    },
+    {
+      "source_id": "drom_listings",
+      "name": "Drom resale archive hosted on Hugging Face",
+      "publisher": "zavzyatiy / upstream Drom",
+      "jurisdiction": "RU/CIS",
+      "url": "https://huggingface.co/datasets/zavzyatiy/cars_from_drom.ru_archive_2007-2025",
+      "identifier_type": "mixed",
+      "evidence_state": "verified_sample",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "VIN",
+        "Комплектация",
+        "Название машины",
+        "Год",
+        "Номер кузова"
+      ],
+      "novelty_priority": 1,
+      "next_step": "Require documented upstream permission before further collection, training or transfer",
+      "verification": {
+        "method": "project R11 nonrandom sampled CSV windows",
+        "detail": "R11 sampled 46,326 records in 5 byte windows: 427 masked VIN; zero full 17-char matches",
+        "terms": "Drom sections 5-6 require written consent for automated extraction and reuse"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "restricted",
+        "redistribution": "restricted"
+      },
+      "rights_evidence_url": "https://www.drom.ru/about/reprint"
+    },
+    {
+      "source_id": "nzta_fleet",
+      "name": "NZ vehicle fleet open data",
+      "publisher": "NZ Transport Agency Waka Kotahi",
+      "jurisdiction": "NZ",
+      "url": "https://nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets",
+      "identifier_type": "vin11",
+      "evidence_state": "verified_sample",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "VIN first 11",
+        "chassis first 7",
+        "make",
+        "model",
+        "vehicle facts"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Keep separate for independent evaluation",
+      "rights_evidence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "verification": {
+        "method": "first complete lines, nonrandom",
+        "rows": 44227,
+        "sample_sha256": "883b01e92405544efb955fad87bc35c3439102b0e0d8605482cbde13942b83c7",
+        "vin11": 4843
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "permitted",
+        "redistribution": "permitted"
+      },
+      "csv_url": "https://hub.arcgis.com/api/v3/datasets/7b4df667d5014f1a93e6050b31d18407_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1",
+      "reserved_split": "nz_holdout"
+    },
+    {
+      "source_id": "us_vpic",
+      "name": "NHTSA vPIC offline decoding database",
+      "publisher": "NHTSA",
+      "jurisdiction": "US",
+      "url": "https://vpic.nhtsa.dot.gov/Downloads",
+      "identifier_type": "vin_pattern",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "VIN decoding rules",
+        "manufacturer",
+        "pattern",
+        "vehicle variables"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Review derived rule rights and validate candidate decoding",
+      "verification": {
+        "method": "official downloads webpage and R14",
+        "detail": "Official v4.12 update 2026-12-12; PostgreSQL custom zip 68.0 MB, plain zip 73.2 MB; database limited to decoding; R14 old subset 595,808 patterns",
+        "r14_reproduced": 595808,
+        "extra_candidates": 41169,
+        "kw_hp_consistency": {
+          "unmatched": 5657,
+          "review": 247,
+          "within_tolerance": 3569
+        }
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "sha256": "53ddb895add3fa4224db580c34dc7163197b44ccadaefc7d22cd539d74ddb2ef"
+    },
+    {
+      "source_id": "uk_dft_vehicle_stats",
+      "name": "DfT DVLA UK vehicle licensing data CSV",
+      "publisher": "UK DfT and DVLA",
+      "jurisdiction": "GB",
+      "url": "https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files",
+      "identifier_type": "aggregate_catalog",
+      "evidence_state": "measured_full",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "BodyType",
+        "Make",
+        "GenModel",
+        "Model",
+        "Fuel",
+        "EngineSizeSimple",
+        "EngineSizeDesc",
+        "2025",
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Evaluate model aliases and engine bands",
+      "rights_evidence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "verification": {
+        "method": "Full df_VEH0270 CSV, 91580 groups, first registrations by year"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "permitted",
+        "redistribution": "permitted"
+      },
+      "sample_url": "https://assets.publishing.service.gov.uk/media/69ef3ecf9ca985145673b9ec/df_VEH0270.csv",
+      "sha256": "f01052526011cdf21fc78001c5a34e58924950664e5789f767842b277f78014a"
+    },
+    {
+      "source_id": "uk_dvla_bulk",
+      "name": "DVLA bulk vehicle identifying data access process",
+      "publisher": "UK DVLA",
+      "jurisdiction": "GB",
+      "url": "https://www.gov.uk/government/publications/bulk-data-set-information-for-vehicle-buyers",
+      "identifier_type": "full_vin",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": true,
+      "schema_fields": [
+        "VRN",
+        "VIN",
+        "make",
+        "model"
+      ],
+      "novelty_priority": 2,
+      "next_step": "Investigate eligibility, cost and permitted reuse; exclude from no-paid acquisition until confirmed free",
+      "verification": {
+        "method": "official DVLA data product description, updated 2026-01-12",
+        "detail": "Official statement confirms VIN in a bulk data product; not a freely downloadable open file"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "uk_dvsa_mot",
+      "name": "DVSA MOT history bulk and delta API",
+      "publisher": "UK DVSA",
+      "jurisdiction": "GB",
+      "url": "https://documentation.history.mot.api.gov.uk/mot-history-api/download-vehicle-mot-history-data",
+      "identifier_type": "mixed",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": null,
+      "schema_fields": [
+        "vehicle",
+        "MOT tests",
+        "historical status"
+      ],
+      "novelty_priority": 3,
+      "next_step": "Inspect API schema, authentication, terms and inclusion of VIN; do not request bulk without authorization",
+      "verification": {
+        "method": "official documentation, no API access",
+        "detail": "Official authenticated /v1/trade/vehicles/bulk-download publishes weekly bulk and daily delta; VIN availability and rights not verified"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "nl_rdw_vehicle",
+      "name": "RDW registered vehicles public dataset",
+      "publisher": "RDW",
+      "jurisdiction": "NL",
+      "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+      "identifier_type": "model_catalog",
+      "evidence_state": "verified_sample",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "merk",
+        "handelsbenaming",
+        "typegoedkeuringsnummer",
+        "variant",
+        "uitvoering",
+        "cilinderinhoud"
+      ],
+      "novelty_priority": 3,
+      "next_step": "Check approval key collisions on larger sample",
+      "verification": {
+        "method": "1000 projected CSV rows, metadata licenseId PUBLIC_DOMAIN"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "uncertain",
+        "redistribution": "permitted"
+      },
+      "sample_url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=merk,handelsbenaming,typegoedkeuringsnummer,variant,uitvoering,cilinderinhoud&$limit=1000",
+      "rights_evidence_url": "https://opendata.rdw.nl/api/views/m9d7-ebf2",
+      "sha256": "7475eb6124ac1a80c5bef226924fae846115f5466615f3acf34389b4ce57f132"
+    },
+    {
+      "source_id": "cn_miit",
+      "name": "MIIT certified vehicle product announcement lookup",
+      "publisher": "China MIIT",
+      "jurisdiction": "CN",
+      "url": "https://wap.miit.gov.cn/jgsj/zbys/gzdt/art/2019/art_0dad606713eb4430b110161999462773.html",
+      "identifier_type": "type_approval",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "manufacturer",
+        "model type",
+        "public technical parameters",
+        "model parameter PDFs"
+      ],
+      "novelty_priority": 5,
+      "next_step": "Review batch 413 and two EV annexes when permitted. All attachments HTTP 403.",
+      "verification": {
+        "method": "official MIIT documentation",
+        "detail": "Official announcement says free lookup and PDF parameters from publication batch 173 onward; no full VIN bulk data confirmed"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "announcement": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html"
+    },
+    {
+      "source_id": "au_rav",
+      "name": "Australian Register of Approved Vehicles",
+      "publisher": "Australian Department of Infrastructure",
+      "jurisdiction": "AU",
+      "url": "https://www.rover.infrastructure.gov.au/RAVPublicSearch/",
+      "identifier_type": "full_vin",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": true,
+      "schema_fields": [
+        "VIN lookup",
+        "vehicle approval"
+      ],
+      "novelty_priority": 2,
+      "next_step": "Seek authorized type approval documents or publicly downloadable non-identifier catalog; do not enumerate VINs",
+      "verification": {
+        "method": "official RAV public search documentation",
+        "detail": "Official search accepts individual VIN; this is not an open bulk VIN feed and enumeration is disallowed"
+      },
+      "rights": {
+        "research": "permitted",
+        "training": "restricted",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "source_id": "jp_mlit_portal",
+      "name": "Japanese MLIT vehicle approvals portal lead",
+      "publisher": "Japan MLIT",
+      "jurisdiction": "JP",
+      "url": "https://www.mlit.go.jp/",
+      "identifier_type": "type_approval",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "novelty_priority": 4,
+      "next_step": "Find exact 型式指定 official data export and provenance; Japanese frame numbers are separate",
+      "verification": {
+        "method": "candidate lead not inspected in this pass",
+        "detail": "Only ministry homepage verified in discovery plan; no specific usable dataset or terms verified"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "kr_data_portal",
+      "name": "Korea public data portal lead",
+      "publisher": "Korean public data portal",
+      "jurisdiction": "KR",
+      "url": "https://www.data.go.kr/",
+      "identifier_type": "mixed",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "novelty_priority": 4,
+      "next_step": "Find specific 자동차 차량제원 or 인증 data entries with concrete API schema and terms",
+      "verification": {
+        "method": "candidate lead not inspected in this pass",
+        "detail": "Portal lead; no VIN-bearing licensed dataset proven"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "in_data_portal",
+      "name": "India public open data portal lead",
+      "publisher": "Government of India",
+      "jurisdiction": "IN",
+      "url": "https://www.data.gov.in/",
+      "identifier_type": "mixed",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "novelty_priority": 3,
+      "next_step": "Search वाहन chassis and homologation / CMVR model certification with access and privacy checks",
+      "verification": {
+        "method": "candidate lead not inspected in this pass",
+        "detail": "Portal lead; no full VIN public dataset proven"
+      },
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "ru_uaz",
+      "name": "UAZ Patriot / Pickup 2024",
+      "publisher": "UAZ",
+      "jurisdiction": "RU",
+      "url": "https://www.uaz.ru/data/uploads/uaz/originals/patriot-pickup-v4-2024_1309-2.pdf",
+      "identifier_type": "vin_pattern",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": null,
+      "schema_fields": [
+        "WMI",
+        "model year",
+        "assembly plant"
+      ],
+      "verification": {
+        "method": "PDF pp. 4-5, fig 1.2; XTT structure and model year, engine references",
+        "additional_documents": [
+          {
+            "url": "https://www.uaz.ru/data/uploads/uaz/originals/manual-profi-2025.pdf",
+            "sha256": "e9fad977150689d4480ab8581b1ae9202980136117f4dd7055760b34b590ceaf",
+            "bytes": 1838181,
+            "edition": "2025-09-22",
+            "evidence": "catalog_compatible",
+            "confidence": "manual transcription",
+            "rights": "review before dataset reuse",
+            "model_indices": [
+              "236022",
+              "236324"
+            ],
+            "pages": {
+              "5": {
+                "vis_components": [
+                  "model_year",
+                  "assembly_plant",
+                  "serial"
+                ]
+              },
+              "9": {
+                "engine": "ЗМЗ-409051",
+                "displacement_cc": 2693,
+                "power_kw": 110,
+                "torque_nm": 235.4
+              },
+              "10": {
+                "transmission": "manual",
+                "speeds": 5
+              }
+            }
+          },
+          {
+            "url": "https://www.uaz.ru/data/uploads/uaz/originals/patriot-pickup-2026.pdf",
+            "sha256": "19b7ce8f3aad006d4c107fd2420c06d0c0ad77e84963feab756b4b08fee88a5f",
+            "bytes": 2276946,
+            "edition": "2026-07-22",
+            "evidence": "catalog_compatible",
+            "confidence": "manual transcription",
+            "rights": "review before dataset reuse",
+            "model_indices": [
+              "3163",
+              "23632"
+            ],
+            "pages": {
+              "5": {
+                "vis_components": [
+                  "model_year",
+                  "assembly_plant",
+                  "serial"
+                ]
+              },
+              "9": {
+                "engine": "ЗМЗ-409051",
+                "displacement_cc": 2693,
+                "power_kw": 110,
+                "torque_nm": 235.4
+              },
+              "10": {
+                "transmission": "manual",
+                "speeds": 5
+              }
+            }
+          },
+          {
+            "url": "https://www.uaz.ru/data/uploads/uaz/originals/manual-profi-vans-2025.pdf",
+            "sha256": "2fde79a73c2d07cec3aa275a78f48a17985346841be0a5d9a82626b98145e30d",
+            "bytes": 744911,
+            "edition": "2025-05-15",
+            "evidence": "catalog_compatible",
+            "confidence": "manual transcription",
+            "rights": "review before dataset reuse",
+            "model_indices": []
+          }
+        ]
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "sha256": "ad3c14315243772c3f7194a655099407c55a2482d1309c7c8a5ea293ec1ae9df"
+    },
+    {
+      "source_id": "ru_fsa",
+      "name": "Росаккредитация",
+      "publisher": "Росаккредитация",
+      "jurisdiction": "RU",
+      "url": "https://pub.fsa.gov.ru/rss/certificate",
+      "identifier_type": "type_approval",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "verification": {
+        "method": "HTTP 503"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "eaeu",
+      "name": "TR TS 018/2011 Appendix 7",
+      "publisher": "ЕАЭС",
+      "jurisdiction": "EAEU",
+      "url": "https://eec.eaeunion.org/upload/medialibrary/2a3/TR-TS-018_2011.pdf",
+      "identifier_type": "vin_pattern",
+      "evidence_state": "verified_documentation",
+      "has_individual_full_vin": null,
+      "schema_fields": [
+        "WMI",
+        "descriptor",
+        "conditional year code",
+        "optional assembly plant"
+      ],
+      "verification": {
+        "method": "465-page EEC PDF, pp. 289–291. Extracted 40 codes from Table 1. No individual approvals."
+      },
+      "novelty_priority": 4,
+      "next_step": "Verify applicable amendments and obtain licensed OTTS records.",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "sha256": "2982eff5c3acf27cfbacb0b33bc4a2e987d7f5c6f15a7fa755e8b06f246ee65b"
+    },
+    {
+      "source_id": "unece",
+      "name": "UNECE",
+      "publisher": "UNECE",
+      "jurisdiction": "UN",
+      "url": "https://unece.org/transport/vehicle-regulations",
+      "identifier_type": "type_approval",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "verification": {
+        "method": "HTTP 403"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "br_senatran",
+      "name": "SENATRAN",
+      "publisher": "SENATRAN",
+      "jurisdiction": "BR",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2025",
+      "identifier_type": "aggregate_catalog",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "verification": {
+        "method": "Frota 2025 includes municipality/make/model link, no verified rows"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "ca_tc",
+      "name": "Transport Canada",
+      "publisher": "Transport Canada",
+      "jurisdiction": "CA",
+      "url": "https://tc.canada.ca/en/road-transportation",
+      "identifier_type": "type_approval",
+      "evidence_state": "lead_only",
+      "has_individual_full_vin": null,
+      "schema_fields": [],
+      "verification": {
+        "method": "HTTP 403"
+      },
+      "novelty_priority": 4,
+      "next_step": "Check official terms and permitted technical fields",
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      }
+    },
+    {
+      "source_id": "ua_mvs_groups",
+      "name": "VINNet technical groups from MVS 2021–2024",
+      "publisher": "МВС України, aggregated by VINNet",
+      "jurisdiction": "UA",
+      "url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
+      "identifier_type": "aggregate_catalog",
+      "evidence_state": "measured_full",
+      "has_individual_full_vin": false,
+      "schema_fields": [
+        "segment",
+        "make",
+        "model",
+        "body",
+        "fuel",
+        "cc",
+        "manufacture_year",
+        "vehicles"
+      ],
+      "rights_evidence_url": "https://zakon.rada.gov.ua/laws/show/2939-17/print",
+      "rights": {
+        "research": "permitted",
+        "training": "uncertain",
+        "redistribution": "permitted"
+      },
+      "verification": {
+        "method": "Locally derived aggregate only, at least 20 distinct training vehicles per tuple",
+        "rows": 28120
+      },
+      "sha256": "c08990fc892e8210f5877494b9b968f7ec7d574d542698ded3049449a485c77e",
+      "novelty_priority": 4,
+      "next_step": "Audit model aliases and displacement bands. No VIN joins from aggregates."
+    },
+    {
+      "source_id": "v04_ru",
+      "name": "Карта ДТП technical projection",
+      "publisher": "Карта ДТП",
+      "jurisdiction": "RU",
+      "url": "https://dtp-stat.ru/opendata/",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "brand",
+        "model",
+        "year",
+        "category",
+        "occurrences"
+      ],
+      "verification": {
+        "method": "86 regional ZIPs, one empty. Model field unreliable.",
+        "projected_sha256": "5eaeadf4d899328cd94d0b3c31abbe74bdb4fcc2d3b7db15279cd6a64c2aae2a",
+        "projected_rows": 51925
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v04_wa",
+      "name": "Electric Vehicle Population",
+      "publisher": "Washington DOL",
+      "jurisdiction": "US",
+      "url": "https://data.wa.gov/resource/f6w7-q2d2.csv?$select=vin_1_10,make,model,model_year,ev_type,electric_range&$limit=500000",
+      "identifier_type": "vin10",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "vin_1_10",
+        "make",
+        "model",
+        "model_year",
+        "ev_type",
+        "electric_range",
+        "occurrences"
+      ],
+      "verification": {
+        "method": "304258 rows, first ten characters only",
+        "projected_sha256": "aa946dc05e882393d626792bfbc36ad125ec740478129b67474f7efd5eabde01",
+        "projected_rows": 18769
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v04_nl",
+      "name": "RDW extended projected sample",
+      "publisher": "RDW",
+      "jurisdiction": "NL",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=merk,handelsbenaming,typegoedkeuringsnummer,variant,uitvoering,cilinderinhoud&$limit=100000",
+      "identifier_type": "type_approval",
+      "has_individual_full_vin": false,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "merk",
+        "handelsbenaming",
+        "typegoedkeuringsnummer",
+        "variant",
+        "uitvoering",
+        "cilinderinhoud",
+        "occurrences"
+      ],
+      "verification": {
+        "method": "100000 unordered rows, no plates",
+        "projected_sha256": "9b473848d1228a185574c4009f5682edd33d4cec891f8d2faefe029a0711813c",
+        "projected_rows": 50517
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v04_kz",
+      "name": "Fleet on 1 November 2026",
+      "publisher": "Bureau of National Statistics",
+      "jurisdiction": "KZ",
+      "url": "https://stat.gov.kz/api/iblock/element/355056/file/ru/",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "region",
+        "dimension",
+        "band",
+        "category",
+        "source_value"
+      ],
+      "verification": {
+        "method": "Four cross-checked national marginals",
+        "projected_sha256": "839777cc4485d25bdb29a96013cc1b75241fe386ce504f3e0743ab52f629b7c1",
+        "projected_rows": 2691
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v04_sales",
+      "name": "Vehicle Sales Data",
+      "publisher": "syedanwarafridi / Kaggle",
+      "jurisdiction": "US",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/syedanwarafridi/vehicle-sales-data",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "vin10",
+        "year",
+        "make",
+        "model",
+        "trim",
+        "body",
+        "transmission",
+        "occurrences"
+      ],
+      "verification": {
+        "method": "550296 distinct format-screened keys in memory. Only VIN10 groups retained. Market context inferred from archive.",
+        "projected_sha256": "f07debc45669db5bd832560fdb628ee7aba8d7737d6916c4853d29a7b58c399e",
+        "projected_rows": 208559
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Resolve upstream terms and quality before use."
+    },
+    {
+      "source_id": "v05_cn",
+      "name": "China vehicle model catalog",
+      "publisher": "tianchaoyang",
+      "jurisdiction": "CN",
+      "url": "https://github.com/tianchaoyang/cardata_sql",
+      "identifier_type": "model_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "id",
+        "brand_id",
+        "group_id",
+        "series_id",
+        "full_name",
+        "variant",
+        "make",
+        "manufacturer",
+        "model",
+        "year_raw"
+      ],
+      "verification": {
+        "method": "2019 SQL dump parsed as data only, no SQL execution",
+        "projected_sha256": "6d0b14e4f25d5b40f3dcddccbe01b92e3a5eff999726d8b163593ad6edcc85be",
+        "projected_rows": 33877
+      },
+      "novelty_priority": 4,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Confirm terminology, market scope and reuse before enrichment."
+    },
+    {
+      "source_id": "v05_jp",
+      "name": "自動車燃費一覧 令和2年3月",
+      "publisher": "MLIT",
+      "jurisdiction": "JP",
+      "url": "https://www.mlit.go.jp/jidosha/jidosha_fr10_000044.html",
+      "identifier_type": "model_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "source",
+        "sheet",
+        "source_row",
+        "cycle",
+        "make",
+        "model",
+        "type_code",
+        "variant",
+        "engine",
+        "displacement_l",
+        "transmission",
+        "mass_kg",
+        "seats",
+        "km_l"
+      ],
+      "verification": {
+        "method": "Six selected gasoline workbooks, WLTC and JC08, 70 sheets",
+        "projected_sha256": "bba9e9b05416e48dc6008c531d40637cafcb80206fc08ad065c42c3cf2b1117b",
+        "projected_rows": 2675
+      },
+      "novelty_priority": 4,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Confirm terminology, market scope and reuse before enrichment."
+    },
+    {
+      "source_id": "v05_kr",
+      "name": "Encar delisted vehicles",
+      "publisher": "automarketapicom",
+      "jurisdiction": "KR",
+      "url": "https://www.kaggle.com/datasets/automarketapicom/south-korea-used-cars-encar-delisted",
+      "identifier_type": "model_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "manufacturer",
+        "model",
+        "model_group",
+        "badge",
+        "category",
+        "form_year",
+        "fuel_type",
+        "transmission",
+        "displacement_cc",
+        "count_all"
+      ],
+      "verification": {
+        "method": "Nine attributes grouped in memory, listing counts only",
+        "projected_sha256": "0837edf4ae1697f826d3994961348ff2a367da95e913d86fa05bd9adb7e626ba",
+        "projected_rows": 25836
+      },
+      "novelty_priority": 4,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Confirm terminology, market scope and reuse before enrichment."
+    },
+    {
+      "source_id": "v05_ca",
+      "name": "Fuel consumption ratings",
+      "publisher": "Natural Resources Canada",
+      "jurisdiction": "CA",
+      "url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+      "identifier_type": "model_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "source",
+        "source_row",
+        "Model year",
+        "Make",
+        "Model",
+        "Vehicle class",
+        "Motor (kW)",
+        "Transmission",
+        "Fuel type",
+        "City (kWh/100 km)",
+        "Highway (kWh/100 km)",
+        "Combined (kWh/100 km)",
+        "City (Le/100 km)",
+        "Highway (Le/100 km)",
+        "Combined (Le/100 km)",
+        "Range (km)",
+        "CO2 emissions (g/km)",
+        "CO2 rating",
+        "Smog rating",
+        "Recharge time (h)",
+        "Engine size (L)",
+        "Cylinders",
+        "Fuel type 1",
+        "Combined Le/100 km",
+        "Range 1 (km)",
+        "Fuel type 2",
+        "City (L/100 km)",
+        "Highway (L/100 km)",
+        "Combined (L/100 km)",
+        "Range 2 (km)",
+        "Combined (mpg)"
+      ],
+      "verification": {
+        "method": "Six English ratings CSVs, excluding original duplicate 1995–2014 series",
+        "projected_sha256": "e5e83bcc1b594b35664d9585de1ea6246fd10c437b00c8239ccf6b5a441c5284",
+        "projected_rows": 30886
+      },
+      "novelty_priority": 4,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Private review only. Confirm terminology, market scope and reuse before enrichment."
+    },
+    {
+      "source_id": "v06_listings",
+      "name": "2017 used listings",
+      "publisher": "jpayne / Kaggle",
+      "jurisdiction": "US",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/jpayne/852k-used-car-listings",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "Vin",
+        "Make",
+        "Model",
+        "Year"
+      ],
+      "verification": {
+        "method": "tc20171021.csv",
+        "projected_sha256": "b583f767c1b08fc1a6fe05c0b9cdae87280d0bbcaeca699f9d080a696715d4bc",
+        "stored_identifier": "vin10",
+        "projected_rows": 223256
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_auction",
+      "name": "Copart and IAAI sale records",
+      "publisher": "dominiklavcel / Kaggle",
+      "jurisdiction": "US",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/dominiklavcel/copart-and-iaai-car-auctions-dataset",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "vin",
+        "make",
+        "model",
+        "year",
+        "engine_volume",
+        "cylinders",
+        "fuel_type",
+        "transmission",
+        "drive_type"
+      ],
+      "verification": {
+        "method": "full ZIP",
+        "projected_sha256": "8f59155d78446a81aa3b024ae05d447e1615dd4db1cde2f16bd16f66767fcb1c",
+        "stored_identifier": "vin10",
+        "projected_rows": 220757
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_ny",
+      "name": "Vehicle inspections",
+      "publisher": "New York State DMV",
+      "jurisdiction": "US",
+      "url": "https://data.ny.gov/resource/vezn-fmmk.csv?$select=vin,make_code,model_name,model_year&$limit=250000",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "vin",
+        "make_code",
+        "model_name",
+        "model_year"
+      ],
+      "verification": {
+        "method": "first 250000 rows",
+        "projected_sha256": "bc94533b06dc029e29b4c64da9b44786e79aed656e5f1d0f932a53f7c420e616",
+        "stored_identifier": "vin10",
+        "projected_rows": 73010
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_spain",
+      "name": "Spanish registration extract",
+      "publisher": "anrodon / DGT mirror",
+      "jurisdiction": "ES",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/anrodon/spain-car-registrations-microdata-2015-to-2024",
+      "identifier_type": "full_vin",
+      "has_individual_full_vin": true,
+      "evidence_state": "verified_sample",
+      "schema_fields": [
+        "BASTIDOR_ITV",
+        "MARCA_ITV",
+        "MODELO_ITV",
+        "COD_TIPO",
+        "COD_PROPULSION_ITV",
+        "CILINDRADA_ITV",
+        "POTENCIA_ITV",
+        "TARA",
+        "PESO_MAX",
+        "NUM_PLAZAS"
+      ],
+      "verification": {
+        "method": "96 MiB ZIP prefix, complete lines",
+        "projected_sha256": "0f044116a9d0971ee185609e84e4f137ce59457b24d4bb6f4bcc9c3fef0059cb",
+        "stored_identifier": "vin10",
+        "projected_rows": 200824
+      },
+      "novelty_priority": 5,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_au",
+      "name": "Australian Vehicle Prices",
+      "publisher": "nelgiriyewithana / Kaggle",
+      "jurisdiction": "AU",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/nelgiriyewithana/australian-vehicle-prices",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "Brand",
+        "Model",
+        "Year",
+        "Transmission",
+        "Engine",
+        "DriveType",
+        "FuelType",
+        "CylindersinEngine",
+        "BodyType",
+        "Doors",
+        "Seats"
+      ],
+      "verification": {
+        "method": "CSV members",
+        "projected_sha256": "6361a7adc96d443ff6baf1058f2c7eaa4b02241f36926f54fcb013887ec98ba8",
+        "stored_identifier": null,
+        "projected_rows": 7645
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_ar",
+      "name": "DNRPA initial registrations",
+      "publisher": "francrubio / Kaggle",
+      "jurisdiction": "AR",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/francrubio/argentina-dnrpa-inscrip-iniciales-autos",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "automotor_marca_descripcion",
+        "automotor_modelo_descripcion",
+        "automotor_anio_modelo",
+        "automotor_tipo_descripcion",
+        "automotor_origen"
+      ],
+      "verification": {
+        "method": "CSV members",
+        "projected_sha256": "5130c1d85d76dcf04f6db92b971ebdfd64f2f071476c27c816ff2c55c0e874d7",
+        "stored_identifier": null,
+        "projected_rows": 26168
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    },
+    {
+      "source_id": "v06_ae",
+      "name": "UAE used listings",
+      "publisher": "alikalwar / Kaggle",
+      "jurisdiction": "AE",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/alikalwar/uae-used-car-prices-and-features-10k-listings",
+      "identifier_type": "aggregate_catalog",
+      "has_individual_full_vin": false,
+      "evidence_state": "measured_full",
+      "schema_fields": [
+        "Make",
+        "Model",
+        "Year",
+        "Body Type",
+        "Cylinders",
+        "Transmission",
+        "Fuel Type"
+      ],
+      "verification": {
+        "method": "CSV members",
+        "projected_sha256": "01e46fe92c579f2ec82ee19f787cc960767a8823aa31de5b20dcb6c7306d066c",
+        "stored_identifier": null,
+        "projected_rows": 5766
+      },
+      "novelty_priority": 3,
+      "rights": {
+        "research": "uncertain",
+        "training": "uncertain",
+        "redistribution": "uncertain"
+      },
+      "next_step": "Resolve rights, masked inputs, market and label conflicts before use. Keep private review only."
+    }
+  ]
+}

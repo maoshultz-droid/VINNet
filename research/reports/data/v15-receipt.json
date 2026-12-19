@@ -1,0 +1,79 @@
+{
+  "storage": {
+    "repo": "Mao2/VINNet-Datasets",
+    "revision": "b9ce09496ab5a653044a2b29159ad3b4409affd8",
+    "prefix": "quarantine/v15/5dff3e7b0fb4b1a324e3/",
+    "verified": true
+  },
+  "manifest": {
+    "version": "1.5",
+    "training": false,
+    "redistribution": false,
+    "split": "review_only",
+    "inputs": {
+      "wa": "aa946dc05e882393d626792bfbc36ad125ec740478129b67474f7efd5eabde01",
+      "sales": "f07debc45669db5bd832560fdb628ee7aba8d7737d6916c4853d29a7b58c399e",
+      "auction": "8f59155d78446a81aa3b024ae05d447e1615dd4db1cde2f16bd16f66767fcb1c",
+      "listings": "b583f767c1b08fc1a6fe05c0b9cdae87280d0bbcaeca699f9d080a696715d4bc",
+      "spain": "0f044116a9d0971ee185609e84e4f137ce59457b24d4bb6f4bcc9c3fef0059cb",
+      "ny": "bc94533b06dc029e29b4c64da9b44786e79aed656e5f1d0f932a53f7c420e616",
+      "inspection": "a86f05a44fd8928d5d68b82d059e791e3aa74f8e25de4a4c9b2972258a138456",
+      "dmv": "83dfffe03e437daa6402e0554e42f43985ab6691f3a8f9b2a792950803b0a4ca",
+      "usa": "59cdd0bcb57c7584bd5b3781176ee983ca45510352fe922aed2c64bba704a887",
+      "es": "29f9ccca576fbc908dd086d5dc5f8e656965c4921057f0eeab83831d50ac7d72"
+    },
+    "files": {
+      "candidates": {
+        "sha256": "7b24d9f64e447b5b5925bb1193a0b0f242187fa5d0f116a329714b307c413f68",
+        "rows": 2205,
+        "columns": [
+          "family",
+          "p10",
+          "make",
+          "model",
+          "sources",
+          "votes",
+          "training",
+          "bucket"
+        ]
+      },
+      "conflicts": {
+        "sha256": "0c112513d1f0149ac4ada07b393f626ea48ed51117a288fc39708709e6ff98da",
+        "rows": 255182,
+        "columns": [
+          "family",
+          "p10",
+          "src",
+          "a",
+          "b",
+          "make",
+          "model",
+          "training"
+        ]
+      }
+    },
+    "quality": {
+      "keys": 131669,
+      "raw_conflicts": 54645,
+      "normalized_conflicts": 48780,
+      "make_conflicts": 12731,
+      "consensus": 9688,
+      "no_model": 26742,
+      "buckets": [
+        [
+          "development",
+          1960,
+          1431,
+          276
+        ],
+        [
+          "validation",
+          245,
+          191,
+          103
+        ]
+      ],
+      "isolation_violations": 0
+    }
+  }
+}

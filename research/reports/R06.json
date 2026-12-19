@@ -1,0 +1,46 @@
+{
+  "groups": {
+    "train": {
+      "n": 38472,
+      "families": 7986,
+      "fill": {
+        "make": 38472,
+        "model": 38469,
+        "year": 38472,
+        "body": 38470,
+        "fuel": 38440,
+        "displacement_cc": 35034,
+        "power_kw": 0
+      }
+    },
+    "temporal": {
+      "n": 37223,
+      "families": 5162,
+      "fill": {
+        "make": 37223,
+        "model": 37220,
+        "year": 37223,
+        "body": 37221,
+        "fuel": 37207,
+        "displacement_cc": 34481,
+        "power_kw": 21836
+      }
+    },
+    "unseen": {
+      "n": 5201,
+      "families": 3545,
+      "fill": {
+        "make": 5201,
+        "model": 5200,
+        "year": 5201,
+        "body": 5201,
+        "fuel": 5200,
+        "displacement_cc": 4811,
+        "power_kw": 3163
+      }
+    }
+  },
+  "rejected": 364,
+  "bytes": 6068922,
+  "sha256": "4b2a2ee0b3b0aa57f6fca121ee4bfcd50b004648e0d8c53deade9deb0aa6ea0e"
+}

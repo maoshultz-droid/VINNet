@@ -1,0 +1,68 @@
+{
+  "revision": "622c792a3c6bd91a3c9f9066812712451f52ed52",
+  "manifest": {
+    "schema_version": 1,
+    "snapshot_id": "nl_rdw_vehicle-v1-7475eb6124ac1a80",
+    "source_id": "nl_rdw_vehicle",
+    "source_revision": "7475eb6124ac1a80c5bef226924fae846115f5466615f3acf34389b4ce57f132",
+    "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=merk,handelsbenaming,typegoedkeuringsnummer,variant,uitvoering,cilinderinhoud&$limit=1000",
+    "license_url": "https://opendata.rdw.nl/api/views/m9d7-ebf2",
+    "attribution": "RDW m9d7-ebf2 PUBLIC_DOMAIN. Nonrandom projection.",
+    "rights_review": {
+      "research": "permitted",
+      "training": "uncertain",
+      "redistribution": "permitted"
+    },
+    "split": "catalog_only",
+    "identifier_type": "model_catalog",
+    "destination": "Mao2/VINNet-Datasets",
+    "prefix": "catalogs/homologations/nl_rdw_vehicle-v1-7475eb6124ac1a80",
+    "created_utc": "2026-12-15T22:49:06.068762+00:00",
+    "builder_commit": "abb2672f08c139fe930f8d887f81eba5f176d1f8",
+    "registration_market": "NL",
+    "production_country": null,
+    "intended_market": null,
+    "evidence": "catalog_compatible",
+    "confidence": "direct transcription only",
+    "field_sources": {
+      "merk": "merk",
+      "handelsbenaming": "handelsbenaming",
+      "typegoedkeuringsnummer": "typegoedkeuringsnummer",
+      "variant": "variant",
+      "uitvoering": "uitvoering",
+      "cilinderinhoud": "cilinderinhoud"
+    },
+    "columns": [
+      "merk",
+      "handelsbenaming",
+      "typegoedkeuringsnummer",
+      "variant",
+      "uitvoering",
+      "cilinderinhoud"
+    ],
+    "type": "string",
+    "year_semantics": null,
+    "input_bytes": 65466,
+    "input_rows": 1000,
+    "row_count": 847,
+    "distinct_make_labels": 105,
+    "distinct_make_model_pairs": 428,
+    "ambiguous_pairs": 124,
+    "nonempty": {
+      "merk": 847,
+      "handelsbenaming": 846,
+      "typegoedkeuringsnummer": 742,
+      "variant": 742,
+      "uitvoering": 742,
+      "cilinderinhoud": 772
+    },
+    "files": [
+      {
+        "name": "part-00000.parquet",
+        "bytes": 19971,
+        "sha256": "92a60c51c623447d97dfc1fd2ce9263846cd5179ba15a8131198ce21c36a16e1",
+        "rows": 847
+      }
+    ]
+  }
+}

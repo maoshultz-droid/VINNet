@@ -1,0 +1,48 @@
+{
+  "fuel": {
+    "cutoff": 0.8229253346576343,
+    "calibration": {
+      "answers": 250210,
+      "correct": 244959,
+      "evaluable": 249956,
+      "total": 393210,
+      "known": 391823,
+      "coverage": 0.6363266447954019,
+      "precision": 0.9800084814927428,
+      "recall": 0.6251776950306643
+    },
+    "test": {
+      "answers": 116885,
+      "correct": 113767,
+      "evaluable": 116776,
+      "total": 198037,
+      "known": 197399,
+      "coverage": 0.5902179895676061,
+      "precision": 0.9742327190518599,
+      "recall": 0.5763301739117219
+    }
+  },
+  "cc": {
+    "cutoff": 0.9257049301706962,
+    "calibration": {
+      "answers": 178436,
+      "correct": 171418,
+      "evaluable": 174916,
+      "total": 393210,
+      "known": 315487,
+      "coverage": 0.4537931385264871,
+      "precision": 0.9800018294495644,
+      "recall": 0.5433440997568838
+    },
+    "test": {
+      "answers": 105227,
+      "correct": 102902,
+      "evaluable": 104934,
+      "total": 198037,
+      "known": 188080,
+      "coverage": 0.5313502022349359,
+      "precision": 0.9806354470429032,
+      "recall": 0.5471182475542322
+    }
+  }
+}

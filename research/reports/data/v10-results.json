@@ -1,0 +1,97 @@
+{
+  "make": {
+    "network": {
+      "answers": 197052,
+      "correct": 195219,
+      "evaluable": 197051,
+      "total": 198037,
+      "known": 198036,
+      "coverage": 0.9950261819760954,
+      "precision": 0.9907029144739179,
+      "recall": 0.9857753135793492
+    },
+    "held_families": {
+      "answers": 18358,
+      "correct": 18202,
+      "evaluable": 18358,
+      "total": 18509,
+      "known": 18509,
+      "coverage": 0.991841806688638,
+      "precision": 0.9915023423030831,
+      "recall": 0.9834134745259063
+    },
+    "combined": {
+      "answers": 197127,
+      "correct": 195362,
+      "evaluable": 197126,
+      "total": 198037,
+      "known": 198036,
+      "coverage": 0.9954048990845145,
+      "precision": 0.9910514087436462,
+      "recall": 0.9864974045123109
+    }
+  },
+  "pair": {
+    "network": {
+      "answers": 90633,
+      "correct": 88341,
+      "evaluable": 90624,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.45765690249801805,
+      "precision": 0.974807997881356,
+      "recall": 0.44619145508083785
+    },
+    "held_families": {
+      "answers": 7685,
+      "correct": 7293,
+      "evaluable": 7684,
+      "total": 18509,
+      "known": 18506,
+      "coverage": 0.4152034145550813,
+      "precision": 0.9491150442477876,
+      "recall": 0.3940884037609424
+    },
+    "combined": {
+      "answers": 133208,
+      "correct": 129300,
+      "evaluable": 133187,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6726419810439463,
+      "precision": 0.9708154699783011,
+      "recall": 0.6530665845072201
+    }
+  },
+  "policy": {
+    "make": {
+      "cutoff": 0.18308401107788086,
+      "epochs": 35,
+      "calibration": {
+        "answers": 356110,
+        "correct": 353021,
+        "evaluable": 356110,
+        "total": 358345,
+        "known": 358345,
+        "coverage": 0.9937629937629938,
+        "precision": 0.9913257139647862,
+        "recall": 0.9851428093038831
+      }
+    },
+    "pair": {
+      "cutoff": 0.8679203987121582,
+      "epochs": 35,
+      "calibration": {
+        "answers": 159430,
+        "correct": 156252,
+        "evaluable": 159430,
+        "total": 358345,
+        "known": 358345,
+        "coverage": 0.44490644490644493,
+        "precision": 0.9800664868594368,
+        "recall": 0.436037896440581
+      }
+    },
+    "fallback": 1.01
+  }
+}

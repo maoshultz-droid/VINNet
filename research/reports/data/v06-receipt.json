@@ -1,0 +1,333 @@
+{
+  "storage": {
+    "repo": "Mao2/VINNet-Datasets",
+    "revision": "177e71d81909f468a02c1d7d0f5fb4fa457f9e82",
+    "prefix": "quarantine/v06/626d660e2b7cacbb774e/",
+    "verified": true
+  },
+  "manifest": {
+    "version": "0.6",
+    "split": "review_only",
+    "training": false,
+    "redistribution": false,
+    "sources": {
+      "listings": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/jpayne/852k-used-car-listings",
+        "fields": [
+          "Vin",
+          "Make",
+          "Model",
+          "Year"
+        ],
+        "bytes": 47402340,
+        "sha256": "ec25e1b4c715f360a7360f9c80fde58f0dcef0cd0973a1f1a393e174f81db699",
+        "method": "tc20171021.csv",
+        "accepted": 1206005,
+        "unique_screened": 1206005,
+        "rejected": {
+          "screen": 10245,
+          "width": 16792
+        }
+      },
+      "auction": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/dominiklavcel/copart-and-iaai-car-auctions-dataset",
+        "fields": [
+          "vin",
+          "make",
+          "model",
+          "year",
+          "engine_volume",
+          "cylinders",
+          "fuel_type",
+          "transmission",
+          "drive_type"
+        ],
+        "bytes": 170044283,
+        "sha256": "5652720a442d4a5e61e958f120b7ed1b00c7bfc765067246f1514d397ebf5945",
+        "method": "full ZIP",
+        "accepted": 487531,
+        "unique_screened": 487531,
+        "rejected": {
+          "screen": 14
+        }
+      },
+      "spain": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/anrodon/spain-car-registrations-microdata-2015-to-2024",
+        "fields": [
+          "BASTIDOR_ITV",
+          "MARCA_ITV",
+          "MODELO_ITV",
+          "COD_TIPO",
+          "COD_PROPULSION_ITV",
+          "CILINDRADA_ITV",
+          "POTENCIA_ITV",
+          "TARA",
+          "PESO_MAX",
+          "NUM_PLAZAS"
+        ],
+        "bytes": 100663296,
+        "sha256": "9faf6f35ec61f0bc664ab326e33cef8af226f0b066125bfaca052f5901a52e64",
+        "method": "96 MiB ZIP prefix, complete lines",
+        "accepted": 1404953,
+        "unique_screened": 1404936,
+        "rejected": {
+          "screen": 9226
+        }
+      },
+      "ny": {
+        "url": "https://data.ny.gov/resource/vezn-fmmk.csv?$select=vin,make_code,model_name,model_year&$limit=250000",
+        "fields": [
+          "vin",
+          "make_code",
+          "model_name",
+          "model_year"
+        ],
+        "bytes": 11233533,
+        "sha256": "2b49e72510df3799f9a164136e26b2502307f01e937939a8931ac09922f36f63",
+        "method": "first 250000 rows",
+        "accepted": 245745,
+        "unique_screened": 235980,
+        "rejected": {
+          "screen": 4255
+        }
+      },
+      "au": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/nelgiriyewithana/australian-vehicle-prices",
+        "fields": [
+          "Brand",
+          "Model",
+          "Year",
+          "Transmission",
+          "Engine",
+          "DriveType",
+          "FuelType",
+          "CylindersinEngine",
+          "BodyType",
+          "Doors",
+          "Seats"
+        ],
+        "bytes": 596123,
+        "sha256": "bf51fc0ac484b44bf280b657755e44ca1feda1ecdb805d4769a8ec7729f5a7e9",
+        "method": "CSV members",
+        "members": 1,
+        "accepted": 16733,
+        "rejected": 1
+      },
+      "ae": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/alikalwar/uae-used-car-prices-and-features-10k-listings",
+        "fields": [
+          "Make",
+          "Model",
+          "Year",
+          "Body Type",
+          "Cylinders",
+          "Transmission",
+          "Fuel Type"
+        ],
+        "bytes": 289475,
+        "sha256": "1855fa892f9cbf11630034d0d16b5ca9f7cb6383b9fee3e432730d0b460aab09",
+        "method": "CSV members",
+        "members": 1,
+        "accepted": 10000,
+        "rejected": 0
+      },
+      "ar": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/francrubio/argentina-dnrpa-inscrip-iniciales-autos",
+        "fields": [
+          "automotor_marca_descripcion",
+          "automotor_modelo_descripcion",
+          "automotor_anio_modelo",
+          "automotor_tipo_descripcion",
+          "automotor_origen"
+        ],
+        "bytes": 69593867,
+        "sha256": "8bf9cc78926f7f19099e243dd8df46868a2012bf61ac44aec9de497431f64062",
+        "method": "CSV members",
+        "members": 84,
+        "accepted": 3328644,
+        "rejected": 371
+      }
+    },
+    "files": {
+      "listings": {
+        "rows": 223256,
+        "columns": [
+          "vin10",
+          "make",
+          "model",
+          "Year",
+          "occurrences"
+        ],
+        "bytes": 1654383,
+        "sha256": "b583f767c1b08fc1a6fe05c0b9cdae87280d0bbcaeca699f9d080a696715d4bc",
+        "nonempty": {
+          "vin10": 223256,
+          "make": 223256,
+          "model": 223256,
+          "Year": 223256
+        }
+      },
+      "auction": {
+        "rows": 220757,
+        "columns": [
+          "vin10",
+          "make",
+          "model",
+          "year",
+          "engine_volume",
+          "cylinders",
+          "fuel_type",
+          "transmission",
+          "drive_type",
+          "occurrences"
+        ],
+        "bytes": 2538994,
+        "sha256": "8f59155d78446a81aa3b024ae05d447e1615dd4db1cde2f16bd16f66767fcb1c",
+        "nonempty": {
+          "vin10": 220757,
+          "make": 220757,
+          "model": 220757,
+          "year": 220757,
+          "engine_volume": 213103,
+          "cylinders": 213134,
+          "fuel_type": 220757,
+          "transmission": 220751,
+          "drive_type": 220751
+        }
+      },
+      "spain": {
+        "rows": 200824,
+        "columns": [
+          "vin10",
+          "make",
+          "model",
+          "COD_TIPO",
+          "COD_PROPULSION_ITV",
+          "CILINDRADA_ITV",
+          "POTENCIA_ITV",
+          "TARA",
+          "PESO_MAX",
+          "NUM_PLAZAS",
+          "occurrences"
+        ],
+        "bytes": 2874903,
+        "sha256": "0f044116a9d0971ee185609e84e4f137ce59457b24d4bb6f4bcc9c3fef0059cb",
+        "nonempty": {
+          "vin10": 200824,
+          "make": 200824,
+          "model": 200824,
+          "COD_TIPO": 200824,
+          "COD_PROPULSION_ITV": 192864,
+          "CILINDRADA_ITV": 200824,
+          "POTENCIA_ITV": 200824,
+          "TARA": 200824,
+          "PESO_MAX": 200824,
+          "NUM_PLAZAS": 200824
+        }
+      },
+      "ny": {
+        "rows": 73010,
+        "columns": [
+          "vin10",
+          "make",
+          "model",
+          "model_year",
+          "occurrences"
+        ],
+        "bytes": 533132,
+        "sha256": "bc94533b06dc029e29b4c64da9b44786e79aed656e5f1d0f932a53f7c420e616",
+        "nonempty": {
+          "vin10": 73010,
+          "make": 73009,
+          "model": 73009,
+          "model_year": 73010
+        }
+      },
+      "au": {
+        "rows": 7645,
+        "columns": [
+          "make",
+          "model",
+          "Year",
+          "Transmission",
+          "Engine",
+          "DriveType",
+          "FuelType",
+          "CylindersinEngine",
+          "BodyType",
+          "Doors",
+          "Seats",
+          "occurrences"
+        ],
+        "bytes": 35424,
+        "sha256": "6361a7adc96d443ff6baf1058f2c7eaa4b02241f36926f54fcb013887ec98ba8",
+        "nonempty": {
+          "make": 7645,
+          "model": 7645,
+          "Year": 7645,
+          "Transmission": 7645,
+          "Engine": 7645,
+          "DriveType": 7645,
+          "FuelType": 7645,
+          "CylindersinEngine": 7645,
+          "BodyType": 7398,
+          "Doors": 6374,
+          "Seats": 6288,
+          "occurrences": 7645
+        }
+      },
+      "ae": {
+        "rows": 5766,
+        "columns": [
+          "make",
+          "model",
+          "Year",
+          "Body Type",
+          "Cylinders",
+          "Transmission",
+          "Fuel Type",
+          "occurrences"
+        ],
+        "bytes": 16538,
+        "sha256": "01e46fe92c579f2ec82ee19f787cc960767a8823aa31de5b20dcb6c7306d066c",
+        "nonempty": {
+          "make": 5766,
+          "model": 5766,
+          "Year": 5766,
+          "Body Type": 5766,
+          "Cylinders": 5703,
+          "Transmission": 5766,
+          "Fuel Type": 5766,
+          "occurrences": 5766
+        }
+      },
+      "ar": {
+        "rows": 26168,
+        "columns": [
+          "make",
+          "model",
+          "automotor_anio_modelo",
+          "automotor_tipo_descripcion",
+          "automotor_origen",
+          "occurrences"
+        ],
+        "bytes": 162632,
+        "sha256": "5130c1d85d76dcf04f6db92b971ebdfd64f2f071476c27c816ff2c55c0e874d7",
+        "nonempty": {
+          "make": 26168,
+          "model": 26168,
+          "automotor_anio_modelo": 25856,
+          "automotor_tipo_descripcion": 26168,
+          "automotor_origen": 26168,
+          "occurrences": 26168
+        }
+      }
+    },
+    "warnings": {
+      "all": "Unverified source labels. No owner data or complete VINs intended. Counts are observations.",
+      "ny": "DMV make codes, nonrandom inspections. No claim of unique registrations.",
+      "spain": "Bounded compressed sample. Field names as supplied. No inferred model year.",
+      "au_ae_ar": "Catalog observations only. No VIN evidence."
+    }
+  }
+}

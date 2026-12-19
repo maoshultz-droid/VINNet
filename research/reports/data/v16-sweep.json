@@ -1,0 +1,1119 @@
+{
+  "0.977": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9338070269011912,
+      "Asia": 0.826570547271708,
+      "Europe": 0.8797222835056261
+    },
+    "calibration": {
+      "answers": 121738,
+      "correct": 119006,
+      "evaluable": 121738,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.6255613907073779,
+      "precision": 0.9775583630419425,
+      "recall": 0.6115227690821454
+    },
+    "test": {
+      "answers": 135229,
+      "correct": 131089,
+      "evaluable": 135204,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6828471447254806,
+      "precision": 0.9695645099257418,
+      "recall": 0.6621024400345473
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 30891,
+        "known": 30887,
+        "correct": 30079,
+        "coverage": 0.7558355762172743,
+        "precision": 0.9738401269142357
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 89154,
+        "known": 89136,
+        "correct": 86502,
+        "coverage": 0.6786325957388505,
+        "precision": 0.9704496499730748
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 14959,
+        "known": 14956,
+        "correct": 14284,
+        "coverage": 0.6222545757071547,
+        "precision": 0.9550682000534902
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.978": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.943653110615198,
+      "Asia": 0.826570547271708,
+      "Europe": 0.8871225020874913
+    },
+    "calibration": {
+      "answers": 120243,
+      "correct": 117626,
+      "evaluable": 120243,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.6178792020801003,
+      "precision": 0.9782357392945951,
+      "recall": 0.6044315180415815
+    },
+    "test": {
+      "answers": 133143,
+      "correct": 129175,
+      "evaluable": 133119,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6723137595499831,
+      "precision": 0.9703723735905468,
+      "recall": 0.6524352363010066
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 30891,
+        "known": 30887,
+        "correct": 30079,
+        "coverage": 0.7558355762172743,
+        "precision": 0.9738401269142357
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 87849,
+        "known": 87832,
+        "correct": 85312,
+        "coverage": 0.6686990477495376,
+        "precision": 0.9713088623736224
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 14178,
+        "known": 14175,
+        "correct": 13560,
+        "coverage": 0.5897670549084859,
+        "precision": 0.9566137566137566
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.979": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9549862682142225,
+      "Asia": 0.8444745319884588,
+      "Europe": 0.8965801688942258
+    },
+    "calibration": {
+      "answers": 118046,
+      "correct": 115591,
+      "evaluable": 118046,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.606589724880014,
+      "precision": 0.9792030225505312,
+      "recall": 0.5939744920506048
+    },
+    "test": {
+      "answers": 129921,
+      "correct": 126292,
+      "evaluable": 129898,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6560440725722971,
+      "precision": 0.9722397573480731,
+      "recall": 0.637873821272899
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 30154,
+        "known": 30150,
+        "correct": 29458,
+        "coverage": 0.7378027893320284,
+        "precision": 0.9770480928689884
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 86521,
+        "known": 86505,
+        "correct": 84112,
+        "coverage": 0.6585904257343594,
+        "precision": 0.9723368591410901
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 13021,
+        "known": 13018,
+        "correct": 12498,
+        "coverage": 0.5416389351081531,
+        "precision": 0.9600553080350285
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.98": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9593071070194914,
+      "Asia": 0.8532780080688561,
+      "Europe": 0.9085436567300238
+    },
+    "calibration": {
+      "answers": 115588,
+      "correct": 113302,
+      "evaluable": 115588,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.5939590762874731,
+      "precision": 0.9802228605045507,
+      "recall": 0.5822122647811475
+    },
+    "test": {
+      "answers": 126915,
+      "correct": 123553,
+      "evaluable": 126895,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6408650908668582,
+      "precision": 0.9736632649040545,
+      "recall": 0.6240397193783493
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 29949,
+        "known": 29945,
+        "correct": 29279,
+        "coverage": 0.7327868852459016,
+        "precision": 0.9777592252462849
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 84271,
+        "known": 84258,
+        "correct": 82069,
+        "coverage": 0.6414636188562338,
+        "precision": 0.974020271072183
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 12470,
+        "known": 12467,
+        "correct": 11981,
+        "coverage": 0.5187188019966722,
+        "precision": 0.9610170851046763
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.981": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9651534090386975,
+      "Asia": 0.8567837665205719,
+      "Europe": 0.9146078972072791
+    },
+    "calibration": {
+      "answers": 113183,
+      "correct": 111096,
+      "evaluable": 113183,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.5816007728435917,
+      "precision": 0.9815608351077458,
+      "recall": 0.5708765402916662
+    },
+    "test": {
+      "answers": 124338,
+      "correct": 121236,
+      "evaluable": 124320,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6278523710215768,
+      "precision": 0.9751930501930502,
+      "recall": 0.6123370490279763
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 29786,
+        "known": 29782,
+        "correct": 29181,
+        "coverage": 0.7287986298018106,
+        "precision": 0.9798200255187697
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 82874,
+        "known": 82862,
+        "correct": 80808,
+        "coverage": 0.6308297747634598,
+        "precision": 0.975211797929087
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 11453,
+        "known": 11451,
+        "correct": 11023,
+        "coverage": 0.476414309484193,
+        "precision": 0.962623351672343
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.982": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.965623362180167,
+      "Asia": 0.8567837665205719,
+      "Europe": 0.9204938586268974
+    },
+    "calibration": {
+      "answers": 112008,
+      "correct": 110014,
+      "evaluable": 112008,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.5755629322836912,
+      "precision": 0.982197700164274,
+      "recall": 0.5653165883888472
+    },
+    "test": {
+      "answers": 122355,
+      "correct": 119432,
+      "evaluable": 122338,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6178390906749749,
+      "precision": 0.9762461377495136,
+      "recall": 0.6032254317159034
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 29786,
+        "known": 29782,
+        "correct": 29181,
+        "coverage": 0.7287986298018106,
+        "precision": 0.9798200255187697
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 81001,
+        "known": 80990,
+        "correct": 79108,
+        "coverage": 0.6165726595266912,
+        "precision": 0.9767625632794172
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 11343,
+        "known": 11341,
+        "correct": 10919,
+        "coverage": 0.4718386023294509,
+        "precision": 0.9627898774358522
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.983": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9724496731030965,
+      "Asia": 0.8678602634556698,
+      "Europe": 0.9251621066832634
+    },
+    "calibration": {
+      "answers": 108073,
+      "correct": 106287,
+      "evaluable": 108073,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.5553425896426626,
+      "precision": 0.9834741332247647,
+      "recall": 0.5461650719916138
+    },
+    "test": {
+      "answers": 118561,
+      "correct": 115955,
+      "evaluable": 118545,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.5986810545504123,
+      "precision": 0.9781517567168586,
+      "recall": 0.5856638500118694
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 29426,
+        "known": 29422,
+        "correct": 28876,
+        "coverage": 0.7199902128700758,
+        "precision": 0.9814424580246074
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 79144,
+        "known": 79133,
+        "correct": 77465,
+        "coverage": 0.6024373349166114,
+        "precision": 0.9789215624328662
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 9766,
+        "known": 9765,
+        "correct": 9390,
+        "coverage": 0.4062396006655574,
+        "precision": 0.9615975422427036
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.984": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.972602817966027,
+      "Asia": 0.8935592367608166,
+      "Europe": 0.9261784995716917
+    },
+    "calibration": {
+      "answers": 106191,
+      "correct": 104518,
+      "evaluable": 106191,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.5456717675714007,
+      "precision": 0.9842453691932461,
+      "recall": 0.5370749103316445
+    },
+    "test": {
+      "answers": 117267,
+      "correct": 114789,
+      "evaluable": 117251,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.5921469220398209,
+      "precision": 0.9790023112809273,
+      "recall": 0.5797746339443101
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 28632,
+        "known": 28628,
+        "correct": 28169,
+        "coverage": 0.7005627599706387,
+        "precision": 0.9839667458432304
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 78712,
+        "known": 78701,
+        "correct": 77071,
+        "coverage": 0.5991489879960114,
+        "precision": 0.9792887002706446
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 9698,
+        "known": 9697,
+        "correct": 9325,
+        "coverage": 0.4034109816971714,
+        "precision": 0.9616376198824379
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.985": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9738233844253599,
+      "Asia": 0.894794345994851,
+      "Europe": 0.9295235121061937
+    },
+    "calibration": {
+      "answers": 103369,
+      "correct": 101892,
+      "evaluable": 103369,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.5311706730522183,
+      "precision": 0.9857113834902147,
+      "recall": 0.5235809790037306
+    },
+    "test": {
+      "answers": 115911,
+      "correct": 113549,
+      "evaluable": 115895,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.5852997167196029,
+      "precision": 0.9797575391518184,
+      "recall": 0.5735116597386724
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 28585,
+        "known": 28581,
+        "correct": 28124,
+        "coverage": 0.699412772204551,
+        "precision": 0.9840103565305622
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 77726,
+        "known": 77715,
+        "correct": 76179,
+        "coverage": 0.5916436406263083,
+        "precision": 0.9802354757768771
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 9375,
+        "known": 9374,
+        "correct": 9022,
+        "coverage": 0.38997504159733776,
+        "precision": 0.9624493279283124
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.986": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9745970535570653,
+      "Asia": 0.894794345994851,
+      "Europe": 0.9354890893757867
+    },
+    "calibration": {
+      "answers": 101552,
+      "correct": 100174,
+      "evaluable": 101552,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.5218338591821424,
+      "precision": 0.9864305971325036,
+      "recall": 0.5147528853169995
+    },
+    "test": {
+      "answers": 113803,
+      "correct": 111654,
+      "evaluable": 113787,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.5746552411923025,
+      "precision": 0.98125444910227,
+      "recall": 0.5639404209324761
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 28585,
+        "known": 28581,
+        "correct": 28124,
+        "coverage": 0.699412772204551,
+        "precision": 0.9840103565305622
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 75857,
+        "known": 75846,
+        "correct": 74503,
+        "coverage": 0.577416973046212,
+        "precision": 0.9822930675315772
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 9136,
+        "known": 9135,
+        "correct": 8803,
+        "coverage": 0.3800332778702163,
+        "precision": 0.963656267104543
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.987": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9756994258690961,
+      "Asia": 0.894794345994851,
+      "Europe": 0.9387770864841833
+    },
+    "calibration": {
+      "answers": 99624,
+      "correct": 98346,
+      "evaluable": 99624,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.511926662076195,
+      "precision": 0.9871717658395567,
+      "recall": 0.5053595469821074
+    },
+    "test": {
+      "answers": 112047,
+      "correct": 110000,
+      "evaluable": 112031,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.5657882112938492,
+      "precision": 0.981871089252082,
+      "recall": 0.5555864214678593
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 28585,
+        "known": 28581,
+        "correct": 28124,
+        "coverage": 0.699412772204551,
+        "precision": 0.9840103565305622
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 74584,
+        "known": 74573,
+        "correct": 73301,
+        "coverage": 0.5677270063102768,
+        "precision": 0.982942888176686
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 8653,
+        "known": 8652,
+        "correct": 8351,
+        "coverage": 0.35994176372712144,
+        "precision": 0.9652103559870551
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.988": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9757884918224405,
+      "Asia": 0.9052357613210692,
+      "Europe": 0.9419219180667132
+    },
+    "calibration": {
+      "answers": 97411,
+      "correct": 96273,
+      "evaluable": 97411,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.5005549674727398,
+      "precision": 0.9883175411401176,
+      "recall": 0.49470725465812976
+    },
+    "test": {
+      "answers": 110041,
+      "correct": 108114,
+      "evaluable": 110025,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.5556587910339987,
+      "precision": 0.9826312201772325,
+      "recall": 0.5460606397325104
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 28242,
+        "known": 28238,
+        "correct": 27811,
+        "coverage": 0.6910203082945926,
+        "precision": 0.9848785324739713
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 73041,
+        "known": 73030,
+        "correct": 71844,
+        "coverage": 0.5559818227489667,
+        "precision": 0.9837600985896207
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 8533,
+        "known": 8532,
+        "correct": 8235,
+        "coverage": 0.3549500831946755,
+        "precision": 0.9651898734177216
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.989": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 0.9759175825971892,
+      "Asia": 0.9059652025653394,
+      "Europe": 0.9449893723703522
+    },
+    "calibration": {
+      "answers": 95391,
+      "correct": 94354,
+      "evaluable": 95391,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.49017502029742144,
+      "precision": 0.9891289534652116,
+      "recall": 0.4848463048415773
+    },
+    "test": {
+      "answers": 107327,
+      "correct": 105521,
+      "evaluable": 107312,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.5419542812706717,
+      "precision": 0.9833103473982406,
+      "recall": 0.532963952542818
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 28151,
+        "known": 28147,
+        "correct": 27732,
+        "coverage": 0.6887937362368486,
+        "precision": 0.9852559775464526
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 70457,
+        "known": 70447,
+        "correct": 69368,
+        "coverage": 0.5363126365387104,
+        "precision": 0.9846835209448238
+      },
+      "region/North America": {
+        "total": 24040,
+        "answers": 8494,
+        "known": 8493,
+        "correct": 8197,
+        "coverage": 0.3533277870216306,
+        "precision": 0.9651477687507359
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  },
+  "0.99": {
+    "thresholds": {
+      "other": 0.9865242734989308,
+      "North America": 1.01,
+      "Asia": 0.9210387083718604,
+      "Europe": 0.9490168326377169
+    },
+    "calibration": {
+      "answers": 85017,
+      "correct": 84182,
+      "evaluable": 85017,
+      "total": 194606,
+      "known": 194606,
+      "coverage": 0.43686731138813806,
+      "precision": 0.990178434901255,
+      "recall": 0.4325765906498258
+    },
+    "test": {
+      "answers": 95620,
+      "correct": 94295,
+      "evaluable": 95608,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.48283906542716765,
+      "precision": 0.9862668395950129,
+      "recall": 0.47626383283919815
+    },
+    "regions": {
+      "region/Africa": {
+        "total": 394,
+        "answers": 65,
+        "known": 65,
+        "correct": 65,
+        "coverage": 0.1649746192893401,
+        "precision": 1.0
+      },
+      "region/Asia": {
+        "total": 40870,
+        "answers": 27512,
+        "known": 27508,
+        "correct": 27137,
+        "coverage": 0.6731587961830193,
+        "precision": 0.9865130143958122
+      },
+      "region/Europe": {
+        "total": 131373,
+        "answers": 67883,
+        "known": 67875,
+        "correct": 66934,
+        "coverage": 0.5167195694701346,
+        "precision": 0.9861362799263351
+      },
+      "region/North America": {
+        "total": 24040,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/Oceania": {
+        "total": 1305,
+        "answers": 160,
+        "known": 160,
+        "correct": 159,
+        "coverage": 0.12260536398467432,
+        "precision": 0.99375
+      },
+      "region/South America": {
+        "total": 20,
+        "coverage": 0.0,
+        "precision": null
+      },
+      "region/other": {
+        "total": 35,
+        "coverage": 0.0,
+        "precision": null
+      }
+    }
+  }
+}

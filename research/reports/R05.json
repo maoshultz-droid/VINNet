@@ -1,0 +1,32 @@
+{
+  "distinct": 13074,
+  "bytes": 1708032,
+  "tests": {
+    "1FT": {
+      "http": 200,
+      "candidates": 1,
+      "manufacturer": true,
+      "make_in_candidates": true
+    },
+    "JTD": {
+      "http": 200,
+      "candidates": 1,
+      "manufacturer": true,
+      "make_in_candidates": true
+    },
+    "WVW": {
+      "http": 200,
+      "candidates": 1,
+      "manufacturer": true,
+      "make_in_candidates": true
+    },
+    "KMH": {
+      "http": 200,
+      "candidates": 2,
+      "manufacturer": true,
+      "make_in_candidates": false
+    }
+  },
+  "seconds": 12.998261979000063,
+  "peak_KiB": 39260
+}

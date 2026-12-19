@@ -1,0 +1,22 @@
+# Large or sensitive local datasets
+data/raw/
+data/staging/
+data/processed/
+data/reports/
+data/downloads/
+*.parquet
+*.csv
+*.csv.gz
+*.sqlite
+*.db
+*.duckdb
+*.zip
+*.zst
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+!data/.gitkeep
+*.egg-info/

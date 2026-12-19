@@ -1,0 +1,201 @@
+{
+  "v08_calibration": {
+    "below_threshold": 133151,
+    "no_candidate": 3746,
+    "correct": 249914,
+    "model": 6002,
+    "make": 236,
+    "format": 161
+  },
+  "models": {
+    "catboost": {
+      "policy": {
+        "False": 0.9044553027313874,
+        "True": 0.9304453040721438
+      },
+      "calibration": {
+        "all": {
+          "answers": 261886,
+          "correct": 255407,
+          "evaluable": 261886,
+          "total": 393210,
+          "known": 393210,
+          "coverage": 0.6660207014063732,
+          "precision": 0.9752602277326776,
+          "recall": 0.6495435009282572
+        },
+        "novel": {
+          "answers": 3756,
+          "correct": 3729,
+          "evaluable": 3756,
+          "total": 10869,
+          "known": 10869,
+          "coverage": 0.3455699696384212,
+          "precision": 0.9928115015974441,
+          "recall": 0.3430858404637041
+        },
+        "available": {
+          "answers": 391925,
+          "correct": 337884,
+          "evaluable": 391925,
+          "total": 393210,
+          "known": 393210,
+          "coverage": 0.9967320261437909,
+          "precision": 0.8621139248580724,
+          "recall": 0.8592965590905622
+        }
+      },
+      "test": {
+        "all": {
+          "answers": 134972,
+          "correct": 130841,
+          "evaluable": 134949,
+          "total": 198037,
+          "known": 197989,
+          "coverage": 0.6815494074339643,
+          "precision": 0.9695588703880725,
+          "recall": 0.6608498451934198
+        },
+        "novel": {
+          "answers": 2784,
+          "correct": 2729,
+          "evaluable": 2783,
+          "total": 7898,
+          "known": 7894,
+          "coverage": 0.3524943023550266,
+          "precision": 0.9805964786201941,
+          "recall": 0.34570559918925764
+        },
+        "available": {
+          "answers": 196615,
+          "correct": 171346,
+          "evaluable": 196569,
+          "total": 198037,
+          "known": 197989,
+          "coverage": 0.9928195236243732,
+          "precision": 0.8716837344647427,
+          "recall": 0.8654319179348348
+        }
+      },
+      "audit": {
+        "below_threshold": 61620,
+        "no_candidate": 1420,
+        "correct": 130841,
+        "model": 3786,
+        "missing": 48,
+        "make": 177,
+        "format": 145
+      },
+      "still_unseen": {
+        "answers": 548,
+        "correct": 534,
+        "evaluable": 548,
+        "total": 4400,
+        "known": 4397,
+        "coverage": 0.12454545454545454,
+        "precision": 0.9744525547445255,
+        "recall": 0.12144644075506027
+      }
+    },
+    "mlp": {
+      "policy": {
+        "False": 0.9047549962997437,
+        "True": 0.9328795671463013
+      },
+      "calibration": {
+        "all": {
+          "answers": 258025,
+          "correct": 251629,
+          "evaluable": 258025,
+          "total": 393210,
+          "known": 393210,
+          "coverage": 0.656201520815849,
+          "precision": 0.9752117042922197,
+          "recall": 0.6399354034739706
+        },
+        "novel": {
+          "answers": 3964,
+          "correct": 3917,
+          "evaluable": 3964,
+          "total": 10869,
+          "known": 10869,
+          "coverage": 0.36470696476216763,
+          "precision": 0.9881432896064581,
+          "recall": 0.36038273990247494
+        },
+        "available": {
+          "answers": 391925,
+          "correct": 337851,
+          "evaluable": 391925,
+          "total": 393210,
+          "known": 393210,
+          "coverage": 0.9967320261437909,
+          "precision": 0.8620297250749506,
+          "recall": 0.8592126344701304
+        }
+      },
+      "test": {
+        "all": {
+          "answers": 133661,
+          "correct": 129621,
+          "evaluable": 133639,
+          "total": 198037,
+          "known": 197989,
+          "coverage": 0.6749294323787979,
+          "precision": 0.9699339264735594,
+          "recall": 0.6546878867007763
+        },
+        "novel": {
+          "answers": 2981,
+          "correct": 2902,
+          "evaluable": 2980,
+          "total": 7898,
+          "known": 7894,
+          "coverage": 0.3774373259052925,
+          "precision": 0.9738255033557047,
+          "recall": 0.36762097795794274
+        },
+        "available": {
+          "answers": 196615,
+          "correct": 171306,
+          "evaluable": 196569,
+          "total": 198037,
+          "known": 197989,
+          "coverage": 0.9928195236243732,
+          "precision": 0.8714802435785908,
+          "recall": 0.8652298865088465
+        }
+      },
+      "audit": {
+        "below_threshold": 62930,
+        "no_candidate": 1420,
+        "correct": 129621,
+        "model": 3720,
+        "missing": 48,
+        "make": 182,
+        "format": 116
+      },
+      "still_unseen": {
+        "answers": 694,
+        "correct": 665,
+        "evaluable": 694,
+        "total": 4400,
+        "known": 4397,
+        "coverage": 0.15772727272727272,
+        "precision": 0.9582132564841499,
+        "recall": 0.15123948146463498
+      }
+    }
+  },
+  "epochs": 97,
+  "selected": "catboost",
+  "v08_test": {
+    "below_threshold": 62516,
+    "no_candidate": 3075,
+    "correct": 128502,
+    "model": 3605,
+    "missing": 48,
+    "make": 147,
+    "format": 144
+  }
+}

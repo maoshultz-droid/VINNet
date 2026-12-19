@@ -1,0 +1,60 @@
+[
+  {
+    "id": "drom_hf",
+    "name": "Drom.ru archive 2007-2025",
+    "url": "https://huggingface.co/datasets/zavzyatiy/cars_from_drom.ru_archive_2007-2025",
+    "host": "huggingface",
+    "dataset_id": "zavzyatiy/cars_from_drom.ru_archive_2007-2025",
+    "region": "RU/CIS (vehicle origin worldwide)",
+    "expected_vin_column": "VIN",
+    "status": "prefix_audited",
+    "rights": "review_source_and_upstream_rights_before_training",
+    "notes": "See research/reports/R02.md. Excluded from training."
+  },
+  {
+    "id": "carscom_hf",
+    "name": "Cars.com US used-car listings",
+    "url": "https://huggingface.co/datasets/KTHESAT/usa-used-car-market-cars-com",
+    "host": "huggingface",
+    "dataset_id": "KTHESAT/usa-used-car-market-cars-com",
+    "region": "US",
+    "expected_vin_column": "vin",
+    "status": "full_audit",
+    "rights": "verify_license_and_underlying_site_terms",
+    "notes": "See research/reports/R02.md. Excluded from training."
+  },
+  {
+    "id": "craigslist_kaggle",
+    "name": "Craigslist Cars and Trucks",
+    "url": "https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data",
+    "host": "kaggle",
+    "dataset_id": "austinreese/craigslist-carstrucks-data",
+    "region": "US",
+    "expected_vin_column": "VIN",
+    "status": "candidate_unprofiled",
+    "rights": "verify_license_and_underlying_site_terms",
+    "notes": "Historical used-car listings."
+  },
+  {
+    "id": "vpic",
+    "name": "NHTSA vPIC",
+    "url": "https://vpic.nhtsa.dot.gov/Downloads",
+    "host": "government",
+    "dataset_id": null,
+    "region": "US-oriented",
+    "expected_vin_column": null,
+    "status": "reference_source",
+    "rights": "review_dataset_terms",
+    "notes": "Official VIN-decoding rules and reference data; import separately."
+  },
+  {
+    "id": "ua_mvs",
+    "name": "Міністерство внутрішніх справ України",
+    "host": "government",
+    "url": "https://data.gov.ua/dataset/0ffd8b75-0628-48cc-952a-9302f9799ec0",
+    "region": "UA registration",
+    "expected_vin_column": "VIN",
+    "status": "bounded_research",
+    "rights": "CC Attribution. See R03.md and registry.py for revisions."
+  }
+]

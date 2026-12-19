@@ -1,0 +1,135 @@
+{
+  "Make": {
+    "known": 20,
+    "answered": 19,
+    "match": 19,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "ModelYear": {
+    "known": 20,
+    "answered": 20,
+    "match": 20,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "Doors": {
+    "known": 18,
+    "answered": 18,
+    "match": 18,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "Series": {
+    "known": 5,
+    "answered": 5,
+    "match": 5,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "Trim2": {
+    "known": 0,
+    "answered": 0,
+    "match": 0,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "Series2": {
+    "known": 0,
+    "answered": 0,
+    "match": 0,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "BodyClass": {
+    "known": 19,
+    "answered": 19,
+    "match": 19,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "EngineCylinders": {
+    "known": 18,
+    "answered": 18,
+    "match": 18,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "DisplacementCC": {
+    "known": 18,
+    "answered": 18,
+    "match": 18,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "DisplacementCI": {
+    "known": 18,
+    "answered": 18,
+    "match": 18,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "DisplacementL": {
+    "known": 18,
+    "answered": 18,
+    "match": 18,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "DriveType": {
+    "known": 8,
+    "answered": 8,
+    "match": 8,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "EngineModel": {
+    "known": 13,
+    "answered": 13,
+    "match": 13,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "FuelTypePrimary": {
+    "known": 19,
+    "answered": 19,
+    "match": 19,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "Model": {
+    "known": 19,
+    "answered": 19,
+    "match": 19,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "TransmissionStyle": {
+    "known": 9,
+    "answered": 9,
+    "match": 9,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "Trim": {
+    "known": 13,
+    "answered": 13,
+    "match": 13,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "TransmissionSpeeds": {
+    "known": 6,
+    "answered": 6,
+    "match": 6,
+    "unverified": 0,
+    "disagree": 0
+  },
+  "EngineHP": {
+    "known": 13,
+    "answered": 13,
+    "match": 13,
+    "unverified": 0,
+    "disagree": 0
+  }
+}

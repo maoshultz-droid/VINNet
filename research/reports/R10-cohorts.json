@@ -1,0 +1,84 @@
+{
+  "bef7b47b": 270748,
+  "fb6d9eb4": 443561,
+  "funnel": [
+    {
+      "segment": "car",
+      "n": 9510412,
+      "format_screened": 9437568
+    },
+    {
+      "segment": "light_proxy",
+      "n": 468761,
+      "format_screened": 463259
+    },
+    {
+      "segment": "other",
+      "n": 1040968,
+      "format_screened": 952897
+    },
+    {
+      "segment": "other_truck",
+      "n": 528217,
+      "format_screened": 477030
+    }
+  ],
+  "cohorts": [
+    {
+      "cohort": "calibration",
+      "vehicles": 394290,
+      "observations": 465435,
+      "mixed": 897,
+      "make_conflicts": 4,
+      "model_conflicts": 219,
+      "usable": 393210
+    },
+    {
+      "cohort": "prior",
+      "vehicles": 46897,
+      "observations": 48807,
+      "mixed": 28,
+      "make_conflicts": 0,
+      "model_conflicts": 9,
+      "usable": 46860
+    },
+    {
+      "cohort": "prior_june",
+      "vehicles": 52355,
+      "observations": 54613,
+      "mixed": 40,
+      "make_conflicts": 0,
+      "model_conflicts": 11,
+      "usable": 52304
+    },
+    {
+      "cohort": "test",
+      "vehicles": 198342,
+      "observations": 216312,
+      "mixed": 305,
+      "make_conflicts": 1,
+      "model_conflicts": 54,
+      "usable": 197989
+    },
+    {
+      "cohort": "train",
+      "vehicles": 4213811,
+      "observations": 7187515,
+      "mixed": 8592,
+      "make_conflicts": 182,
+      "model_conflicts": 4924,
+      "usable": 4200463
+    },
+    {
+      "cohort": "tune",
+      "vehicles": 333019,
+      "observations": 388190,
+      "mixed": 697,
+      "make_conflicts": 2,
+      "model_conflicts": 124,
+      "usable": 332205
+    }
+  ],
+  "seconds": 82.3370402190003,
+  "peak_KiB": 1732444
+}

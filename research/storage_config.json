@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "repo_id": "Mao2/VINNet-Datasets",
+  "repo_type": "dataset",
+  "require_private": true,
+  "token_env": "HF_TOKEN",
+  "allow_real_upload": false,
+  "require_rights_review": true,
+  "synthetic_probe_prefix": "_checks/synthetic",
+  "reserved_splits": [
+    "nz_holdout",
+    "ua_2026_07_08"
+  ],
+  "status": "private synthetic roundtrip passed; general uploads disabled",
+  "catalog_pins": {
+    "uk_dft_vehicle_stats": "f01052526011cdf21fc78001c5a34e58924950664e5789f767842b277f78014a",
+    "nl_rdw_vehicle": "7475eb6124ac1a80c5bef226924fae846115f5466615f3acf34389b4ce57f132",
+    "ua_mvs_groups": "c08990fc892e8210f5877494b9b968f7ec7d574d542698ded3049449a485c77e"
+  }
+}

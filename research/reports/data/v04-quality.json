@@ -1,0 +1,49 @@
+{
+  "wa": {
+    "records": 304258,
+    "vin10": 18769,
+    "wmi": 117,
+    "families": 1040,
+    "makes": 52,
+    "pairs": 206,
+    "first_year": "1999",
+    "last_year": "2027",
+    "zero_range": 200807,
+    "absent_from_train": 531,
+    "multi_label_families": 24
+  },
+  "ru": {
+    "records": 2653755,
+    "brands": 376,
+    "labels": 374,
+    "year_labels": 97,
+    "categories": 118,
+    "brands_with_multiple_models": 0
+  },
+  "nl": {
+    "records": 100000,
+    "makes": 1265,
+    "pairs": 11248,
+    "approvals": 15758,
+    "with_approval": 42547,
+    "new_tuples": 49996
+  },
+  "kz": {
+    "fuel": 6140703,
+    "class": 6140703,
+    "displacement": 6140703,
+    "age": 6140703
+  },
+  "sales": {
+    "vin10": 127164,
+    "absent_from_train": 5426,
+    "raw_pairs": 1022,
+    "conflicting_pairs": 42
+  },
+  "prefix_union": {
+    "vin10": 145640,
+    "families": 11982,
+    "absent_from_train": 5957,
+    "wmi": 339
+  }
+}

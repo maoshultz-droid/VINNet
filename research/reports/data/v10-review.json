@@ -1,0 +1,14 @@
+{
+  "development": {
+    "prefixes": 3975,
+    "families": 1520,
+    "labels": 256
+  },
+  "validation": {
+    "prefixes": 512,
+    "families": 208,
+    "labels": 101
+  },
+  "training": false,
+  "sha256": "1a966bda4536e388af25b8025ac1b569c090711578365b78a6cd0bde2670dc46"
+}
