@@ -1,0 +1,244 @@
+{
+  "model_sha256": "2913b5c22c4dec0a9451f250f4ae2d6a5036d494dbc1a7fb4073820b2b8608fd",
+  "policy": {
+    "primary": 0.9343641568837838,
+    "wide": 0.9156658820693945,
+    "extra": 1.01
+  },
+  "calibration": {
+    "old": {
+      "answers": 257500,
+      "correct": 251132,
+      "evaluable": 257500,
+      "total": 393210,
+      "known": 393210,
+      "coverage": 0.6548663563998881,
+      "precision": 0.9752699029126214,
+      "recall": 0.6386714478268609
+    },
+    "primary": {
+      "answers": 245678,
+      "correct": 240275,
+      "evaluable": 245678,
+      "total": 393210,
+      "known": 393210,
+      "coverage": 0.6248009969227639,
+      "precision": 0.9780077988261057,
+      "recall": 0.6110602477047888
+    },
+    "wide": {
+      "answers": 260581,
+      "correct": 252769,
+      "evaluable": 260581,
+      "total": 393210,
+      "known": 393210,
+      "coverage": 0.6627018641438417,
+      "precision": 0.9700208380503567,
+      "recall": 0.642834617634343
+    },
+    "supplement": {
+      "answers": 257500,
+      "correct": 251132,
+      "evaluable": 257500,
+      "total": 393210,
+      "known": 393210,
+      "coverage": 0.6548663563998881,
+      "precision": 0.9752699029126214,
+      "recall": 0.6386714478268609
+    }
+  },
+  "test": {
+    "old": {
+      "answers": 133208,
+      "correct": 129300,
+      "evaluable": 133187,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6726419810439463,
+      "precision": 0.9708154699783011,
+      "recall": 0.6530665845072201
+    },
+    "primary": {
+      "answers": 126896,
+      "correct": 123329,
+      "evaluable": 126877,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.640769149199392,
+      "precision": 0.972035908793556,
+      "recall": 0.6229083433928148
+    },
+    "wide": {
+      "answers": 133813,
+      "correct": 129329,
+      "evaluable": 133792,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6756969657185273,
+      "precision": 0.9666422506577373,
+      "recall": 0.6532130572910616
+    },
+    "supplement": {
+      "answers": 133208,
+      "correct": 129300,
+      "evaluable": 133187,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6726419810439463,
+      "precision": 0.9708154699783011,
+      "recall": 0.6530665845072201
+    }
+  },
+  "groups": {
+    "all": {
+      "vehicles": 198037,
+      "known": 197989,
+      "before_candidates": 173120,
+      "after_candidates": 188989,
+      "old_answers": 133208,
+      "old_evaluable": 133187,
+      "old_correct": 129300,
+      "new_answers": 126896,
+      "new_evaluable": 126877,
+      "new_correct": 123329
+    },
+    "ВАЗ": {
+      "vehicles": 10281,
+      "known": 10280,
+      "before_candidates": 8829,
+      "after_candidates": 10176,
+      "old_answers": 4047,
+      "old_evaluable": 4047,
+      "old_correct": 3892,
+      "new_answers": 2840,
+      "new_evaluable": 2840,
+      "new_correct": 2765
+    },
+    "MERCEDES-BENZ": {
+      "vehicles": 8155,
+      "known": 8145,
+      "before_candidates": 4269,
+      "after_candidates": 6232,
+      "old_answers": 1290,
+      "old_evaluable": 1290,
+      "old_correct": 1165,
+      "new_answers": 1150,
+      "new_evaluable": 1149,
+      "new_correct": 1059
+    },
+    "TOYOTA": {
+      "vehicles": 9843,
+      "known": 9841,
+      "before_candidates": 8832,
+      "after_candidates": 9634,
+      "old_answers": 5815,
+      "old_evaluable": 5814,
+      "old_correct": 5724,
+      "new_answers": 5999,
+      "new_evaluable": 5998,
+      "new_correct": 5908
+    },
+    "VOLKSWAGEN": {
+      "vehicles": 23048,
+      "known": 23046,
+      "before_candidates": 20410,
+      "after_candidates": 22605,
+      "new_answers": 14732,
+      "new_evaluable": 14730,
+      "new_correct": 14310,
+      "old_answers": 16089,
+      "old_evaluable": 16087,
+      "old_correct": 15637
+    },
+    "BMW": {
+      "vehicles": 8941,
+      "known": 8939,
+      "before_candidates": 6620,
+      "after_candidates": 8226,
+      "old_answers": 3164,
+      "old_evaluable": 3164,
+      "old_correct": 2709,
+      "new_answers": 3129,
+      "new_evaluable": 3129,
+      "new_correct": 2704,
+      "format_only": 50,
+      "also_correct_for_other_vehicles_at_key": 422,
+      "corrected": 0,
+      "abstained": 109
+    }
+  },
+  "bmw_confusions": [
+    [
+      "X3 XDRIVE 28I",
+      "X3",
+      74
+    ],
+    [
+      "X7 XDRIVE40D",
+      "X7 XDRIVE 40D",
+      50
+    ],
+    [
+      "X5 XDRIVE 35D",
+      "X5",
+      47
+    ],
+    [
+      "X3 SDRIVE30I",
+      "X3",
+      37
+    ],
+    [
+      "X1 XDRIVE 28I",
+      "X1",
+      37
+    ],
+    [
+      "X5 XDRIVE 35I",
+      "X5",
+      17
+    ],
+    [
+      "X2 XDRIVE20D",
+      "X2",
+      14
+    ],
+    [
+      "X3 XDRIVE 20D",
+      "X3",
+      14
+    ],
+    [
+      "X5 XDRIVE 30D",
+      "X5",
+      13
+    ],
+    [
+      "X3 M40I",
+      "X3",
+      10
+    ]
+  ],
+  "novel": {
+    "old": {
+      "answers": 2784,
+      "correct": 2729,
+      "evaluable": 2783,
+      "total": 7898,
+      "known": 7894,
+      "coverage": 0.3524943023550266,
+      "precision": 0.9805964786201941,
+      "recall": 0.34570559918925764
+    },
+    "primary": {
+      "answers": 2625,
+      "correct": 2528,
+      "evaluable": 2624,
+      "total": 7898,
+      "known": 7894,
+      "coverage": 0.33236262344897444,
+      "precision": 0.9634146341463414,
+      "recall": 0.3202432227007854
+    }
+  }
+}

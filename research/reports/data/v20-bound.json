@@ -1,0 +1,17 @@
+{
+  "unrestricted": {
+    "total": 198037,
+    "max_answers": 163934,
+    "max_coverage": 0.8277984454486025
+  },
+  "old": {
+    "total": 198037,
+    "max_answers": 158751,
+    "max_coverage": 0.8016275832707275
+  },
+  "expanded": {
+    "total": 198037,
+    "max_answers": 160741,
+    "max_coverage": 0.8116721319163687
+  }
+}
