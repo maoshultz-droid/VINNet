@@ -1,0 +1,22 @@
+{
+  "body": {
+    "total": 198037,
+    "max_answers": 178582,
+    "max_coverage": 0.9017628559321542
+  },
+  "fuel": {
+    "total": 198037,
+    "max_answers": 141890,
+    "max_coverage": 0.7164838553048776
+  },
+  "cc": {
+    "total": 198037,
+    "max_answers": 151083,
+    "max_coverage": 0.7629068230438704
+  },
+  "manufacture_year": {
+    "total": 198037,
+    "max_answers": 69551,
+    "max_coverage": 0.35120488078293327
+  }
+}

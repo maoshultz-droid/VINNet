@@ -1,0 +1,191 @@
+{
+  "makes": [
+    "VOLKSWAGEN",
+    "RENAULT",
+    "ВАЗ",
+    "NISSAN",
+    "SKODA",
+    "AUDI",
+    "TOYOTA",
+    "FORD",
+    "HYUNDAI",
+    "MERCEDES-BENZ",
+    "BMW",
+    "OPEL"
+  ],
+  "fields": {
+    "body": {
+      "files": {
+        "-1": "9f3afdda5abdc80862639b8819252a11cd49370cf0425f1d880f723d0063fcf2",
+        "0": "2f1cfd259720aded4d9460ce8827fcaf5a983ffb5f0fafd22557772f5d02fe46",
+        "1": "e87b2c4a578993b571f1bfb930ab326553baf6e9be12231edef5cb2d70650900",
+        "2": "7dff3d166cf0d02c2f2c3af4cdeef6700be0b6a8142e7a611e8c9f6b0799cc44",
+        "3": "c6f01482dcb692a48ba5034bae285418247ada356f751d745eea0594ab301f31",
+        "4": "0c8b65701ec450f7ee6517df856e367bf3d2be6b8165d7ac60403057355f810b",
+        "5": "9148581c672c566f71a4dda2987feb467fa49afff7cf3277c09dea73fbfb9348",
+        "6": "3f8478ec253e2ba1fcf545a5308b7a4b7f6a5d06a03bba9f7ca75b5c0c3e8a68",
+        "7": "3668137e1eb39e48433174eea2b4a123e0ce78bc78367c35dfc6551a46f32468",
+        "8": "8f38719e0a686e3d3ee6c3b7a691e8fa3da0a5b0f627be6b8f9ccca2c2edb338",
+        "9": "4b3d576b03341f8b0d086a0aea94d3b7c8dc6ec35b42f61ea04114de7794bc8e",
+        "10": "62954a030a48fc21b638bddec1146951231d358f9868ef92fe4d26a6445e892d",
+        "11": "d76582498345473286de9c8d4d54c644a95bc551fe9deb1eee068c1bed1dcb1e"
+      },
+      "pooled": {
+        "cutoff": 0.8181424135668215,
+        "calibration": {
+          "answers": 322403,
+          "correct": 315247,
+          "evaluable": 322337,
+          "total": 393210,
+          "known": 392991,
+          "coverage": 0.8199257394267694,
+          "precision": 0.9780043867132845,
+          "recall": 0.8021735866724683
+        }
+      },
+      "specialist": {
+        "cutoff": 0.8123142185516289,
+        "calibration": {
+          "answers": 322236,
+          "correct": 315087,
+          "evaluable": 322174,
+          "total": 393210,
+          "known": 392991,
+          "coverage": 0.819501029983978,
+          "precision": 0.9780025700397922,
+          "recall": 0.801766452666855
+        }
+      }
+    },
+    "fuel": {
+      "files": {
+        "-1": "8b9037bd5905f659ff8916e8270d96f63fceedc1aa69d0b061df5c44eddfb977",
+        "0": "8043a63454fe74fb9f2a7027b7f7096e6ca5651db03c3663957d798a6ef12a49",
+        "1": "5f873f31f0933e24adb9778719399f537913b29cb72fe56ccbb64457d684fd74",
+        "2": "2b1087ff0067fc0e99189fab54a7e748eea49f3ec8ec128308f567a2fa9f4610",
+        "3": "172c9be04661133e046c4fa5bfc948b60caef73a5f278dbd9385bc61f89b6fd1",
+        "4": "dbd445de24e49ff26bec41dd0141039af45b4d14bf2ab3f56f0097f21d7afd04",
+        "5": "897a69b87651ba4918caa2bd494e44a0bd3666b2eb12c8c2858c792d006b6d7f",
+        "6": "2cb64b8389a461d5b040c0c64bde754f69eda3116d8008c37fce7936f3e90b89",
+        "7": "65bf1dff6fecde95c49d3292797da53bc9752a91246abf3548e6157bc6f648e9",
+        "8": "98f214a4b01a8ac956fee3fb9f581831df6bf87fad1ab49f9c58e6a3547a2167",
+        "9": "81b50a2f107b8c2e6234e958f2f7c9a65f25535ae2aa14db8b64d8368e1dfd7a",
+        "10": "979ff684cc70f44fec0c6995c8b9120ecba284d7b7bf21f2a049b56e874742ee",
+        "11": "56d86d3184719385f245138bcde3646de4d278292925936c3a5e1e81cf410196"
+      },
+      "pooled": {
+        "cutoff": 0.8344537892749242,
+        "calibration": {
+          "answers": 250722,
+          "correct": 245462,
+          "evaluable": 250471,
+          "total": 393210,
+          "known": 391823,
+          "coverage": 0.6376287479972533,
+          "precision": 0.9800016768408318,
+          "recall": 0.6264614379451946
+        }
+      },
+      "specialist": {
+        "cutoff": 0.8244514872875548,
+        "calibration": {
+          "answers": 250695,
+          "correct": 245429,
+          "evaluable": 250437,
+          "total": 393210,
+          "known": 391823,
+          "coverage": 0.6375600823987182,
+          "precision": 0.9800029548349485,
+          "recall": 0.6263772162430485
+        }
+      }
+    },
+    "cc": {
+      "files": {
+        "-1": "738332aa3e4d1ec3bbeb495a84da16c50cba1f089ddb5f5ca0cb3327972dd0fe",
+        "0": "e0422aed6d9847477d8fcfaeb6d3b0306a338abc56557f3f17998a86a9d0ef30",
+        "1": "4e8ff09cf643e4bc8292ad17e69e771a5616b824e8325b8dfd5f75b6dac32e24",
+        "2": "6772a99a5f9b7246e8ef5c71f85e27b0a4d097975f21e438e74a008ef8a1ad08",
+        "3": "c6d1817aa0d46a451e774b51b0d243421f10c31a818c1aebfdb23662355958ee",
+        "4": "e9e54df9fb3e1d4772c1c80f060c9dcaf6510067e355e5dd3c15b6ee23cf5439",
+        "5": "d4e8b09d3c63a4d6e87d8def79524c6b61eb04cf31924da23ef04ceb720992ce",
+        "6": "ae8d50d5413b68c62727b4130fce3a48443de8b3f7eda893816863f7e34de8c5",
+        "7": "b8b7496799aafdde3dcb4aadfe623adf0396275232b7fb0074dee74461ee5aa5",
+        "8": "dfb49ec6655907f004a55037b132215ff13c8ffe94ad2d46aef900d9aa2dea1b",
+        "9": "acfd77addd084ace702a7527d4c04135f85c920835c4c81834648a68c27bd544",
+        "10": "75cbd1a7974158170405daffe98fd9717eb4349a256f4df945899295f9093a32",
+        "11": "1def271ee623c9e353db4a969d8cd65b12ade69f827ae73e116e2ce51e35a7f8"
+      },
+      "pooled": {
+        "cutoff": 0.9204262005881118,
+        "calibration": {
+          "answers": 178624,
+          "correct": 171842,
+          "evaluable": 175348,
+          "total": 393210,
+          "known": 315487,
+          "coverage": 0.45427125454591694,
+          "precision": 0.9800054748272008,
+          "recall": 0.5446880537074428
+        }
+      },
+      "specialist": {
+        "cutoff": 0.9171822136365053,
+        "calibration": {
+          "answers": 179982,
+          "correct": 172774,
+          "evaluable": 176298,
+          "total": 393210,
+          "known": 315487,
+          "coverage": 0.45772487983520255,
+          "precision": 0.9800111175396204,
+          "recall": 0.5476422166365017
+        }
+      }
+    },
+    "manufacture_year": {
+      "files": {
+        "-1": "dbedf96e9b0c38f92df091a180495f339a93beabb096c18cd43f5f64885c0082",
+        "0": "7e65e12f4a455c33e788b21bbb719441fc558b5f87c20fa3f1193a74373dcebf",
+        "1": "0b440f52230ee35c7fcfd8051df4e5bef362909140843d05d85f6a89736427d3",
+        "2": "0320ce475c3fc46554e6a1afc82db72d0c58f2b2269690600826be1c4744c97b",
+        "3": "1ec186ef8251944dd2c137313d74a72f3ab2184efa6ef2f4282fa12fa1efdeed",
+        "4": "c23c5ab5710f82277ef7457de9e522e3c3a2984eddb605f20b6be17834acde9a",
+        "5": "8a2ed18f53536a34c8a8cf6bcca5cc091f5c486872fdf5caadf0e91fd49a58ce",
+        "6": "326bcf9e6cb5dbc180e1fe377448d37fb9f5b121f41c93cf2492072944e20928",
+        "7": "72cd22027a65f803e9f2face60015fb933a5813efdb3ae99516dedf6324d9825",
+        "8": "2171da4068749136586684043c3eb416dfe274aa10d67a5f6e6e66430c7b35ea",
+        "9": "2622882f072645c524ed3be3b21bcb8ddd0c7d8398cafc1e666ffe83127f4b54",
+        "10": "6d6618c46e808af57bbe62239d9796ca46fb9e8d137a58bd59e7507c9921433e",
+        "11": "590465cb27ff2f62905b7b002f8a3a8e223fab10df24cfe74cd03fb2870fe552"
+      },
+      "pooled": {
+        "cutoff": 0.9400086378507091,
+        "calibration": {
+          "answers": 55362,
+          "correct": 54528,
+          "evaluable": 55358,
+          "total": 393210,
+          "known": 393197,
+          "coverage": 0.14079499504081788,
+          "precision": 0.9850066837674771,
+          "recall": 0.13867857587926663
+        }
+      },
+      "specialist": {
+        "cutoff": 0.9362339115204441,
+        "calibration": {
+          "answers": 53886,
+          "correct": 53076,
+          "evaluable": 53882,
+          "total": 393210,
+          "known": 393197,
+          "coverage": 0.13704127565423058,
+          "precision": 0.9850413867339742,
+          "recall": 0.13498577049163651
+        }
+      }
+    }
+  },
+  "inputs": "7b396010ba491d9a7c90b00796aab87e6d22bfd6ec7e271cebc409fe43f30672"
+}

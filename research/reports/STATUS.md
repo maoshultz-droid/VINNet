@@ -1,5 +1,7 @@
 # VINNet Research v0.2 — 2026-12-15 UTC
 
+[2.5 technical rankers](data/V25.md) evaluated on development data. No serving change.
+
 [2.4 technical audit](data/V24.md) includes power availability and an electric displacement guard experiment. Runtime unchanged.
 
 [2.3 temporal check](data/V23.md) completed. July–August 2026 consumed, no tuning. Primary coverage missed 80%. Hold rollout.
