@@ -1,5 +1,7 @@
 # VINNet Research v0.2 — 2026-12-15 UTC
 
+[2.1 family decoder](data/V21.md) is opt-in. Exact-pair performance unchanged.
+
 [2.0 candidate experiment](data/V20.md) completed. Keep service 1.8.
 
 Latest [1.9 audit](data/V19.md) and [development plan](../ROADMAP_v1.9.md).

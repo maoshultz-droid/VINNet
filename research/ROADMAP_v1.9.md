@@ -25,7 +25,11 @@ separate split. Target at least 80% joint coverage at 97% conditional precision.
 Report per-make errors, correct fraction, support and unseen-family performance.
 Freeze artifacts before independent evaluation. Keep July–August 2026 and NZ sealed.
 
-## 2.1 — International validation (#3, #11, #21–#25, #27–#32)
+## 2.1 — Family decoder (#15, #16)
+
+[Local experiment](reports/data/V21.md) completed. Review numeric aliases and Mercedes-Benz gaps before independent validation. Preserve the exact metric.
+
+## International validation (#3, #11, #21–#25, #27–#32)
 
 Separate registration market from WMI. Prioritize CIS, Europe and Asia,
 with a separate US passenger track. Require eligible labeled cohorts,
