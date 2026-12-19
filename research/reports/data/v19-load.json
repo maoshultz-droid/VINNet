@@ -1,0 +1,52 @@
+[
+  {
+    "clients": 1,
+    "requests": 1200,
+    "errors": 0,
+    "mismatches": 0,
+    "success_rps": 232.5,
+    "p50_ms": 3.94,
+    "p95_ms": 6.8,
+    "p99_ms": 10.08
+  },
+  {
+    "clients": 4,
+    "requests": 1200,
+    "errors": 0,
+    "mismatches": 0,
+    "success_rps": 308.6,
+    "p50_ms": 12.14,
+    "p95_ms": 17.24,
+    "p99_ms": 22.1
+  },
+  {
+    "clients": 8,
+    "requests": 1200,
+    "errors": 0,
+    "mismatches": 0,
+    "success_rps": 293.7,
+    "p50_ms": 25.5,
+    "p95_ms": 36.26,
+    "p99_ms": 88.69
+  },
+  {
+    "clients": 16,
+    "requests": 1200,
+    "errors": 0,
+    "mismatches": 0,
+    "success_rps": 319.5,
+    "p50_ms": 47.7,
+    "p95_ms": 59.35,
+    "p99_ms": 173.86
+  },
+  {
+    "clients": 32,
+    "requests": 1200,
+    "errors": 0,
+    "mismatches": 0,
+    "success_rps": 301.6,
+    "p50_ms": 90.18,
+    "p95_ms": 164.63,
+    "p99_ms": 231.07
+  }
+]

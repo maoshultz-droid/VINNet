@@ -1,5 +1,7 @@
 # VINNet Research v0.2 — 2026-12-15 UTC
 
+Latest [1.9 audit](data/V19.md) and [development plan](../ROADMAP_v1.9.md).
+
 Latest experiment [v1.8 local feedback queue](data/V18.md). [Private Docker deployment](data/DOCKER.md). [RAM benchmark](data/RAM.md).
 
 [Roadmap](../ROADMAP_v0.2.md) · [R10](R10.md) · [#10](https://github.com/maoshultz-droid/VINNet/issues/10)
