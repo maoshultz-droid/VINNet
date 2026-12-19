@@ -1,5 +1,7 @@
 # VINNet Research v0.2 — 2026-12-15 UTC
 
+[2.2 expanded families](data/V22.md) reached the provisional standalone family target. Independent validation pending.
+
 [2.1 family decoder](data/V21.md) is opt-in. Exact-pair performance unchanged.
 
 [2.0 candidate experiment](data/V20.md) completed. Keep service 1.8.

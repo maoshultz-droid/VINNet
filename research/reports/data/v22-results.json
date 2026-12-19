@@ -1,0 +1,879 @@
+{
+  "labels": 8107,
+  "families": 7180,
+  "changed": 537446,
+  "policy": {
+    "extra": 0.9592559890170703,
+    "standalone": 0.9012570995259972,
+    "model": "b6904cae2f28944364e356f68ca9a348f7e73ec21973ed799a0dba369e706843"
+  },
+  "calibration": {
+    "exact": {
+      "answers": 257500,
+      "correct": 251132,
+      "evaluable": 257500,
+      "total": 393210,
+      "known": 393210,
+      "coverage": 0.6548663563998881,
+      "precision": 0.9752699029126214,
+      "recall": 0.6386714478268609
+    },
+    "mapped": {
+      "answers": 257500,
+      "correct": 253253,
+      "evaluable": 257500,
+      "total": 393210,
+      "known": 393210,
+      "coverage": 0.6548663563998881,
+      "precision": 0.9835067961165048,
+      "recall": 0.6440655120673432
+    },
+    "standalone": {
+      "answers": 307605,
+      "correct": 300537,
+      "evaluable": 307605,
+      "total": 393210,
+      "known": 393210,
+      "coverage": 0.7822919050888838,
+      "precision": 0.9770224801287365,
+      "recall": 0.7643167772945754
+    },
+    "augmented": {
+      "answers": 295144,
+      "correct": 290332,
+      "evaluable": 295144,
+      "total": 393210,
+      "known": 393210,
+      "coverage": 0.7506014597797614,
+      "precision": 0.9836960941099938,
+      "recall": 0.738363724218611
+    },
+    "added": {
+      "answers": 37644,
+      "correct": 37079,
+      "evaluable": 37644,
+      "total": 393210,
+      "known": 393210,
+      "coverage": 0.09573510337987336,
+      "precision": 0.9849909680161513,
+      "recall": 0.09429821215126777
+    }
+  },
+  "test": {
+    "exact": {
+      "answers": 133208,
+      "correct": 129300,
+      "evaluable": 133187,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6726419810439463,
+      "precision": 0.9708154699783011,
+      "recall": 0.6530665845072201
+    },
+    "mapped": {
+      "answers": 133208,
+      "correct": 130458,
+      "evaluable": 133187,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.6726419810439463,
+      "precision": 0.9795100122384317,
+      "recall": 0.6589153942895818
+    },
+    "standalone": {
+      "answers": 159415,
+      "correct": 155483,
+      "evaluable": 159381,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.8049758378484828,
+      "precision": 0.9755428815228917,
+      "recall": 0.7853113051735198
+    },
+    "augmented": {
+      "answers": 154599,
+      "correct": 151484,
+      "evaluable": 154567,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.7806571499265289,
+      "precision": 0.9800539571836162,
+      "recall": 0.7651132133603382
+    },
+    "added": {
+      "answers": 21391,
+      "correct": 21026,
+      "evaluable": 21380,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.10801516888258254,
+      "precision": 0.9834424695977549,
+      "recall": 0.10619781907075646
+    },
+    "prior_rescored": {
+      "answers": 147289,
+      "correct": 144315,
+      "evaluable": 147262,
+      "total": 198037,
+      "known": 197989,
+      "coverage": 0.7437448557592773,
+      "precision": 0.9799880485121756,
+      "recall": 0.7289041310375829
+    }
+  },
+  "groups": {
+    "AUDI": {
+      "exact": {
+        "answers": 8609,
+        "correct": 8386,
+        "evaluable": 8606,
+        "total": 10647,
+        "known": 10642,
+        "coverage": 0.8085845778153471,
+        "precision": 0.9744364396932372,
+        "recall": 0.7880097725991355
+      },
+      "mapped": {
+        "answers": 8609,
+        "correct": 8481,
+        "evaluable": 8606,
+        "total": 10647,
+        "known": 10642,
+        "coverage": 0.8085845778153471,
+        "precision": 0.985475249825703,
+        "recall": 0.796936666040218
+      },
+      "augmented": {
+        "answers": 9096,
+        "correct": 8954,
+        "evaluable": 9092,
+        "total": 10647,
+        "known": 10642,
+        "coverage": 0.8543251620174697,
+        "precision": 0.9848218213814343,
+        "recall": 0.8413831986468708
+      },
+      "prior_rescored": {
+        "answers": 8617,
+        "correct": 8489,
+        "evaluable": 8614,
+        "total": 10647,
+        "known": 10642,
+        "coverage": 0.809335963182117,
+        "precision": 0.985488739261667,
+        "recall": 0.7976884044352566
+      }
+    },
+    "BMW": {
+      "exact": {
+        "answers": 3164,
+        "correct": 2709,
+        "evaluable": 3164,
+        "total": 8941,
+        "known": 8939,
+        "coverage": 0.3538754054356336,
+        "precision": 0.8561946902654868,
+        "recall": 0.303054032889585
+      },
+      "mapped": {
+        "answers": 3164,
+        "correct": 3136,
+        "evaluable": 3164,
+        "total": 8941,
+        "known": 8939,
+        "coverage": 0.3538754054356336,
+        "precision": 0.9911504424778761,
+        "recall": 0.350822239624119
+      },
+      "augmented": {
+        "answers": 7433,
+        "correct": 7334,
+        "evaluable": 7431,
+        "total": 8941,
+        "known": 8939,
+        "coverage": 0.8313387764232189,
+        "precision": 0.9869465751581213,
+        "recall": 0.8204497147331916
+      },
+      "prior_rescored": {
+        "answers": 7306,
+        "correct": 7207,
+        "evaluable": 7304,
+        "total": 8941,
+        "known": 8939,
+        "coverage": 0.8171345487081982,
+        "precision": 0.9867196056955093,
+        "recall": 0.8062423089831078
+      }
+    },
+    "FORD": {
+      "exact": {
+        "answers": 7111,
+        "correct": 6911,
+        "evaluable": 7111,
+        "total": 9637,
+        "known": 9637,
+        "coverage": 0.7378852339939815,
+        "precision": 0.9718745605400084,
+        "recall": 0.7171318875168621
+      },
+      "mapped": {
+        "answers": 7111,
+        "correct": 6913,
+        "evaluable": 7111,
+        "total": 9637,
+        "known": 9637,
+        "coverage": 0.7378852339939815,
+        "precision": 0.9721558149346083,
+        "recall": 0.7173394209816333
+      },
+      "augmented": {
+        "answers": 7142,
+        "correct": 6938,
+        "evaluable": 7142,
+        "total": 9637,
+        "known": 9637,
+        "coverage": 0.741102002697935,
+        "precision": 0.9714365723886866,
+        "recall": 0.7199335892912733
+      },
+      "prior_rescored": {
+        "answers": 7125,
+        "correct": 6924,
+        "evaluable": 7125,
+        "total": 9637,
+        "known": 9637,
+        "coverage": 0.7393379682473799,
+        "precision": 0.9717894736842105,
+        "recall": 0.7184808550378748
+      }
+    },
+    "HONDA": {
+      "exact": {
+        "answers": 2146,
+        "correct": 2080,
+        "evaluable": 2146,
+        "total": 2581,
+        "known": 2581,
+        "coverage": 0.8314606741573034,
+        "precision": 0.9692451071761417,
+        "recall": 0.8058891902363425
+      },
+      "mapped": {
+        "answers": 2146,
+        "correct": 2080,
+        "evaluable": 2146,
+        "total": 2581,
+        "known": 2581,
+        "coverage": 0.8314606741573034,
+        "precision": 0.9692451071761417,
+        "recall": 0.8058891902363425
+      },
+      "augmented": {
+        "answers": 2334,
+        "correct": 2232,
+        "evaluable": 2334,
+        "total": 2581,
+        "known": 2581,
+        "coverage": 0.9043006586594343,
+        "precision": 0.9562982005141388,
+        "recall": 0.8647810925997675
+      },
+      "prior_rescored": {
+        "answers": 2277,
+        "correct": 2175,
+        "evaluable": 2277,
+        "total": 2581,
+        "known": 2581,
+        "coverage": 0.88221619527315,
+        "precision": 0.9552042160737813,
+        "recall": 0.8426966292134831
+      }
+    },
+    "HYUNDAI": {
+      "exact": {
+        "answers": 8433,
+        "correct": 8258,
+        "evaluable": 8433,
+        "total": 9260,
+        "known": 9260,
+        "coverage": 0.9106911447084233,
+        "precision": 0.9792481916281276,
+        "recall": 0.891792656587473
+      },
+      "mapped": {
+        "answers": 8433,
+        "correct": 8259,
+        "evaluable": 8433,
+        "total": 9260,
+        "known": 9260,
+        "coverage": 0.9106911447084233,
+        "precision": 0.9793667733902526,
+        "recall": 0.8919006479481641
+      },
+      "augmented": {
+        "answers": 8695,
+        "correct": 8518,
+        "evaluable": 8695,
+        "total": 9260,
+        "known": 9260,
+        "coverage": 0.9389848812095032,
+        "precision": 0.9796434732604945,
+        "recall": 0.9198704103671707
+      },
+      "prior_rescored": {
+        "answers": 8475,
+        "correct": 8299,
+        "evaluable": 8475,
+        "total": 9260,
+        "known": 9260,
+        "coverage": 0.9152267818574514,
+        "precision": 0.9792330383480826,
+        "recall": 0.89622030237581
+      }
+    },
+    "KIA": {
+      "exact": {
+        "answers": 5601,
+        "correct": 5446,
+        "evaluable": 5601,
+        "total": 6569,
+        "known": 6569,
+        "coverage": 0.8526411934845486,
+        "precision": 0.9723263702910194,
+        "recall": 0.829045516821434
+      },
+      "mapped": {
+        "answers": 5601,
+        "correct": 5467,
+        "evaluable": 5601,
+        "total": 6569,
+        "known": 6569,
+        "coverage": 0.8526411934845486,
+        "precision": 0.9760757007677201,
+        "recall": 0.832242350433856
+      },
+      "augmented": {
+        "answers": 5985,
+        "correct": 5850,
+        "evaluable": 5985,
+        "total": 6569,
+        "known": 6569,
+        "coverage": 0.9110975795402649,
+        "precision": 0.9774436090225563,
+        "recall": 0.8905465063175522
+      },
+      "prior_rescored": {
+        "answers": 5617,
+        "correct": 5483,
+        "evaluable": 5617,
+        "total": 6569,
+        "known": 6569,
+        "coverage": 0.8550768762368701,
+        "precision": 0.9761438490297312,
+        "recall": 0.8346780331861775
+      }
+    },
+    "MAZDA": {
+      "exact": {
+        "answers": 5016,
+        "correct": 4919,
+        "evaluable": 5015,
+        "total": 5385,
+        "known": 5384,
+        "coverage": 0.9314763231197771,
+        "precision": 0.9808574277168495,
+        "recall": 0.9136329866270431
+      },
+      "mapped": {
+        "answers": 5016,
+        "correct": 4919,
+        "evaluable": 5015,
+        "total": 5385,
+        "known": 5384,
+        "coverage": 0.9314763231197771,
+        "precision": 0.9808574277168495,
+        "recall": 0.9136329866270431
+      },
+      "augmented": {
+        "answers": 5024,
+        "correct": 4926,
+        "evaluable": 5023,
+        "total": 5385,
+        "known": 5384,
+        "coverage": 0.9329619312906221,
+        "precision": 0.9806888313756719,
+        "recall": 0.9149331352154532
+      },
+      "prior_rescored": {
+        "answers": 5017,
+        "correct": 4919,
+        "evaluable": 5016,
+        "total": 5385,
+        "known": 5384,
+        "coverage": 0.9316620241411327,
+        "precision": 0.9806618819776715,
+        "recall": 0.9136329866270431
+      }
+    },
+    "MERCEDES-BENZ": {
+      "exact": {
+        "answers": 1290,
+        "correct": 1165,
+        "evaluable": 1290,
+        "total": 8155,
+        "known": 8145,
+        "coverage": 0.15818516247700798,
+        "precision": 0.9031007751937985,
+        "recall": 0.14303253529772866
+      },
+      "mapped": {
+        "answers": 1290,
+        "correct": 1270,
+        "evaluable": 1290,
+        "total": 8155,
+        "known": 8145,
+        "coverage": 0.15818516247700798,
+        "precision": 0.9844961240310077,
+        "recall": 0.15592387968078575
+      },
+      "augmented": {
+        "answers": 4116,
+        "correct": 4026,
+        "evaluable": 4110,
+        "total": 8155,
+        "known": 8145,
+        "coverage": 0.5047210300429185,
+        "precision": 0.9795620437956204,
+        "recall": 0.49429097605893185
+      },
+      "prior_rescored": {
+        "answers": 3218,
+        "correct": 3169,
+        "evaluable": 3215,
+        "total": 8155,
+        "known": 8145,
+        "coverage": 0.3946045370938075,
+        "precision": 0.985692068429238,
+        "recall": 0.38907305095150396
+      }
+    },
+    "NISSAN": {
+      "exact": {
+        "answers": 9332,
+        "correct": 9062,
+        "evaluable": 9331,
+        "total": 10421,
+        "known": 10420,
+        "coverage": 0.8954994722195566,
+        "precision": 0.9711713642696388,
+        "recall": 0.8696737044145874
+      },
+      "mapped": {
+        "answers": 9332,
+        "correct": 9066,
+        "evaluable": 9331,
+        "total": 10421,
+        "known": 10420,
+        "coverage": 0.8954994722195566,
+        "precision": 0.9716000428678598,
+        "recall": 0.8700575815738963
+      },
+      "augmented": {
+        "answers": 9498,
+        "correct": 9232,
+        "evaluable": 9497,
+        "total": 10421,
+        "known": 10420,
+        "coverage": 0.9114288456002303,
+        "precision": 0.9720964515110034,
+        "recall": 0.8859884836852208
+      },
+      "prior_rescored": {
+        "answers": 9334,
+        "correct": 9068,
+        "evaluable": 9333,
+        "total": 10421,
+        "known": 10420,
+        "coverage": 0.8956913923807696,
+        "precision": 0.9716061287903139,
+        "recall": 0.8702495201535508
+      }
+    },
+    "OPEL": {
+      "exact": {
+        "answers": 4581,
+        "correct": 4497,
+        "evaluable": 4581,
+        "total": 6858,
+        "known": 6857,
+        "coverage": 0.6679790026246719,
+        "precision": 0.9816633922724296,
+        "recall": 0.6558261630450635
+      },
+      "mapped": {
+        "answers": 4581,
+        "correct": 4512,
+        "evaluable": 4581,
+        "total": 6858,
+        "known": 6857,
+        "coverage": 0.6679790026246719,
+        "precision": 0.9849377865094957,
+        "recall": 0.6580137086189296
+      },
+      "augmented": {
+        "answers": 5843,
+        "correct": 5725,
+        "evaluable": 5843,
+        "total": 6858,
+        "known": 6857,
+        "coverage": 0.8519976669582969,
+        "precision": 0.9798048947458498,
+        "recall": 0.8349132273589033
+      },
+      "prior_rescored": {
+        "answers": 4587,
+        "correct": 4517,
+        "evaluable": 4587,
+        "total": 6858,
+        "known": 6857,
+        "coverage": 0.6688538932633421,
+        "precision": 0.9847394811423589,
+        "recall": 0.658742890476885
+      }
+    },
+    "PEUGEOT": {
+      "exact": {
+        "answers": 2942,
+        "correct": 2894,
+        "evaluable": 2942,
+        "total": 3659,
+        "known": 3659,
+        "coverage": 0.8040448209893414,
+        "precision": 0.9836845683208701,
+        "recall": 0.7909264826455316
+      },
+      "mapped": {
+        "answers": 2942,
+        "correct": 2904,
+        "evaluable": 2942,
+        "total": 3659,
+        "known": 3659,
+        "coverage": 0.8040448209893414,
+        "precision": 0.9870836165873556,
+        "recall": 0.793659469800492
+      },
+      "augmented": {
+        "answers": 3157,
+        "correct": 3088,
+        "evaluable": 3157,
+        "total": 3659,
+        "known": 3659,
+        "coverage": 0.8628040448209894,
+        "precision": 0.9781438074121,
+        "recall": 0.8439464334517628
+      },
+      "prior_rescored": {
+        "answers": 3047,
+        "correct": 2979,
+        "evaluable": 3047,
+        "total": 3659,
+        "known": 3659,
+        "coverage": 0.8327411861164252,
+        "precision": 0.9776829668526419,
+        "recall": 0.8141568734626947
+      }
+    },
+    "RENAULT": {
+      "exact": {
+        "answers": 11684,
+        "correct": 11592,
+        "evaluable": 11683,
+        "total": 14082,
+        "known": 14080,
+        "coverage": 0.8297116886805851,
+        "precision": 0.9922109047333733,
+        "recall": 0.8232954545454545
+      },
+      "mapped": {
+        "answers": 11684,
+        "correct": 11610,
+        "evaluable": 11683,
+        "total": 14082,
+        "known": 14080,
+        "coverage": 0.8297116886805851,
+        "precision": 0.9937516048960028,
+        "recall": 0.8245738636363636
+      },
+      "augmented": {
+        "answers": 11874,
+        "correct": 11799,
+        "evaluable": 11873,
+        "total": 14082,
+        "known": 14080,
+        "coverage": 0.8432040903280784,
+        "precision": 0.9937673713467532,
+        "recall": 0.8379971590909091
+      },
+      "prior_rescored": {
+        "answers": 11688,
+        "correct": 11614,
+        "evaluable": 11687,
+        "total": 14082,
+        "known": 14080,
+        "coverage": 0.829995739241585,
+        "precision": 0.9937537434756567,
+        "recall": 0.8248579545454545
+      }
+    },
+    "SKODA": {
+      "exact": {
+        "answers": 7346,
+        "correct": 7172,
+        "evaluable": 7346,
+        "total": 10206,
+        "known": 10205,
+        "coverage": 0.7197726827356457,
+        "precision": 0.976313640076232,
+        "recall": 0.7027927486526213
+      },
+      "mapped": {
+        "answers": 7346,
+        "correct": 7338,
+        "evaluable": 7346,
+        "total": 10206,
+        "known": 10205,
+        "coverage": 0.7197726827356457,
+        "precision": 0.9989109719575279,
+        "recall": 0.7190592846643802
+      },
+      "augmented": {
+        "answers": 10024,
+        "correct": 10015,
+        "evaluable": 10024,
+        "total": 10206,
+        "known": 10205,
+        "coverage": 0.9821673525377229,
+        "precision": 0.9991021548284118,
+        "recall": 0.9813816756491915
+      },
+      "prior_rescored": {
+        "answers": 7353,
+        "correct": 7345,
+        "evaluable": 7353,
+        "total": 10206,
+        "known": 10205,
+        "coverage": 0.7204585537918872,
+        "precision": 0.9989120087039304,
+        "recall": 0.7197452229299363
+      }
+    },
+    "TESLA": {
+      "exact": {
+        "answers": 2169,
+        "correct": 2081,
+        "evaluable": 2166,
+        "total": 2250,
+        "known": 2247,
+        "coverage": 0.964,
+        "precision": 0.9607571560480148,
+        "recall": 0.9261237205162439
+      },
+      "mapped": {
+        "answers": 2169,
+        "correct": 2136,
+        "evaluable": 2166,
+        "total": 2250,
+        "known": 2247,
+        "coverage": 0.964,
+        "precision": 0.9861495844875346,
+        "recall": 0.9506008010680908
+      },
+      "augmented": {
+        "answers": 2243,
+        "correct": 2210,
+        "evaluable": 2240,
+        "total": 2250,
+        "known": 2247,
+        "coverage": 0.9968888888888889,
+        "precision": 0.9866071428571429,
+        "recall": 0.9835336003560302
+      },
+      "prior_rescored": {
+        "answers": 2169,
+        "correct": 2136,
+        "evaluable": 2166,
+        "total": 2250,
+        "known": 2247,
+        "coverage": 0.964,
+        "precision": 0.9861495844875346,
+        "recall": 0.9506008010680908
+      }
+    },
+    "TOYOTA": {
+      "exact": {
+        "answers": 5815,
+        "correct": 5724,
+        "evaluable": 5814,
+        "total": 9843,
+        "known": 9841,
+        "coverage": 0.5907751701716957,
+        "precision": 0.9845201238390093,
+        "recall": 0.581648206483081
+      },
+      "mapped": {
+        "answers": 5815,
+        "correct": 5759,
+        "evaluable": 5814,
+        "total": 9843,
+        "known": 9841,
+        "coverage": 0.5907751701716957,
+        "precision": 0.9905400756793946,
+        "recall": 0.5852047556142669
+      },
+      "augmented": {
+        "answers": 8217,
+        "correct": 8152,
+        "evaluable": 8216,
+        "total": 9843,
+        "known": 9841,
+        "coverage": 0.8348064614446815,
+        "precision": 0.9922103213242454,
+        "recall": 0.8283711004979168
+      },
+      "prior_rescored": {
+        "answers": 8157,
+        "correct": 8095,
+        "evaluable": 8156,
+        "total": 9843,
+        "known": 9841,
+        "coverage": 0.8287107589149649,
+        "precision": 0.9925208435507602,
+        "recall": 0.8225790061985571
+      }
+    },
+    "VOLKSWAGEN": {
+      "exact": {
+        "answers": 16089,
+        "correct": 15637,
+        "evaluable": 16087,
+        "total": 23048,
+        "known": 23046,
+        "coverage": 0.6980649080180493,
+        "precision": 0.9720271026294524,
+        "recall": 0.678512540137117
+      },
+      "mapped": {
+        "answers": 16089,
+        "correct": 15701,
+        "evaluable": 16087,
+        "total": 23048,
+        "known": 23046,
+        "coverage": 0.6980649080180493,
+        "precision": 0.9760054702554858,
+        "recall": 0.6812895947235963
+      },
+      "augmented": {
+        "answers": 16669,
+        "correct": 16258,
+        "evaluable": 16667,
+        "total": 23048,
+        "known": 23046,
+        "coverage": 0.7232297813259285,
+        "precision": 0.9754604907901842,
+        "recall": 0.7054586479215482
+      },
+      "prior_rescored": {
+        "answers": 16464,
+        "correct": 16063,
+        "evaluable": 16462,
+        "total": 23048,
+        "known": 23046,
+        "coverage": 0.7143353002429712,
+        "precision": 0.9757623618029401,
+        "recall": 0.6969973097283694
+      }
+    },
+    "ВАЗ": {
+      "exact": {
+        "answers": 4047,
+        "correct": 3892,
+        "evaluable": 4047,
+        "total": 10281,
+        "known": 10280,
+        "coverage": 0.3936387510942515,
+        "precision": 0.9617000247096614,
+        "recall": 0.37859922178988326
+      },
+      "mapped": {
+        "answers": 4047,
+        "correct": 4032,
+        "evaluable": 4047,
+        "total": 10281,
+        "known": 10280,
+        "coverage": 0.3936387510942515,
+        "precision": 0.9962935507783544,
+        "recall": 0.3922178988326848
+      },
+      "augmented": {
+        "answers": 9180,
+        "correct": 9147,
+        "evaluable": 9179,
+        "total": 10281,
+        "known": 10280,
+        "coverage": 0.8929092500729501,
+        "precision": 0.9965137814576751,
+        "recall": 0.8897859922178988
+      },
+      "prior_rescored": {
+        "answers": 8905,
+        "correct": 8874,
+        "evaluable": 8905,
+        "total": 10281,
+        "known": 10280,
+        "coverage": 0.8661608792918977,
+        "precision": 0.9965188096574958,
+        "recall": 0.8632295719844358
+      }
+    },
+    "unseen": {
+      "exact": {
+        "answers": 2784,
+        "correct": 2729,
+        "evaluable": 2783,
+        "total": 7898,
+        "known": 7894,
+        "coverage": 0.3524943023550266,
+        "precision": 0.9805964786201941,
+        "recall": 0.34570559918925764
+      },
+      "mapped": {
+        "answers": 2784,
+        "correct": 2732,
+        "evaluable": 2783,
+        "total": 7898,
+        "known": 7894,
+        "coverage": 0.3524943023550266,
+        "precision": 0.9816744520301832,
+        "recall": 0.34608563465923486
+      },
+      "augmented": {
+        "answers": 3007,
+        "correct": 2924,
+        "evaluable": 3006,
+        "total": 7898,
+        "known": 7894,
+        "coverage": 0.3807292985565966,
+        "precision": 0.9727212242182302,
+        "recall": 0.3704079047377755
+      }
+    }
+  },
+  "mercedes": {
+    "unanswered": 4039,
+    "numeric_start": 826,
+    "multiple_labels": 3299
+  },
+  "merged_groups": 116,
+  "changed_vs_previous": 79972
+}

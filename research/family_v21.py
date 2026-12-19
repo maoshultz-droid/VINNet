@@ -59,7 +59,7 @@ def project(rows):
     return [(f, c, *family(a, b), n) for f, c, a, b, n in rows]
 
 
-def fit():
+def fit(OUT=OUT, family=family, project=project):
     OUT.mkdir(exist_ok=True)
     train = list(base.read("train"))
     labels = Counter()

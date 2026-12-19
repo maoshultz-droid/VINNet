@@ -6,7 +6,7 @@ from .eval_v21 import grouped
 from .family_v21 import base, project, OUT
 
 
-def check():
+def check(Decoder=Decoder,project=project,OUT=OUT):
     decoder = Decoder()
     rows = list(base.read("test"))
     exact = grouped(rows)

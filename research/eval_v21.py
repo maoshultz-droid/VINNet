@@ -7,7 +7,7 @@ from .family_v21 import OUT, base, generate, index, project, family, CatBoostCla
 from .rank_v20 import FOCUS
 
 
-def lookup():
+def lookup(project=project):
     return index(project(base.read("train")) + project(base.read("fit")))
 
 
@@ -22,10 +22,10 @@ def combine(mapped, winners, cutoff):
     return {k: v for k, v in winners.items() if v[0] >= cutoff} | mapped
 
 
-def run():
+def run(OUT=OUT,project=project,family=family,focus=FOCUS,compare=None):
     model = CatBoostClassifier().load_model(str(OUT / "family.cbm"))
     old = Decoder()
-    table = lookup()
+    table = lookup(project)
     catalog = json.loads((OUT / "catalog.json").read_text())
     result = dict(
         labels=len(catalog),
@@ -59,7 +59,7 @@ def run():
         print(split, result[split], flush=True)
         if split == "test":
             result["groups"] = {}
-            for make in (*FOCUS, "unseen"):
+            for make in (*focus, "unseen"):
                 subset = [
                     r
                     for r in rows
@@ -78,6 +78,8 @@ def run():
                         ("augmented", enriched),
                     ]
                 }
+            if compare:
+                compare(result,rows,exact,truth,enriched)
     (OUT / "results.json").write_text(
         json.dumps(result, ensure_ascii=False, indent=2) + "\n"
     )

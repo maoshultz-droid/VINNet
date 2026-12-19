@@ -1,0 +1,99 @@
+{
+  "cutoffs": {
+    "0.977": 0.911588469066009,
+    "0.975": 0.8814690262145791
+  },
+  "calibration": {
+    "0.977": {
+      "overall": {
+        "answers": 308808,
+        "correct": 301711,
+        "evaluable": 308808,
+        "total": 393210,
+        "known": 393210,
+        "coverage": 0.7853513389791714,
+        "precision": 0.9770180824330976,
+        "recall": 0.7673024592456957
+      },
+      "fallback": {
+        "answers": 51308,
+        "correct": 48458,
+        "evaluable": 51308,
+        "total": 393210,
+        "known": 393210,
+        "coverage": 0.13048498257928334,
+        "precision": 0.9444531067279957,
+        "recall": 0.12323694717835254
+      }
+    },
+    "0.975": {
+      "overall": {
+        "answers": 315110,
+        "correct": 307241,
+        "evaluable": 315110,
+        "total": 393210,
+        "known": 393210,
+        "coverage": 0.801378398311335,
+        "precision": 0.9750277680809876,
+        "recall": 0.7813661910938176
+      },
+      "fallback": {
+        "answers": 57610,
+        "correct": 53988,
+        "evaluable": 57610,
+        "total": 393210,
+        "known": 393210,
+        "coverage": 0.14651204191144682,
+        "precision": 0.9371289706648152,
+        "recall": 0.13730067902647441
+      }
+    }
+  },
+  "test": {
+    "0.977": {
+      "overall": {
+        "answers": 160678,
+        "correct": 156724,
+        "evaluable": 160644,
+        "total": 198037,
+        "known": 197989,
+        "coverage": 0.8113534339542611,
+        "precision": 0.9755982171758671,
+        "recall": 0.7915793301648071
+      },
+      "fallback": {
+        "answers": 27470,
+        "correct": 26266,
+        "evaluable": 27457,
+        "total": 198037,
+        "known": 197989,
+        "coverage": 0.13871145291031473,
+        "precision": 0.9566230833667189,
+        "recall": 0.1326639358752254
+      }
+    },
+    "0.975": {
+      "overall": {
+        "answers": 163788,
+        "correct": 159473,
+        "evaluable": 163751,
+        "total": 198037,
+        "known": 197989,
+        "coverage": 0.8270575700500411,
+        "precision": 0.9738749687024812,
+        "recall": 0.805463939915854
+      },
+      "fallback": {
+        "answers": 30580,
+        "correct": 29015,
+        "evaluable": 30564,
+        "total": 198037,
+        "known": 197989,
+        "coverage": 0.1544155890060948,
+        "precision": 0.9493194608035598,
+        "recall": 0.14654854562627218
+      }
+    }
+  },
+  "model": "b6904cae2f28944364e356f68ca9a348f7e73ec21973ed799a0dba369e706843"
+}

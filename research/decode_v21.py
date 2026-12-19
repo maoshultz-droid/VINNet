@@ -10,7 +10,10 @@ from .family_v21 import OUT, base, generate, family, CatBoostClassifier
 
 
 class Decoder:
-    def __init__(self):
+    standalone = False
+    project_name = staticmethod(family)
+
+    def __init__(self, OUT=OUT, lookup=lookup):
         policy = json.loads((OUT / "policy.json").read_text())
         path = OUT / "family.cbm"
         if base.sha(path) != policy["model"]:
@@ -22,9 +25,13 @@ class Decoder:
 
     def decode(self, vin):
         p = prefix_of(vin)
-        old = self.existing.decode(p)
+        old = (
+            {"make": None, "model": None}
+            if self.standalone
+            else self.existing.decode(p)
+        )
         make, exact = old["make"], old["model"]
-        _, name = family(make, exact)
+        _, name = self.project_name(make, exact)
         source = "registration_projection" if exact is not None else None
         if exact is None:
             options = list(generate(self.table, p[:8], p[9]))
