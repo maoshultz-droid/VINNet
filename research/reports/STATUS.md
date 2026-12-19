@@ -1,5 +1,7 @@
 # VINNet Research v0.2 — 2026-12-15 UTC
 
+[2.6 private technical catalog and position study](data/V26.md). Review only.
+
 [2.5 technical rankers](data/V25.md) evaluated on development data. No serving change.
 
 [2.4 technical audit](data/V24.md) includes power availability and an electric displacement guard experiment. Runtime unchanged.
