@@ -20,8 +20,11 @@ ARTIFACTS = {
 
 
 def stage(source=ROOT, destination=Path("data/staging/runtime")):
-    files = [Path(folder) / name for folder, names in ARTIFACTS.items()
-             for name in names.split()]
+    files = [
+        Path(folder) / name
+        for folder, names in ARTIFACTS.items()
+        for name in names.split()
+    ]
     for path in files:
         if not (source / path).is_file():
             raise FileNotFoundError(source / path)
@@ -33,6 +36,11 @@ def stage(source=ROOT, destination=Path("data/staging/runtime")):
         shutil.copyfile(source / path, target)
         target.chmod(0o444)
         target.parent.chmod(0o755)
+    optional = source / "descriptor-v1.sqlite"
+    if optional.is_file():
+        index = destination / "processed" / optional.name
+        shutil.copyfile(optional, index)
+        index.chmod(0o444)
     print(f"Staged {len(files)} inference files")
 
 

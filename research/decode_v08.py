@@ -5,6 +5,7 @@ import re
 import joblib
 import duckdb
 import numpy as np
+from . import runtime_index
 from .hybrid_v08 import base, OUT, generator
 from .fields_v08 import field_model
 
@@ -16,7 +17,7 @@ class Decoder:
         self.threshold = policy["models"][selected]["policy"]
         self.model = joblib.load(OUT / (selected + ".pkl"))
         self.generate = generator(joblib.load(OUT / "masks.pkl"))
-        self.lookup = base.index(base.read("train"))
+        self.lookup = runtime_index.table("train", lambda: base.index(base.read("train")))
         self.reference = self.lookup
 
     def __init__(self):

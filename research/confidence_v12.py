@@ -24,8 +24,13 @@ def bucket(n):
 
 
 class Raw(Previous):
+    load_legacy_year = True
+
     def __init__(self):
         super().__init__()
+        self.counts = support()
+        if not self.load_legacy_year:
+            return
         field = "manufacture_year"
         policy = json.loads((OUT / "tech_policy.json").read_text())
         with duckdb.connect() as db:
@@ -34,7 +39,6 @@ class Raw(Previous):
                 CatBoostClassifier().load_model(str(OUT / (field + ".cbm"))),
                 policy[field]["cutoff"],
             )
-        self.counts = support()
 
 
 def observe(stats, key, field, correct, n):

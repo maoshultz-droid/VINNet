@@ -7,6 +7,7 @@ import duckdb
 import joblib
 import numpy as np
 from catboost import CatBoostClassifier
+from . import runtime_index
 from .catalog_build import GOLF, VW
 from .decode_v10 import Decoder as Previous
 from .technical_v11 import OUT, base, lookup
@@ -83,7 +84,7 @@ class Decoder:
             for field in ("fuel", "cc"):
                 model = CatBoostClassifier().load_model(str(OUT / (field + ".cbm")))
                 self.technical[field] = (
-                    lookup(db, field),
+                    runtime_index.table(field, lambda: lookup(db, field)),
                     model,
                     policy[field]["cutoff"],
                 )

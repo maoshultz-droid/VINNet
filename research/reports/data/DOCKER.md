@@ -5,6 +5,11 @@ trusted local [inference artifacts](V17.md). Start with 4 GiB available
 RAM and two CPUs. A clone alone lacks the private files. Only load trusted
 models because pickle files can execute code.
 
+For lower RAM use, first run `python -m research.runtime_index` on the trusted
+build machine with the [research dependencies](V17.md) and original artifacts.
+Then stage as below. The optional private descriptor-v1.sqlite file travels
+with the 37 inputs. See [memory measurements and refresh instructions](RAM.md).
+
 Run from the checkout on the server with port 3020 free.
 
 ```sh

@@ -8,6 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import torch
+from . import runtime_index
 from .api_v11 import prefix_of
 from .api_v14 import Decoder as UA
 from .decode_v16 import Decoder as Regional
@@ -62,12 +63,19 @@ class Service:
     def __init__(self):
         torch.set_num_threads(2)
         self.feedback = Queue()
-        self.ua = UA()
-        self.regional = Regional(hybrid=True, old=self.ua.previous)
+        self.index = runtime_index.connect()
+        token = runtime_index.ACTIVE.set(self.index)
+        try:
+            self.ua = UA()
+            self.regional = Regional(hybrid=True, old=self.ua.previous)
+        finally:
+            runtime_index.ACTIVE.reset(token)
         self.us = US(us_passenger=USRules())
 
     def close(self):
         self.us.close()
+        if self.index is not None:
+            self.index.close()
 
     def decode(self, payload):
         start = time.perf_counter()
@@ -198,6 +206,10 @@ def serve(port, host="127.0.0.1"):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--port", type=int, default=3000)
-    parser.add_argument("--container", action="store_true", help="Bind all interfaces inside an isolated container")
+    parser.add_argument(
+        "--container",
+        action="store_true",
+        help="Bind all interfaces inside an isolated container",
+    )
     args = parser.parse_args()
     serve(args.port, "0.0.0.0" if args.container else "127.0.0.1")

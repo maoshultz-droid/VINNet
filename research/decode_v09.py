@@ -4,6 +4,7 @@ import json
 import sys
 from itertools import chain
 import joblib
+from . import runtime_index
 from .decode_v08 import Decoder as Previous
 from .rolling_v09 import OUT, base, features
 
@@ -20,7 +21,9 @@ class Refreshed(Previous):
         self.model = joblib.load(OUT / (name + ".pkl"))
         self.generate = features(joblib.load(OUT / "masks.pkl"))
         self.reference = {f for f, *_ in base.read("train")}
-        self.lookup = base.index(chain(base.read("train"), base.read("fit")))
+        self.lookup = runtime_index.table(
+            "refresh", lambda: base.index(chain(base.read("train"), base.read("fit")))
+        )
 
 
 class Decoder(Previous):

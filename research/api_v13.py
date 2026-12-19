@@ -3,6 +3,7 @@
 import json
 import duckdb
 from catboost import CatBoostClassifier
+from . import runtime_index
 from .api_v11 import prefix_of, main, best
 from .api_v12 import Decoder as Previous
 from .year_v13 import OUT, generate, records, index, us_year
@@ -14,13 +15,16 @@ def us_passenger_model_year(vin):
 
 
 class Decoder(Previous):
+    load_legacy_year = False
+
     def __init__(self):
         super().__init__()
-        self.technical.pop("manufacture_year")
         policy = json.loads((OUT / "policy.json").read_text())
         self.year_precision = policy["calibration"]["precision"]
         with duckdb.connect() as db:
-            table = index(records(db, 0) + records(db, 1))
+            table = runtime_index.table(
+                "year", lambda: index(records(db, 0) + records(db, 1))
+            )
         self.year_args = (
             table,
             CatBoostClassifier().load_model(str(OUT / "year.cbm")),

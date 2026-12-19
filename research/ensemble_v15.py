@@ -5,6 +5,7 @@ import hashlib, json
 import numpy as np
 import torch
 from catboost import CatBoostClassifier
+from . import runtime_index
 from . import transformer_v12 as tr
 from .decode_v09 import Decoder
 from .pairs_v14 import base, generate, index
@@ -79,7 +80,9 @@ def breakdown(truth, winners):
 class Stack:
     def __init__(self, old=None):
         self.old = Decoder() if old is None else old
-        self.table = index(list(base.read("train")) + list(base.read("fit")))
+        self.table = runtime_index.table(
+            "stack", lambda: index(list(base.read("train")) + list(base.read("fit")))
+        )
         self.cat = CatBoostClassifier().load_model(str(OUT.parent / "v14" / "pair.cbm"))
         self.labels = [
             tuple(x) for x in json.loads((tr.OUT / "labels.json").read_text())
