@@ -23,7 +23,7 @@ aliases, missing candidate pairs and ambiguity per family on training folds.
 Compare broader candidate lists with the frozen baseline. Calibrate only on a
 separate split. Target at least 80% joint coverage at 97% conditional precision.
 Report per-make errors, correct fraction, support and unseen-family performance.
-Freeze artifacts before independent evaluation. Keep July–August 2026 and NZ sealed.
+Freeze artifacts before independent evaluation. July–August 2026 was evaluated in [2.3](reports/data/V23.md). Keep it out of training and tuning. NZ remains sealed.
 
 ## 2.1 — Family decoder (#15, #16)
 

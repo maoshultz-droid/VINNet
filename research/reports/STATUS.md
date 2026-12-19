@@ -1,5 +1,7 @@
 # VINNet Research v0.2 — 2026-12-15 UTC
 
+[2.3 temporal check](data/V23.md) completed. July–August 2026 consumed, no tuning. Primary coverage missed 80%. Hold rollout.
+
 [2.2 expanded families](data/V22.md) reached the provisional standalone family target. Independent validation pending.
 
 [2.1 family decoder](data/V21.md) is opt-in. Exact-pair performance unchanged.
