@@ -109,7 +109,7 @@ class Service:
         return result
 
 
-def serve(port):
+def serve(port, host="127.0.0.1"):
     with ThreadPoolExecutor(max_workers=1) as worker:
         service = worker.submit(Service).result()
 
@@ -178,7 +178,7 @@ def serve(port):
                     return self.reply(500, dict(error="decode_failed"))
                 self.reply(200, data)
 
-        with ThreadingHTTPServer(("127.0.0.1", port), Handler) as server:
+        with ThreadingHTTPServer((host, port), Handler) as server:
             print(
                 json.dumps(
                     dict(
@@ -198,4 +198,6 @@ def serve(port):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--port", type=int, default=3000)
-    serve(parser.parse_args().port)
+    parser.add_argument("--container", action="store_true", help="Bind all interfaces inside an isolated container")
+    args = parser.parse_args()
+    serve(args.port, "0.0.0.0" if args.container else "127.0.0.1")

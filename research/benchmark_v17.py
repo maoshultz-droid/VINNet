@@ -1,24 +1,10 @@
 """Sequential localhost benchmark using only descriptor prefixes for UA."""
 
 import json, random, time, statistics, math
-from pathlib import Path
 import requests
 import pyarrow.parquet as pq
 
-ROOT = Path("data/processed")
-ARTIFACTS = {
-    "": "us.db wmi.db",
-    "v07": "split.json train.parquet fit.parquet",
-    "v08": "policy.json fields.parquet technical.json catboost.pkl masks.pkl",
-    "v09": "policy.json catboost.pkl masks.pkl",
-    "v10": "combined.json make.pkl pair.pkl",
-    "v11": "specialist_policy.json fields.parquet tech_policy.json cc.cbm fuel.cbm",
-    "v12": "confidence.json engines.parquet fields.parquet tech_policy.json manufacture_year.cbm labels.json pair.pt",
-    "v13": "policy.json year.cbm",
-    "v14": "pair.cbm",
-    "v15": "stack.cbm",
-    "v16": "policy.json sweep.json asia.cbm na.cbm eu.cbm",
-}
+from .stage_runtime import ROOT, ARTIFACTS
 
 
 def bench(client, requests_list):
